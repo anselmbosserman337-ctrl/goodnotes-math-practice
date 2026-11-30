@@ -17,8 +17,6 @@ def apply_design(html, root):
     toolbar = part(r'(<div class="toolbar">.*?</div>)')
     toc = part(r'(<nav class="toc".*?</nav>)')
     additions = part(r'(<a [^>]*id="new-jump".*?</a>)')
-    download = part(r'(<a [^>]*download.*?</a>)')
-    print_button = part(r'(<button id="print".*?</button>)')
     source = re.search(r'<footer>.*?<a href="([^"]+)"', html, re.S).group(1)
     meta = part(r'<p class="meta">(.*?)</p>')
     date, pages, exercises, proofs = re.search(r'([\d-]+).*?全部 (\d+) 页.*?（(\d+) 组例题练习 · (\d+) 组证明',meta).groups()
@@ -30,7 +28,7 @@ def apply_design(html, root):
     <a class="skip" href="#practice">跳到练习区</a>
     <div class="mast"><div class="wrap mast-inner">
       <a class="brand" href="#top"><i aria-hidden="true">∫</i>手写题库</a>
-      <nav aria-label="文稿工具">{download}{print_button}<a class="original" href="{source}" rel="noopener" target="_blank">原笔记 ↗</a></nav>
+      <nav aria-label="笔记来源"><a class="original" href="{source}" rel="noopener" target="_blank">原笔记 ↗</a></nav>
     </div></div>
     <header class="cover"><div class="wrap cover-inner">
       <div class="cover-text"><p class="edition">GOODNOTES <span>/</span> 数学笔记</p>
@@ -46,6 +44,8 @@ def apply_design(html, root):
     html = html[:start] + header + html[end:]
     html = html.replace('<footer>', '</div></div><footer class="wrap">' + review, 1)
     html = html.replace('搜索题干、公式名称、题号或笔记页码', '搜索题目、公式或题号')
+    # Older workbook archives still contain the original print listener.
+    html = html.replace("document.getElementById('print').addEventListener('click',()=>window.print());", "")
     body_js = (assets / 'layout.js').read_text(encoding='utf-8')
     html = html.replace('</body>', '<script>' + body_js + '</script></body>', 1)
     css = (assets / 'layout.css').read_text(encoding='utf-8')
