@@ -44,6 +44,12 @@ def apply_design(html, root):
     html = html[:start] + header + html[end:]
     html = html.replace('<footer>', '</div></div><footer class="wrap">' + review, 1)
     html = html.replace('搜索题干、公式名称、题号或笔记页码', '搜索题目、公式或题号')
+    for notice in (
+        "证明按原笔记思路整理并补齐步骤；可展开原页核对。",
+        "证明按原笔记思路整理，补齐了省略步骤；原手写证明见下方笔记截图。",
+    ):
+        html = html.replace(f'<aside class="note">{notice}</aside>', "")
+        html = html.replace(f' {notice}">', '">')
     # Older workbook archives still contain the original print listener.
     html = html.replace("document.getElementById('print').addEventListener('click',()=>window.print());", "")
     body_js = (assets / 'layout.js').read_text(encoding='utf-8')
