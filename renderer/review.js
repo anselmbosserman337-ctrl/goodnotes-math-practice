@@ -10,7 +10,8 @@ for (const card of cards) {
   card.before(marker);
   origins.set(card, marker);
   try {
-    const value = localStorage.getItem(storagePrefix + card.dataset.reviewKey);
+    let value = localStorage.getItem(storagePrefix + card.dataset.reviewKey);
+    if (!value && card.dataset.formerKey) value = localStorage.getItem(storagePrefix + card.dataset.formerKey);
     if (value === 'retry' || value === 'done') records.set(card, value);
   } catch {
     storageNotice.hidden = false;
@@ -67,7 +68,7 @@ document.addEventListener('click', event => {
   }
   const message = value === 'done' ? '已标记做出来了' : '下次优先复习';
   document.getElementById('review-feedback').textContent =
-    '第 ' + card.id.slice(2) + ' 题，' + message;
+    '第 ' + card.querySelector('.number').textContent + ' 题，' + message;
 });
 
 window.addEventListener('storage', event => {
@@ -85,7 +86,10 @@ window.addEventListener('storage', event => {
 });
 
 function revealLinkedQuestion() {
-  const linked = document.getElementById(location.hash.slice(1));
+  const former = cards.find(card => card.dataset.formerAnchor && '#'+card.dataset.formerAnchor === location.hash);
+  if (former) history.replaceState(null,'','#'+former.id);
+  const linked = former || document.getElementById(location.hash.slice(1));
+  if (former && !former.hidden) former.scrollIntoView();
   if (!linked?.matches('.question') || !linked.hidden) return;
   if (!reviewMatches(linked)) reviewMode.value = 'all';
   arrangeReview();

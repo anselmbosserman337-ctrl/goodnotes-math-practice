@@ -23,6 +23,8 @@ def apply_design(html, root):
     meta = part(r'<p class="meta">(.*?)</p>')
     date, pages, exercises, proofs = re.search(r'([\d-]+).*?全部 (\d+) 页.*?（(\d+) 组例题练习 · (\d+) 组证明',meta).groups()
     review = part(r'(<p class="review-link">.*?</p>)')
+    if '<a ' not in review:
+        review = ''
     chapters = toc.count('<a ')
     header = f'''
     <a class="skip" href="#practice">跳到练习区</a>
