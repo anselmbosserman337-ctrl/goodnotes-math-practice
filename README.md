@@ -2,6 +2,8 @@
 
 浏览题库：https://anselmbosserman337-ctrl.github.io/goodnotes-math-practice/
 
+[从 GitHub 直接阅读全部题目与证明](read/README.md)
+
 截至 2026-11-30：400 组题目，其中 90 组定理或性质证明，原笔记共 325 页。
 保留笔记顺序、页码、原页截图和 LaTeX 公式，支持搜索、按页筛选与证明展开。
 
