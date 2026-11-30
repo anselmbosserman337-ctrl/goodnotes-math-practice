@@ -2,7 +2,7 @@ name: Deploy question bank
 on:
   push:
     branches: [main]
-    paths: ['site-part-*.zip', 'updates/**', 'optimize_site.py', '.github/workflows/pages.yml']
+    paths: ['site-part-*.zip', 'updates/**', 'optimize_site.py', 'renderer/design/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

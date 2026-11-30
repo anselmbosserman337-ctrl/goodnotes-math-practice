@@ -4,6 +4,7 @@ import hashlib
 from pathlib import Path
 import re
 import sys
+from renderer.design.layout import apply_design
 
 
 def optimize(root):
@@ -11,6 +12,7 @@ def optimize(root):
     index = root / 'index.html'
     html = index.read_text(encoding='utf-8')
     before = len(html.encode('utf-8'))
+    html = apply_design(html, root)
     css_match = re.search(r'<style>(.*?)</style>', html, re.S)
     if not css_match:
         raise RuntimeError('Expected inline stylesheet')
