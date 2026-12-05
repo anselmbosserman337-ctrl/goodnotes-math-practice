@@ -2,9 +2,9 @@
 
 [返回题库目录](README.md)
 
-## 373　例：跳跃间断点与原函数
+## 375　例：跳跃间断点与原函数
 
-[第 313 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-313)、[第 314 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-314)
+[第 316 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-316)、[第 317 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-317)
 
 设 $f(x)=\sin x$（$x>0$），$f(x)=2x+1$（$x<0$）。求两侧区间上的原函数，并证明无论在零点怎样赋值，都不存在定义在跨过零点的区间上的原函数。
 
@@ -15,15 +15,15 @@
 
 </details>
 
-## 374　例：分段函数的不定积分
+## 376　例：分段函数的不定积分
 
-[第 315 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-315)
+[第 318 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-318)
 
 设 $f(x)=\sin x$（$x\ge0$），$f(x)=x$（$x<0$）。求整个实数轴上的 $\int f(x)\,dx$，确定两侧积分常数的关系。
 
-## 375　性质：同一区间上的原函数相差常数
+## 377　性质：同一区间上的原函数相差常数
 
-[第 315 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-315)
+[第 318 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-318)
 
 若 $F,G$ 都是 $f$ 在区间 $I$ 上的原函数，证明存在常数 $C$ 使 $F(x)=G(x)+C$。
 

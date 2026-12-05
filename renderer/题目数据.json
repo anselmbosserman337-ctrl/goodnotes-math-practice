@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "snapshot_date": "2026-11-30",
+    "snapshot_date": "2026-12-05",
     "source_url": "https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z",
-    "source_page_count": 325,
-    "last_content_page": 323,
-    "exercise_count": 310,
-    "theorem_proof_count": 90
+    "source_page_count": 353,
+    "last_content_page": 350,
+    "exercise_count": 342,
+    "theorem_proof_count": 97
   },
   "questions": [
     {
@@ -5630,8 +5630,9 @@
       "proof": "",
       "note": "第 292 页题干的导数撇号不清，原页解答按 f′(x) 的符号求极值，此处按解答排版。",
       "kind": "exercise",
-      "is_new": true,
-      "id": 343
+      "is_new": false,
+      "id": 343,
+      "review_key": "119675dc27a991ddda9ac322"
     },
     {
       "anchor_id": 374,
@@ -5644,8 +5645,9 @@
       "proof": "设 \\(f^{\\prime\\prime}(x_0)<0\\)。由定义，当 \\(x\\) 充分接近且异于 \\(x_0\\) 时，差商 \\((f^\\prime(x)-f^\\prime(x_0))/(x-x_0)<0\\)。因 \\(f^\\prime(x_0)=0\\)，得左侧 \\(f^\\prime(x)>0\\)、右侧 \\(f^\\prime(x)<0\\)。函数先增后减，在 \\(x_0\\) 取严格极大值。二阶导数为正时两侧符号相反，得严格极小值。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 344
+      "is_new": false,
+      "id": 344,
+      "review_key": "1d467172162d23eb67d04475"
     },
     {
       "anchor_id": 375,
@@ -5659,8 +5661,9 @@
       "proof": "Peano 余项的 Taylor 公式给出 \\(\\displaystyle\\lim_{x\\to x_0}\\frac{f(x)-f(x_0)}{(x-x_0)^n}=\\frac{f^{(n)}(x_0)}{n!}\\ne0\\)。所以去心邻域内商与这个常数同号。若 \\(n\\) 为偶数，分母两侧均为正；常数为正时取严格极小值，为负时取严格极大值。若 \\(n\\) 为奇数，分母左右异号，函数值一侧高于、一侧低于 \\(f(x_0)\\)，该点不取极值。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 345
+      "is_new": false,
+      "id": 345,
+      "review_key": "3f5e9747ecc83e5231b4271c"
     },
     {
       "anchor_id": 376,
@@ -5674,8 +5677,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 346
+      "is_new": false,
+      "id": 346,
+      "review_key": "eb6c555a682d4b3d55557e9a"
     },
     {
       "anchor_id": 377,
@@ -5689,8 +5693,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 347
+      "is_new": false,
+      "id": 347,
+      "review_key": "f33de83ca6dfce680ff59d9d"
     },
     {
       "anchor_id": 378,
@@ -5703,8 +5708,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 348
+      "is_new": false,
+      "id": 348,
+      "review_key": "668c69b445b70520fe0b5b71"
     },
     {
       "anchor_id": 379,
@@ -5717,8 +5723,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 349
+      "is_new": false,
+      "id": 349,
+      "review_key": "65b19d9f6e787eb1128f4ae9"
     },
     {
       "anchor_id": 380,
@@ -5732,8 +5739,9 @@
       "proof": "取 \\(x_1<x_2\\)。弦在 \\(x\\) 处的纵坐标为 \\(f(x_1)+(f(x_2)-f(x_1))(x-x_1)/(x_2-x_1)\\)。令 \\(t=(x-x_1)/(x_2-x_1)\\)，则 \\(x=(1-t)x_1+tx_2\\)，弦的纵坐标即 \\((1-t)f(x_1)+tf(x_2)\\)。当 \\(x\\) 遍历该区间时，\\(t\\) 遍历 \\([0,1]\\)，两种表述等价。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 350
+      "is_new": false,
+      "id": 350,
+      "review_key": "a177f6b14433529af76a2b70"
     },
     {
       "anchor_id": 381,
@@ -5747,8 +5755,9 @@
       "proof": "两点情形就是下凸的定义。三点时，若 \\(\\lambda_1=1\\) 则取等号；否则令 \\(u=(\\lambda_2 x_2+\\lambda_3 x_3)/(1-\\lambda_1)\\)。先对 \\(x_1,u\\) 用两点式，再对 \\(u\\) 中的两点用一次，即得三点式。对一般的 \\(n\\)，将后 \\(n-1\\) 个点的权重除以 \\(1-\\lambda_1\\)，合并成一点，再对它们使用归纳假设即可。反过来，有限点式取 \\(n=2\\) 就得到下凸性。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 351
+      "is_new": false,
+      "id": 351,
+      "review_key": "30c3737a9df3da3302ba2e3b"
     },
     {
       "anchor_id": 339,
@@ -5779,8 +5788,9 @@
       "proof": "若 \\(f\\) 下凸，对 \\(x_1<x<x_2\\) 用三点斜率不等式，再分别令 \\(x\\to x_1^+\\)、\\(x\\to x_2^-\\)，得到 \\(f^\\prime(x_1)\\le(f(x_2)-f(x_1))/(x_2-x_1)\\le f^\\prime(x_2)\\)。反之，取 \\(u<v\\) 和 \\(t=\\lambda u+(1-\\lambda)v\\)，\\(0<\\lambda<1\\)。在 \\([u,t]\\) 和 \\([t,v]\\) 分别用中值定理，两段割线斜率依次为 \\(f^\\prime(\\xi),f^\\prime(\\eta)\\)，其中 \\(\\xi<\\eta\\)。前者不超过后者，整理得 \\(f(t)\\le\\lambda f(u)+(1-\\lambda)f(v)\\)。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 353
+      "is_new": false,
+      "id": 353,
+      "review_key": "336c94c1aa28a62e2e1940e7"
     },
     {
       "anchor_id": 383,
@@ -5793,8 +5803,9 @@
       "proof": "由一阶导数判别法，下凸等价于 \\(f^\\prime\\) 单调不减。若 \\(f^\\prime\\) 单调不减，其差商非负，极限 \\(f^{\\prime\\prime}(x)\\) 非负。反之若 \\(f^{\\prime\\prime}\\ge0\\)，对 \\(f^\\prime\\) 在任意两个内点之间用中值定理，即知 \\(f^\\prime\\) 单调不减。",
       "note": "原页列出定理，证明按前一条一阶导数判别法补全。",
       "kind": "theorem",
-      "is_new": true,
-      "id": 354
+      "is_new": false,
+      "id": 354,
+      "review_key": "16efeabe211602aaad618d6c"
     },
     {
       "anchor_id": 384,
@@ -5808,8 +5819,9 @@
       "proof": "拐点两侧凸性相反，故 \\(f^\\prime\\) 的单调方向在两侧相反。由于 \\(f^{\\prime\\prime}(x_0)\\) 存在，\\(f^\\prime\\) 在 \\(x_0\\) 连续，因而 \\(f^\\prime\\) 在 \\(x_0\\) 取局部极值。对 \\(f^\\prime\\) 用 Fermat 原理，得到 \\(f^{\\prime\\prime}(x_0)=0\\)。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 355
+      "is_new": false,
+      "id": 355,
+      "review_key": "b04ec67723d9d546e5d525ae"
     },
     {
       "anchor_id": 385,
@@ -5822,9 +5834,10 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
+      "is_new": false,
       "figure": "figures/derivative-302.png",
-      "id": 356
+      "id": 356,
+      "review_key": "53ac67e43c57b318e265d4a7"
     },
     {
       "anchor_id": 386,
@@ -5838,8 +5851,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 357
+      "is_new": false,
+      "id": 357,
+      "review_key": "e988bfcdf6b3b0c717c8db00"
     },
     {
       "anchor_id": 387,
@@ -5853,8 +5867,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 358
+      "is_new": false,
+      "id": 358,
+      "review_key": "fd3ce307c223da6f5cfa7ab5"
     },
     {
       "anchor_id": 388,
@@ -5867,8 +5882,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 359
+      "is_new": false,
+      "id": 359,
+      "review_key": "6a301e21644bde620d539663"
     },
     {
       "anchor_id": 389,
@@ -5882,8 +5898,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 360
+      "is_new": false,
+      "id": 360,
+      "review_key": "8970a92042e87c5605cf3043"
     },
     {
       "anchor_id": 390,
@@ -5896,8 +5913,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 361
+      "is_new": false,
+      "id": 361,
+      "review_key": "ad00a78ac82b9e1529e52671"
     },
     {
       "anchor_id": 391,
@@ -5911,8 +5929,9 @@
       "proof": "若 \\(n\\) 为偶数，按前述极值判别，\\(f^{(n)}(x_0)<0\\) 时取极大值，\\(f^{(n)}(x_0)>0\\) 时取极小值。若 \\(n\\) 为奇数，则 \\(n\\ge3\\)。在 \\(x_0\\) 对 \\(f^{\\prime\\prime}\\) 作 Peano 型展开，得 \\(f^{\\prime\\prime}(x)=\\frac{f^{(n)}(x_0)}{(n-2)!}(x-x_0)^{n-2}+o((x-x_0)^{n-2})\\)。因为 \\(n-2\\) 是奇数且系数非零，二阶导数在 \\(x_0\\) 左右异号，故两侧凸性相反，所给点为拐点。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 362
+      "is_new": false,
+      "id": 362,
+      "review_key": "fa94ad81c7d7af29bbaea3a9"
     },
     {
       "anchor_id": 392,
@@ -5925,8 +5944,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 363
+      "is_new": false,
+      "id": 363,
+      "review_key": "88f1a3a78015097fe2c8533e"
     },
     {
       "anchor_id": 393,
@@ -5940,8 +5960,9 @@
       "proof": "由于 \\((\\ln x)^{\\prime\\prime}=-1/x^2<0\\)，对数函数上凸。由 Jensen 不等式，\\(\\ln(\\sum_i\\lambda_i x_i)\\ge\\sum_i\\lambda_i\\ln x_i=\\ln(\\prod_i x_i^{\\lambda_i})\\)。两边取指数即得结论。取 \\(\\lambda_i=1/n\\)，有 \\((x_1+\\cdots+x_n)/n\\ge\\sqrt[n]{x_1\\cdots x_n}\\)。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 364
+      "is_new": false,
+      "id": 364,
+      "review_key": "20e6269045e3dc7283623cb2"
     },
     {
       "anchor_id": 394,
@@ -5954,8 +5975,9 @@
       "proof": "对下凸函数 \\(e^x\\) 应用两点 Jensen 不等式，权重取 \\(1/p,1/q\\)，两点取 \\(\\ln(a^p),\\ln(b^q)\\)。于是 \\(ab=\\exp\\!\\left(\\frac1p\\ln(a^p)+\\frac1q\\ln(b^q)\\right)\\le\\frac1p a^p+\\frac1q b^q\\)。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 365
+      "is_new": false,
+      "id": 365,
+      "review_key": "077fdef4e3fb2ca0411a7bb0"
     },
     {
       "anchor_id": 395,
@@ -5968,8 +5990,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 366
+      "is_new": false,
+      "id": 366,
+      "review_key": "887725956a860a93867dc71e"
     },
     {
       "anchor_id": 396,
@@ -5982,8 +6005,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 367
+      "is_new": false,
+      "id": 367,
+      "review_key": "7585abd28a048bc588fb3841"
     },
     {
       "anchor_id": 397,
@@ -5996,8 +6020,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 368
+      "is_new": false,
+      "id": 368,
+      "review_key": "550db60aae6a1de17bc1ffc0"
     },
     {
       "anchor_id": 398,
@@ -6010,8 +6035,9 @@
       "proof": "由定义，\\(f(x)-(kx+b)\\to0\\)。两边除以 \\(x\\) 并用 \\(b/x\\to0\\)，得 \\(k=\\lim f(x)/x\\)。斜率确定后，\\(b=\\lim(f(x)-kx)\\)。反过来，若两个极限有限且 \\(k\\ne0\\)，定义即成立。正负无穷要分别取极限；若 \\(k=0\\) 且 \\(b\\) 有限，则得到水平渐近线。",
       "note": "",
       "kind": "theorem",
-      "is_new": true,
-      "id": 369
+      "is_new": false,
+      "id": 369,
+      "review_key": "0bb5ad114ffb36fac7243ede"
     },
     {
       "anchor_id": 399,
@@ -6024,8 +6050,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 370
+      "is_new": false,
+      "id": 370,
+      "review_key": "ff2a2a05b2c1f54d4d3c577b"
     },
     {
       "anchor_id": 400,
@@ -6038,8 +6065,9 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
-      "is_new": true,
-      "id": 371
+      "is_new": false,
+      "id": 371,
+      "review_key": "1a7f76ed300d9fc77cfee7c0"
     },
     {
       "anchor_id": 401,
@@ -6052,15 +6080,49 @@
       "proof": "",
       "note": "",
       "kind": "exercise",
+      "is_new": false,
+      "id": 372,
+      "review_key": "6baecf68c290f1ba9372c3b4"
+    },
+    {
+      "pages": [
+        313,
+        314
+      ],
+      "section": "渐近线",
+      "kind": "theorem",
+      "original_label": "例（无编号）",
+      "text": "设 \\(f\\in C^2(\\mathbb R)\\) 为下凸函数，且曲线 \\(y=f(x)\\) 在 \\(x\\to+\\infty\\) 时有斜渐近线 \\(y=kx+b\\)。证明：对任意 \\(x\\in\\mathbb R\\)，有 \\(f(x)\\ge kx+b\\)。",
+      "proof": "令 \\(g(x)=f(x)-(kx+b)\\)。由斜渐近线的定义，\\(\\lim_{x\\to+\\infty}g(x)=0\\)；由下凸性，\\(g^{\\prime\\prime}=f^{\\prime\\prime}\\ge0\\)。若有 \\(x_0\\) 使 \\(g^\\prime(x_0)>0\\)，则对所有 \\(x>x_0\\)，由泰勒公式得 \\(g(x)\\ge g(x_0)+g^\\prime(x_0)(x-x_0)\\)，从而 \\(g(x)\\to+\\infty\\)，与上述极限矛盾。因此 \\(g^\\prime\\le0\\)。任取 \\(x\\)，有 \\(g(x)\\ge\\lim_{t\\to+\\infty}g(t)=0\\)。",
+      "answer": "",
+      "note": "第313页黑字题干写 \\(x\\to x_0\\)，同页蓝字证明多处写 \\(x\\to+\\infty\\)，此处按蓝字整理。原页红字反证写 \\(g^\\prime(x)\\to+\\infty\\)；由正斜率的线性下界实际推出 \\(g(x)\\to+\\infty\\)，整理证明已更正。第314页首为结论。",
       "is_new": true,
-      "id": 372
+      "anchor_id": 402,
+      "review_key": "669aacc49cd995c17cc6bfcc",
+      "id": 373
+    },
+    {
+      "pages": [
+        315
+      ],
+      "section": "曲率",
+      "kind": "theorem",
+      "original_label": "弧微分（原页无编号）",
+      "text": "推导曲线 \\(y=f(x)\\) 沿 \\(x\\) 增大方向的弧微分公式。",
+      "proof": "弧长微分满足 \\(ds^2=dx^2+dy^2\\)。在 \\(x\\) 增大的方向，代入 \\(dy=f^\\prime(x)\\,dx\\) 即得 \\(ds=\\sqrt{1+[f^\\prime(x)]^2}\\,dx\\)。若只取无向长度元，则写为 \\(ds=\\sqrt{1+[f^\\prime(x)]^2}\\,|dx|\\)。",
+      "answer": "",
+      "note": "第315页“曲率／弧微分”标题下有弦、弧和直角三角形示意图。此为原页公式推导，未标例号。",
+      "is_new": true,
+      "anchor_id": 403,
+      "review_key": "3488d16385103620b1cbef7a",
+      "id": 374
     },
     {
       "anchor_id": 345,
       "review_key": "505aff51c47c83f9147ed844",
       "pages": [
-        313,
-        314
+        316,
+        317
       ],
       "section": "不定积分与原函数",
       "kind": "theorem",
@@ -6070,13 +6132,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 373
+      "id": 375
     },
     {
       "anchor_id": 346,
       "review_key": "82035c47be1a8c69d13e6fed",
       "pages": [
-        315
+        318
       ],
       "section": "不定积分与原函数",
       "kind": "exercise",
@@ -6086,13 +6148,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 374
+      "id": 376
     },
     {
       "anchor_id": 347,
       "review_key": "cb7a8631aed6ed93db9f3192",
       "pages": [
-        315
+        318
       ],
       "section": "不定积分与原函数",
       "kind": "theorem",
@@ -6102,13 +6164,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 375
+      "id": 377
     },
     {
       "anchor_id": 348,
       "review_key": "5ff7b4f8082916dfb0e0a754",
       "pages": [
-        317
+        320
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6118,13 +6180,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 376
+      "id": 378
     },
     {
       "anchor_id": 349,
       "review_key": "cc1d79357bfbcb1312c3d721",
       "pages": [
-        317
+        320
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6134,13 +6196,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 377
+      "id": 379
     },
     {
       "anchor_id": 350,
       "review_key": "014d9c1da665370f405a5dc1",
       "pages": [
-        317
+        320
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6150,14 +6212,14 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 378
+      "id": 380
     },
     {
       "anchor_id": 351,
       "review_key": "6aad8fa69d489b0a4f6a1c51",
       "pages": [
-        317,
-        318
+        320,
+        321
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6167,13 +6229,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 379
+      "id": 381
     },
     {
       "anchor_id": 352,
       "review_key": "7b4608158caea17847bd0a49",
       "pages": [
-        318
+        321
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6183,13 +6245,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 380
+      "id": 382
     },
     {
       "anchor_id": 353,
       "review_key": "c8664c86f60c61a97ecd5f9f",
       "pages": [
-        318
+        321
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6199,13 +6261,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 381
+      "id": 383
     },
     {
       "anchor_id": 354,
       "review_key": "a547b2289feaff57468a5d4f",
       "pages": [
-        318
+        321
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6215,13 +6277,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 382
+      "id": 384
     },
     {
       "anchor_id": 355,
       "review_key": "aa4932a8c6923350f1a7f147",
       "pages": [
-        318
+        321
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6231,14 +6293,14 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 383
+      "id": 385
     },
     {
       "anchor_id": 356,
       "review_key": "03ab1f0a0d7d3127f460df31",
       "pages": [
-        318,
-        319
+        321,
+        322
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6248,13 +6310,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 384
+      "id": 386
     },
     {
       "anchor_id": 357,
       "review_key": "a95571789eb925c6e1bb2153",
       "pages": [
-        319
+        322
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6264,13 +6326,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 385
+      "id": 387
     },
     {
       "anchor_id": 358,
       "review_key": "9765ebc1bc77751d313c28e0",
       "pages": [
-        319
+        322
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6280,13 +6342,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 386
+      "id": 388
     },
     {
       "anchor_id": 359,
       "review_key": "478ff5cc57d9641134a58793",
       "pages": [
-        319
+        322
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6296,13 +6358,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 387
+      "id": 389
     },
     {
       "anchor_id": 360,
       "review_key": "3c41c2552447ac101b6d691a",
       "pages": [
-        319
+        322
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6312,13 +6374,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 388
+      "id": 390
     },
     {
       "anchor_id": 361,
       "review_key": "e7c4de34641ea5469c194404",
       "pages": [
-        320
+        323
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6328,13 +6390,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 389
+      "id": 391
     },
     {
       "anchor_id": 362,
       "review_key": "e9c6a84b134e12f03bd775bf",
       "pages": [
-        320
+        323
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6344,13 +6406,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 390
+      "id": 392
     },
     {
       "anchor_id": 363,
       "review_key": "6cc078e67a507ccd37f4a191",
       "pages": [
-        320
+        323
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6360,14 +6422,14 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 391
+      "id": 393
     },
     {
       "anchor_id": 364,
       "review_key": "e49dec65613efda5aadca823",
       "pages": [
-        320,
-        321
+        323,
+        324
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6377,13 +6439,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 392
+      "id": 394
     },
     {
       "anchor_id": 365,
       "review_key": "fdcd070958c71d552a75ccfe",
       "pages": [
-        321
+        324
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6393,13 +6455,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 393
+      "id": 395
     },
     {
       "anchor_id": 366,
       "review_key": "a0997e0cf4954999a5247254",
       "pages": [
-        321
+        324
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6409,13 +6471,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 394
+      "id": 396
     },
     {
       "anchor_id": 367,
       "review_key": "f429bbc05315c7afb1741b52",
       "pages": [
-        321
+        324
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6425,13 +6487,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 395
+      "id": 397
     },
     {
       "anchor_id": 368,
       "review_key": "54dfa7742b458364bd6f776b",
       "pages": [
-        322
+        325
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6441,13 +6503,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 396
+      "id": 398
     },
     {
       "anchor_id": 369,
       "review_key": "5458a0a2419c8a1ac5dfb447",
       "pages": [
-        322
+        325
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6457,13 +6519,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 397
+      "id": 399
     },
     {
       "anchor_id": 370,
       "review_key": "2261f43942c8f529b3629597",
       "pages": [
-        322
+        325
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6473,14 +6535,14 @@
       "answer": "",
       "note": "原页红字标注此题可合用例 21 与例 22。",
       "is_new": false,
-      "id": 398
+      "id": 400
     },
     {
       "anchor_id": 371,
       "review_key": "80c5cadf1c981d68bc9f5680",
       "pages": [
-        322,
-        323
+        325,
+        326
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6490,13 +6552,13 @@
       "answer": "",
       "note": "",
       "is_new": false,
-      "id": 399
+      "id": 401
     },
     {
       "anchor_id": 372,
       "review_key": "1c49b140ad6a7d447e59775f",
       "pages": [
-        323
+        326
       ],
       "section": "第一类换元法（凑微分法）",
       "kind": "exercise",
@@ -6504,9 +6566,618 @@
       "text": "求不定积分 \\(\\displaystyle\\int \\frac1{1+\\sin^2 x}\\,dx\\)。",
       "proof": "",
       "answer": "手写末两行：\\(-\\frac1{\\sqrt2}\\arctan\\frac{x}{\\sqrt2}+C=-\\frac{\\sqrt2}{2}\\arctan\\frac{\\sqrt2 x}{2}+C\\)。\n换元核对：上一行是 \\(-\\int \\frac{d(\\cot x)}{2+\\cot^2 x}\\)。若先将标准积分公式中的变量记为 \\(u=\\cot x\\)，代回原变量后得到 \\(-\\frac1{\\sqrt2}\\arctan\\left(\\frac{\\cot x}{\\sqrt2}\\right)+C\\)（在 \\(\\sin x\\ne0\\) 的区间内）。",
-      "note": "第 323 页的蓝字末行和红色积分公式均可在原图核对。",
+      "note": "第 326 页的蓝字末行和红色积分公式均可在原图核对。",
       "is_new": false,
-      "id": 400
+      "id": 402
+    },
+    {
+      "pages": [
+        326
+      ],
+      "original_label": "三星题（原笔记无编号）",
+      "section": "高阶导数",
+      "text": "设 \\(f(x)=5x^4-2|x|x^3\\)。若 \\(f^{(n)}(0)\\) 存在，求 \\(n\\) 的最大值。",
+      "answer": "原笔记给出 \\(n=3\\)。分段核对：在 \\(x\\ge0\\) 时 \\(f(x)=3x^4\\)，在 \\(x<0\\) 时 \\(f(x)=7x^4\\)。零点的一、二、三阶导数均为零。求四阶导时，三阶导数的差商从右趋于 \\(72\\)，从左趋于 \\(168\\)，故四阶导不存在。",
+      "note": "原例25下方另起一题，题首手绘三颗红星。",
+      "proof": "",
+      "kind": "exercise",
+      "is_new": true,
+      "anchor_id": 404,
+      "review_key": "9310d3207484e4462c0fb888",
+      "id": 403
+    },
+    {
+      "pages": [
+        327
+      ],
+      "section": "第二类换元法",
+      "original_label": "第二类换元公式（原页无编号）",
+      "kind": "theorem",
+      "text": "设 \\(f\\) 连续，\\(u=g(x)\\) 在所选区间上严格单调且有连续导数。从复合函数求导法则说明如何把 \\(\\int f(u)\\,du\\) 转成关于 \\(x\\) 的不定积分，再换回原变量。",
+      "proof": "设 \\(F^\\prime=f\\)。链式法则给出 \\(\\frac{d}{dx}F(g(x))=f(g(x))g^\\prime(x)\\)，所以 \\(\\int f(g(x))g^\\prime(x)\\,dx=F(g(x))+C\\)。若右边的换元积分算得 \\(H(x)+C\\)，可用所选区间上的反函数得到 \\(\\int f(u)\\,du=H(g^{-1}(u))+C\\)。原页举 \\(a>0\\)：取 \\(u=a\\cos\\theta\\)、\\(0\\le\\theta\\le\\pi\\) 时，\\(\\sqrt{a^2-u^2}=a\\sin\\theta\\)；取 \\(u=a\\sin t\\)、\\(-\\pi/2\\le t\\le\\pi/2\\) 时，根式为 \\(a\\cos t\\)。",
+      "answer": "",
+      "note": "原页“理论基础：复合函数求导”之后以箭头区分换元、凑微分，并标注“换元一一对应”。三角、倒数、整体、万能公式、双曲换元是方法清单，未拆作五道题。",
+      "is_new": true,
+      "anchor_id": 405,
+      "review_key": "3641b2b8a34b19d09f6002ba",
+      "id": 404
+    },
+    {
+      "pages": [
+        328
+      ],
+      "original_label": "例1",
+      "section": "第二类换元法",
+      "text": "设 \\(a>0\\)，求不定积分 \\(\\displaystyle\\int\\sqrt{a^2-x^2}\\,dx\\)。",
+      "answer": "令 \\(x=a\\cos\\theta\\)，\\(0<\\theta<\\pi\\)，则积分为 \\(-a^2\\int\\sin^2\\theta\\,d\\theta\\)。降幂积分，代回并把常数并入 \\(C\\)，得 \\(\\displaystyle\\frac{x}{2}\\sqrt{a^2-x^2}+\\frac{a^2}{2}\\arcsin\\frac{x}{a}+C\\)。",
+      "note": "第327页下半页列换元公式，第328页上半页给出例题和解答。",
+      "proof": "",
+      "kind": "exercise",
+      "is_new": true,
+      "anchor_id": 406,
+      "review_key": "e94011f86e76daede0dffe91",
+      "id": 405
+    },
+    {
+      "pages": [
+        328,
+        329
+      ],
+      "original_label": "例2",
+      "section": "第二类换元法",
+      "text": "设 \\(a>0\\)，求不定积分 \\(\\displaystyle\\int\\frac{dx}{\\sqrt{a^2+x^2}}\\)。",
+      "answer": "第328页用 \\(x=a\\tan\\theta\\)，原式化为 \\(\\int\\sec\\theta\\,d\\theta\\)。第329页改令 \\(x=a\\sinh t\\)，原式化为 \\(\\int dt=t+C\\)。两法都得 \\(\\ln(x+\\sqrt{x^2+a^2})+C\\)。",
+      "note": "第329页“再求例2”是同一例题的第二种解法。",
+      "proof": "",
+      "kind": "exercise",
+      "is_new": true,
+      "anchor_id": 407,
+      "review_key": "fbf0e991075e42c311341fd1",
+      "id": 406
+    },
+    {
+      "pages": [
+        330,
+        331
+      ],
+      "section": "第二类换元法",
+      "kind": "exercise",
+      "original_label": "例3",
+      "text": "求不定积分 \\(\\displaystyle I=\\int\\frac{dx}{\\sqrt{x^2-a^2}}\\)，其中 \\(a>0\\)。",
+      "proof": "",
+      "answer": "在 \\(x>a\\) 与 \\(x<-a\\) 两个区间分别取 \\(x=a\\sec t\\)，根式化为 \\(a|\\tan t|\\)。当 \\(0<t<\\pi/2\\) 时积分化为 \\(\\int\\sec t\\,dt\\)；当 \\(\\pi/2<t<\\pi\\) 时化为 \\(-\\int\\sec t\\,dt\\)。利用 \\((x-\\sqrt{x^2-a^2})(x+\\sqrt{x^2-a^2})=a^2\\) 吸收常数后，两支均可写成 \\(\\ln|x+\\sqrt{x^2-a^2}|+C\\)，积分常数可分别取值。",
+      "note": "第330页分两支代换，第331页第一行接写第二支的统一结果。",
+      "is_new": true,
+      "anchor_id": 408,
+      "review_key": "d526277008f44d5a9386549e",
+      "id": 407
+    },
+    {
+      "pages": [
+        331,
+        332
+      ],
+      "section": "第二类换元法",
+      "kind": "exercise",
+      "original_label": "例4",
+      "text": "求不定积分 \\(\\displaystyle I=\\int\\frac{dx}{x^2\\sqrt{1+x^2}}\\)。",
+      "proof": "",
+      "answer": "用 \\(x=\\tan\\theta\\)，其中 \\(-\\pi/2<\\theta<\\pi/2\\)、\\(\\theta\\ne0\\)，积分化为 \\(\\int(\\cos\\theta/\\sin^2\\theta)\\,d\\theta=-1/\\sin\\theta+C=-\\sqrt{1+x^2}/x+C\\)。原页另一法令 \\(x=1/t\\)，所得 \\(-\\int |t|/\\sqrt{1+t^2}\\,dt\\) 按 \\(t\\) 的正负分类后得到同一表达式。",
+      "note": "第331页两种解法，第332页页首接写倒数换元法的负半轴结论。",
+      "is_new": true,
+      "anchor_id": 409,
+      "review_key": "18113439a59bcfd904cd97e4",
+      "id": 408
+    },
+    {
+      "pages": [
+        332
+      ],
+      "section": "第二类换元法",
+      "kind": "exercise",
+      "original_label": "例5",
+      "text": "求不定积分 \\(\\displaystyle\\int\\frac{dx}{\\sqrt{e^x+1}}\\)。",
+      "proof": "",
+      "answer": "令 \\(t=\\sqrt{e^x+1}>1\\)，则 \\(dx=2t\\,dt/(t^2-1)\\)，积分化为 \\(\\int[1/(t-1)-1/(t+1)]\\,dt=\\ln|(t-1)/(t+1)|+C\\)。代回得 \\(\\ln\\left|\\frac{\\sqrt{e^x+1}-1}{\\sqrt{e^x+1}+1}\\right|+C\\)。原页第二法提出 \\(e^{-x/2}\\) 并令 \\(u=e^{-x/2}\\)，得 \\(-2\\ln(e^{-x/2}+\\sqrt{e^{-x}+1})+C\\)。",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 410,
+      "review_key": "f4d76b1fcd112e60ffc82efe",
+      "id": 409
+    },
+    {
+      "pages": [
+        332,
+        333
+      ],
+      "section": "第二类换元法",
+      "kind": "exercise",
+      "original_label": "例6",
+      "text": "求不定积分 \\(\\displaystyle\\int\\frac{dx}{e^x+e^{x/2}}\\)。",
+      "proof": "",
+      "answer": "令 \\(t=e^{-x/2}\\)，用 \\(dt=-\\tfrac12e^{-x/2}\\,dx\\) 化为 \\(-2\\int \\frac{t}{1+t}\\,dt=-2[t-\\ln(1+t)]+C\\)。代回得 \\(-2[e^{-x/2}-\\ln(1+e^{-x/2})]+C\\)。",
+      "note": "第332页底部起题，第333页顶部完成换元。",
+      "is_new": true,
+      "anchor_id": 411,
+      "review_key": "60e710dd7721eca157f075a1",
+      "id": 410
+    },
+    {
+      "pages": [
+        333
+      ],
+      "section": "第二类换元法",
+      "kind": "exercise",
+      "original_label": "例7",
+      "text": "求不定积分 \\(\\displaystyle\\int\\frac{dx}{5+4\\sin x}\\)。",
+      "proof": "",
+      "answer": "按原页用万能代换 \\(t=\\tan(x/2)\\)，则 \\(\\sin x=2t/(1+t^2)\\)，\\(dx=2\\,dt/(1+t^2)\\)。积分化为 \\(2\\int dt/(5t^2+8t+5)=\\tfrac25\\int dt/[(t+4/5)^2+9/25]\\)，得 \\(\\tfrac23\\arctan\\!\\left(\\frac{5\\tan(x/2)+4}{3}\\right)+C\\)。该表达式在半角代换可用的各区间成立。",
+      "note": "第333页例7旁有两枚红星及“万能公式”标注。",
+      "is_new": true,
+      "anchor_id": 412,
+      "review_key": "1377dbb7cf4b2380804600df",
+      "id": 411
+    },
+    {
+      "pages": [
+        334
+      ],
+      "section": "分部积分法",
+      "kind": "theorem",
+      "original_label": "分部积分（原页无编号）",
+      "text": "设函数 \\(f,g\\) 在同一区间上有连续导数，从乘积求导公式推出 \\(\\displaystyle\\int g\\,df=fg-\\int f\\,dg\\)。",
+      "proof": "由 \\((fg)^\\prime=f^\\prime g+fg^\\prime\\) 得 \\(f^\\prime g=(fg)^\\prime-fg^\\prime\\)。两边积分，得到 \\(\\int f^\\prime(x)g(x)\\,dx=f(x)g(x)-\\int f(x)g^\\prime(x)\\,dx\\)。两边原函数按相差常数理解。",
+      "answer": "",
+      "note": "原页标题“分部积分”，未编定理号。开头黑字乘积求导式中的符号按下行推导校正。",
+      "is_new": true,
+      "anchor_id": 413,
+      "review_key": "22db05a006c2bfd70ef57652",
+      "id": 412
+    },
+    {
+      "pages": [
+        334,
+        335,
+        342
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例1",
+      "text": "求不定积分 \\(\\displaystyle\\int x^2e^x\\,dx\\)。",
+      "proof": "",
+      "answer": "先算 \\(\\int x^2\\,d(e^x)=x^2e^x-2\\int xe^x\\,dx\\)，再用 \\(\\int xe^x\\,dx=xe^x-e^x+C\\)，得 \\((x^2-2x+2)e^x+C\\)。第342页的表格法把 \\(x^2\\) 连续求导为 \\(2x,2,0\\)，把 \\(e^x\\) 连续积分仍得 \\(e^x\\)，将斜向乘积以正、负、正相加，得到同一结果。",
+      "note": "第335页页首续解。第342页下半写“再求例1”，为本题的表格法。",
+      "is_new": true,
+      "anchor_id": 414,
+      "review_key": "fd642973ad426ea95b187a2b",
+      "id": 413
+    },
+    {
+      "pages": [
+        335
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例2",
+      "text": "求不定积分 \\(\\displaystyle\\int\\ln x\\,dx\\)。",
+      "proof": "",
+      "answer": "在 \\(x>0\\) 上，把 \\(1\\) 积分、\\(\\ln x\\) 求导，得到 \\(x\\ln x-\\int x\\cdot\\frac1x\\,dx=x\\ln x-x+C\\)。",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 415,
+      "review_key": "8d38cf3119ca9a74b8ed4570",
+      "id": 414
+    },
+    {
+      "pages": [
+        335
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例3",
+      "text": "求不定积分 \\(\\displaystyle\\int\\arcsin x\\,dx\\)。",
+      "proof": "",
+      "answer": "分部积分得 \\(x\\arcsin x-\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx\\)。令 \\(t=1-x^2\\)，后一积分为 \\(-\\sqrt{1-x^2}+C\\)。故原式为 \\(x\\arcsin x+\\sqrt{1-x^2}+C\\)。",
+      "note": "本题正文末式正确。页右“小模型”处若写成正根号，求导可见应取负号。",
+      "is_new": true,
+      "anchor_id": 416,
+      "review_key": "eaab8c89f62bc666069620c6",
+      "id": 415
+    },
+    {
+      "pages": [
+        335
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例4",
+      "text": "求不定积分 \\(\\displaystyle\\int\\arctan x\\,dx\\)。",
+      "proof": "",
+      "answer": "分部积分得 \\(x\\arctan x-\\int\\frac{x}{1+x^2}\\,dx=x\\arctan x-\\frac12\\ln(1+x^2)+C\\)。",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 417,
+      "review_key": "8d9a149752f37889b77b2ed7",
+      "id": 416
+    },
+    {
+      "pages": [
+        335,
+        336
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例5",
+      "text": "求不定积分 \\(\\displaystyle\\int x\\arctan x\\,dx\\)。",
+      "proof": "",
+      "answer": "令 \\(dv=x\\,dx\\)，则 \\(v=x^2/2\\)。原式为 \\(\\frac{x^2}{2}\\arctan x-\\frac12\\int\\frac{x^2}{1+x^2}\\,dx\\)。因 \\(\\frac{x^2}{1+x^2}=1-\\frac1{1+x^2}\\)，结果为 \\(\\frac{x^2+1}{2}\\arctan x-\\frac{x}{2}+C\\)。",
+      "note": "原页标“例5”，最后一行在第336页页首。该页紧接着另有一道同号例题。",
+      "is_new": true,
+      "anchor_id": 418,
+      "review_key": "8b2c16911d720505e2113a16",
+      "id": 417
+    },
+    {
+      "pages": [
+        336
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例5",
+      "text": "求不定积分 \\(\\displaystyle\\int\\sec^3x\\,dx\\)。",
+      "proof": "",
+      "answer": "记所求积分为 \\(I\\)。把 \\(\\sec^2x\\,dx\\) 写成 \\(d(\\tan x)\\)，分部积分得 \\(I=\\sec x\\tan x-\\int\\sec x\\tan^2x\\,dx\\)。利用 \\(\\tan^2x=\\sec^2x-1\\)，得 \\(2I=\\sec x\\tan x+\\int\\sec x\\,dx\\)，故 \\(I=\\tfrac12\\sec x\\tan x+\\tfrac12\\ln|\\sec x+\\tan x|+C\\)。",
+      "note": "第336页带星号的原题号也是“例5”，与第335页末的反正切积分区分。 在各个余弦非零的区间上计算。",
+      "is_new": true,
+      "anchor_id": 419,
+      "review_key": "8b6ed01651126ca08b36249a",
+      "id": 418
+    },
+    {
+      "pages": [
+        336,
+        337
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例6",
+      "text": "求不定积分 \\(\\displaystyle I=\\int e^x\\sin x\\,dx\\)。",
+      "proof": "",
+      "answer": "取 \\(\\sin x\\,dx=-d(\\cos x)\\)，得到 \\(I=-e^x\\cos x+\\int e^x\\cos x\\,dx\\)。再分部积分，后一项为 \\(e^x\\sin x-I\\)，所以 \\(I=\\frac{e^x}{2}(\\sin x-\\cos x)+C\\)。另一做法先取 \\(e^x\\,dx=d(e^x)\\)，两次分部积分后得到同一等式。",
+      "note": "第336页以星号标记，第二种解法续至第337页页首。",
+      "is_new": true,
+      "anchor_id": 420,
+      "review_key": "fa35c5a4588ec6dfe82ea7f8",
+      "id": 419
+    },
+    {
+      "pages": [
+        337
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例7",
+      "text": "求不定积分 \\(\\displaystyle I=\\int\\sin(\\ln x)\\,dx\\)。",
+      "proof": "",
+      "answer": "设 \\(J=\\int\\cos(\\ln x)\\,dx\\)。分部积分分别给出 \\(I=x\\sin(\\ln x)-J\\) 及 \\(J=x\\cos(\\ln x)+I\\)。整理得 \\(I=\\tfrac{x}{2}[\\sin(\\ln x)-\\cos(\\ln x)]+C\\)，其中 \\(x>0\\)。也可令 \\(t=\\ln x\\)，将题目化为 \\(\\int e^t\\sin t\\,dt\\) 后代回。",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 421,
+      "review_key": "a493addc37ab7db35b1e5dac",
+      "id": 420
+    },
+    {
+      "pages": [
+        338
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例8",
+      "text": "求不定积分 \\(\\displaystyle I=\\int\\frac{xe^x}{(1+x)^2}\\,dx\\)。",
+      "proof": "",
+      "answer": "因 \\(\\frac{dx}{(1+x)^2}=-d\\!\\left(\\frac1{1+x}\\right)\\)，分部积分得 \\(I=-\\frac{xe^x}{1+x}+\\int\\frac{(x+1)e^x}{1+x}\\,dx=\\frac{e^x}{1+x}+C\\)，其中 \\(x\\ne-1\\)。",
+      "note": "原页倒数第二行写有积分常数，最后一行化简时省略；此处补齐。",
+      "is_new": true,
+      "anchor_id": 422,
+      "review_key": "6e237c0d3899cc47d1d95db9",
+      "id": 421
+    },
+    {
+      "pages": [
+        338
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例9",
+      "text": "求不定积分 \\(\\displaystyle I=\\int\\frac{x^2e^x}{(2+x)^2}\\,dx\\)。",
+      "proof": "",
+      "answer": "由 \\(\\frac{dx}{(2+x)^2}=-d\\!\\left(\\frac1{2+x}\\right)\\) 得 \\(I=-\\frac{x^2e^x}{2+x}+\\int\\frac{(x^2+2x)e^x}{2+x}\\,dx=-\\frac{x^2e^x}{2+x}+xe^x-e^x+C\\)，其中 \\(x\\ne-2\\)。",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 423,
+      "review_key": "ebed8a4b7f2e57974619439f",
+      "id": 422
+    },
+    {
+      "pages": [
+        338,
+        339
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "original_label": "例10",
+      "text": "求不定积分 \\(\\displaystyle I=\\int\\frac{xe^x}{\\sqrt{1+e^x}}\\,dx\\)。",
+      "proof": "",
+      "answer": "设 \\(t=\\sqrt{1+e^x}>1\\)。先分部积分，得 \\(I=2xt-2\\int t\\,dx\\)。又 \\(e^x=t^2-1\\)，故 \\(\\int t\\,dx=\\int\\frac{2t^2}{t^2-1}\\,dt=2t+\\ln\\left|\\frac{t-1}{t+1}\\right|+C\\)。代回得 \\(2(x-2)\\sqrt{1+e^x}-2\\ln\\left|\\frac{\\sqrt{1+e^x}-1}{\\sqrt{1+e^x}+1}\\right|+C\\)。",
+      "note": "第338页末起题，第339页上半续解。第339页红字中间一行写成 \\(2t-\\ln|(t-1)/(t+1)|+C\\)，其中对数前应为加号；下一行代回变量时已写成加号，原页最后的总答案正确。",
+      "is_new": true,
+      "anchor_id": 424,
+      "review_key": "8f589d8d14b30746d5d50b54",
+      "id": 423
+    },
+    {
+      "original_label": "例11",
+      "pages": [
+        339
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "设 \\(a>0\\)，求不定积分 \\(\\displaystyle I=\\int\\ln\\!\\left(x+\\sqrt{x^2+a^2}\\right)\\,dx\\)。",
+      "answer": "对数的导数为 \\(1/\\sqrt{x^2+a^2}\\)。分部积分得 \\(\\displaystyle I=x\\ln\\!\\left(x+\\sqrt{x^2+a^2}\\right)-\\int\\frac{x}{\\sqrt{x^2+a^2}}\\,dx=x\\ln\\!\\left(x+\\sqrt{x^2+a^2}\\right)-\\sqrt{x^2+a^2}+C\\)。",
+      "note": "",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 425,
+      "review_key": "5404635a94d4bbc2e5ce52fe",
+      "id": 424
+    },
+    {
+      "original_label": "例12",
+      "pages": [
+        339,
+        340
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "设 \\(a>0\\)，求不定积分 \\(\\displaystyle I=\\int\\sqrt{x^2+a^2}\\,dx\\)。",
+      "answer": "法一：令 \\(x=a\\tan\\theta\\)，\\(-\\pi/2<\\theta<\\pi/2\\)，得到 \\(I=a^2\\int\\sec^3\\theta\\,d\\theta\\)，代回即可。法二：分部积分得 \\(I=x\\sqrt{x^2+a^2}-\\int x^2/\\sqrt{x^2+a^2}\\,dx\\)。以 \\(x^2=(x^2+a^2)-a^2\\) 拆分并移项，得 \\(\\displaystyle I=\\frac{x}{2}\\sqrt{x^2+a^2}+\\frac{a^2}{2}\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+C\\)。",
+      "note": "",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 426,
+      "review_key": "4fef20aeca9d871b3f1008a9",
+      "id": 425
+    },
+    {
+      "original_label": "例13",
+      "pages": [
+        340,
+        341
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "设 \\(\\displaystyle I_n=\\int\\sin^n x\\,dx\\)，推导 \\(I_n\\) 与 \\(I_{n-2}\\) 的关系。",
+      "answer": "对整数 \\(n\\ge2\\)，将 \\(I_n\\) 写成 \\(-\\int\\sin^{n-1}x\\,d(\\cos x)\\)。分部积分并用 \\(\\cos^2x=1-\\sin^2x\\)，得 \\(I_n=-\\sin^{n-1}x\\cos x+(n-1)(I_{n-2}-I_n)\\)。所以 \\(\\displaystyle I_n=-\\frac{\\sin^{n-1}x\\cos x}{n}+\\frac{n-1}{n}I_{n-2}\\)（相差积分常数）。初值为 \\(I_1=-\\cos x+C\\)，\\(\\displaystyle I_2=\\frac{x}{2}-\\frac{\\sin(2x)}4+C\\)。",
+      "note": "",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 427,
+      "review_key": "122cfe7a5cd36aaeba1e8b1f",
+      "id": 426
+    },
+    {
+      "original_label": "例14",
+      "pages": [
+        341
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "设 \\(\\displaystyle I_n=\\int\\tan^n x\\,dx\\)，推导 \\(I_n\\) 与 \\(I_{n-2}\\) 的关系。",
+      "answer": "对整数 \\(n\\ge2\\)，在 \\(\\cos x\\ne0\\) 的区间上有 \\(\\tan^2x=\\sec^2x-1\\)。于是 \\(\\displaystyle I_n=\\int\\tan^{n-2}x\\,d(\\tan x)-I_{n-2}=\\frac{\\tan^{n-1}x}{n-1}-I_{n-2}\\)（相差积分常数）。初值：\\(I_1=-\\ln|\\cos x|+C\\)，\\(I_2=\\tan x-x+C\\)。",
+      "note": "",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 428,
+      "review_key": "9af4738accf9efbaa720d7fb",
+      "id": 427
+    },
+    {
+      "original_label": "例15",
+      "pages": [
+        341,
+        342
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "设 \\(a>0\\)，\\(\\displaystyle I_n=\\int\\frac{dx}{(x^2+a^2)^n}\\)，推导 \\(I_n\\) 与 \\(I_{n+1}\\) 的关系。",
+      "answer": "分部积分，\\(\\displaystyle I_n=\\frac{x}{(x^2+a^2)^n}+2n\\int\\frac{x^2}{(x^2+a^2)^{n+1}}\\,dx\\)。把 \\(x^2\\) 写成 \\((x^2+a^2)-a^2\\)，最后一项变为 \\(2n(I_n-a^2I_{n+1})\\)。故 \\(\\displaystyle I_{n+1}=\\frac{(2n-1)I_n+x/(x^2+a^2)^n}{2na^2}\\)（\\(n\\ge1\\)，相差积分常数）。初值为 \\(\\displaystyle I_1=\\frac1a\\arctan\\frac xa+C\\)。",
+      "note": "原页分部积分后的乘积项 \\(x/(x^2+a^2)^n\\) 后多写了 \\(dx\\)，整理时删去该微分符号。",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 429,
+      "review_key": "6f289565372a1b622cd94eb1",
+      "id": 428
+    },
+    {
+      "original_label": "例16",
+      "pages": [
+        343
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "求不定积分 \\(\\displaystyle I=\\int x^4e^{2x}\\,dx\\)。",
+      "answer": "对 \\(x^4\\) 逐次求导，对 \\(e^{2x}\\) 逐次积分，按交错符号合并，得 \\(\\displaystyle I=e^{2x}\\left(\\frac{x^4}{2}-x^3+\\frac{3x^2}{2}-\\frac{3x}{2}+\\frac34\\right)+C\\)。",
+      "note": "",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 430,
+      "review_key": "3190fed6cecaeba2eff2a570",
+      "id": 429
+    },
+    {
+      "original_label": "例17",
+      "pages": [
+        343
+      ],
+      "section": "分部积分法",
+      "kind": "exercise",
+      "text": "求不定积分 \\(\\displaystyle I=\\int e^{2x}\\sin(3x)\\,dx\\)。",
+      "answer": "原页两次分部积分，得到 \\(\\displaystyle I=\\tfrac12e^{2x}\\sin(3x)-\\tfrac34e^{2x}\\cos(3x)-\\tfrac94 I\\)（略去积分常数）。整理得 \\(\\displaystyle I=\\frac{e^{2x}}{13}\\bigl(2\\sin(3x)-3\\cos(3x)\\bigr)+C\\)。",
+      "note": "原页止于含 I 的等式，最后一步为移项整理。",
+      "proof": "",
+      "is_new": true,
+      "anchor_id": 431,
+      "review_key": "ad3fce9b2d462b52f61fb20d",
+      "id": 430
+    },
+    {
+      "pages": [
+        344,
+        345
+      ],
+      "section": "有理函数积分",
+      "original_label": "四类简单有理函数积分（原页小项 i–iv）",
+      "kind": "exercise",
+      "text": "归纳四类简单有理函数的积分法：\\(\\int\\frac{A}{ax+b}\\,dx\\)、\\(\\int\\frac{A}{(ax+b)^k}\\,dx\\)、\\(\\int\\frac{Bx+C_0}{Q(x)}\\,dx\\)、\\(\\int\\frac{Bx+C_0}{Q(x)^n}\\,dx\\)。其中 \\(a\\ne0\\)，第二类取 \\(k\\ne1\\)，\\(Q(x)=px^2+qx+r\\)、\\(p\\ne0\\)；后二类先讨论不可约二次因子，第四类取整数 \\(n\\ge2\\)。",
+      "proof": "",
+      "answer": "前两类令 \\(u=ax+b\\)，分别得 \\(\\frac Aa\\ln|ax+b|+K\\) 和 \\(\\frac{A}{a(1-k)}(ax+b)^{1-k}+K\\)。后二类令 \\(D=4pr-q^2>0\\)，分子拆作 \\(Bx+C_0=\\lambda Q^\\prime+\\mu\\)，其中 \\(\\lambda=B/(2p)\\)、\\(\\mu=C_0-\\lambda q\\)。第三类得 \\(\\lambda\\ln|Q|+\\mu J_1+K\\)，其中 \\(J_1=\\frac2{\\sqrt D}\\arctan\\frac{2px+q}{\\sqrt D}\\)。第四类得 \\(\\frac{\\lambda}{1-n}Q^{1-n}+\\mu J_n+K\\)，其中 \\(J_n=\\int Q^{-n}\\,dx\\)。把 \\(Q=\\frac{(2px+q)^2+D}{4p}\\) 配方后，\\(J_n\\) 化为常数倍的 \\(\\int(t^2+D)^{-n}\\,dt\\)，可用分部积分递推。各式在相应被积函数的连续区间内成立。",
+      "note": "第344页以 i–iv 列出四类，第345页上方给出第四类的具体例子并指向例15的递推。第四类旁原稿写判别式大于零，与第三类的不可约二次因子条件相冲突；这里按不可约分类取小于零。若照原稿取大于零，分母可在实数内分解，再拆成前两类。通式计算是根据原页步骤补全。",
+      "is_new": true,
+      "anchor_id": 432,
+      "review_key": "4f01d53966d6ebc66e342e09",
+      "id": 431
+    },
+    {
+      "pages": [
+        344
+      ],
+      "section": "有理函数积分",
+      "kind": "exercise",
+      "original_label": "e.g.",
+      "text": "求不定积分 \\[\\int\\frac{x+1}{x^2-x+1}\\,dx.\\]",
+      "proof": "",
+      "answer": "分母配方为 \\((x-\\tfrac12)^2+\\tfrac34\\)，分子拆为 \\((x-\\tfrac12)+\\tfrac32\\)。分别积分得 \\[\\frac12\\ln(x^2-x+1)+\\sqrt3\\arctan\\frac{2x-1}{\\sqrt3}+C.\\]",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 433,
+      "review_key": "b7855927c578e304a54b99d1",
+      "id": 432
+    },
+    {
+      "pages": [
+        345
+      ],
+      "section": "有理函数积分",
+      "kind": "exercise",
+      "original_label": "例",
+      "text": "求不定积分 \\[I_n=\\int\\frac{x+1}{(x^2+x+1)^n}\\,dx,\\qquad n\\in\\mathbb N^*.\\]",
+      "proof": "",
+      "answer": "令 \\(Q=x^2+x+1\\)。由 \\(x+1=\\tfrac12(2x+1)+\\tfrac12\\)，当 \\(n>1\\) 时，\\[I_n=\\frac{Q^{1-n}}{2(1-n)}+\\frac12 J_n,\\qquad J_n=\\int\\frac{dx}{[(x+\\tfrac12)^2+\\tfrac34]^n}.\\]令 \\(t=x+\\tfrac12\\)，则 \\(J_1=\\tfrac2{\\sqrt3}\\arctan\\tfrac{2t}{\\sqrt3}\\)，\\(J_n=\\tfrac{2t}{3(n-1)Q^{n-1}}+\\tfrac{2(2n-3)}{3(n-1)}J_{n-1}\\)（略去积分常数）。当 \\(n=1\\) 时，\\(I_1=\\tfrac12\\ln Q+\\tfrac12 J_1+C\\)。",
+      "note": "原页将剩余积分标为“同例15”。递推式及 n＝1 的情形为誊写时补全。",
+      "is_new": true,
+      "anchor_id": 434,
+      "review_key": "79e876b13a5322978a80380a",
+      "id": 433
+    },
+    {
+      "pages": [
+        345,
+        346
+      ],
+      "section": "有理函数积分",
+      "kind": "exercise",
+      "original_label": "例1",
+      "text": "求不定积分 \\[\\int\\frac{x^3+x^2+x+1}{x^2+2x+3}\\,dx.\\]",
+      "proof": "",
+      "answer": "多项式相除得商 \\(x-1\\)、余数 \\(4\\)。用 \\(x^2+2x+3=(x+1)^2+2\\)，积分得 \\[\\frac{x^2}{2}-x+2\\sqrt2\\arctan\\frac{x+1}{\\sqrt2}+C.\\]",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 435,
+      "review_key": "ba97c8a764cfd11fc0733911",
+      "id": 434
+    },
+    {
+      "pages": [
+        346,
+        347
+      ],
+      "section": "有理函数积分",
+      "kind": "theorem",
+      "original_label": "定理",
+      "text": "设 \\(Q(x)\\) 为非常数实系数多项式。证明：在实数范围内，\\(Q(x)\\) 可分解为首项系数与若干一次因式、判别式 \\(\\Delta<0\\) 的实二次因式之积。",
+      "proof": "由代数学基本定理，若 \\(Q\\) 的次数为 \\(n\\)，则在复数域中可写成 \\(Q(x)=a_n\\prod_{j=1}^{n}(x-z_j)\\)，重根按重数计。实根给出实一次因式。实系数多项式的非实根成共轭对且重数相同。对每一对非实根 \\(z=u+iv\\) 和 \\(\\bar z=u-iv\\)，有 \\[(x-z)(x-\\bar z)=x^2-2u x+u^2+v^2.\\]其判别式为 \\(-4v^2<0\\)。逐对合并非实根对应的因式，即得所证分解。",
+      "answer": "",
+      "note": "原页的“引理1（代数学基本定理）”作为已知结论引用：\\(n\\) 次多项式在复数域中有 \\(n\\) 个根，重根按重数计算。第347页共轭因式乘积的一次项误写为正号，此处按乘法展开订正。",
+      "is_new": true,
+      "anchor_id": 436,
+      "review_key": "fd7f18ebdf55460b1e611929",
+      "id": 435
+    },
+    {
+      "pages": [
+        346,
+        347
+      ],
+      "section": "有理函数积分",
+      "kind": "theorem",
+      "original_label": "引理2",
+      "text": "实系数一元 \\(n\\) 次方程 \\(Q(x)=0\\) 的非实根共轭成对。证明：若 \\(z\\) 是一个非实根，则 \\(\\bar z\\) 也是根。",
+      "proof": "设 \\(Q(x)=a_n x^n+\\cdots+a_1 x+a_0\\)，各系数均为实数。对 \\(Q(z)=0\\) 两边取共轭，得到 \\[0=\\overline{Q(z)}=a_n\\bar z^{\\,n}+\\cdots+a_1\\bar z+a_0=Q(\\bar z).\\]因 \\(z\\) 非实，\\(z\\ne\\bar z\\)，故二者构成一对不同的根。",
+      "answer": "",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 437,
+      "review_key": "e687aefccbee63ab5c84af70",
+      "id": 436
+    },
+    {
+      "pages": [
+        348
+      ],
+      "section": "有理函数积分",
+      "kind": "exercise",
+      "original_label": "例1",
+      "text": "将 \\(x^4+1\\) 在 \\(\\mathbb R\\) 内分解因式。",
+      "proof": "",
+      "answer": "令 \\(x^4=-1\\)。四个根的模均为 1，辐角为 \\(\\theta_k=\\tfrac\\pi4+k\\tfrac\\pi2\\)（\\(k=0,1,2,3\\)）。将共轭根对应的因式两两合并，得到 \\[x^4+1=(x^2-\\sqrt2 x+1)(x^2+\\sqrt2 x+1).\\]",
+      "note": "",
+      "is_new": true,
+      "anchor_id": 438,
+      "review_key": "8781efe214e136072dfcb7bc",
+      "id": 437
+    },
+    {
+      "pages": [
+        348
+      ],
+      "section": "有理函数积分",
+      "original_label": "棣莫弗公式（原页右栏，无编号）",
+      "kind": "theorem",
+      "text": "设 \\(z=r(\\cos\\theta+i\\sin\\theta)\\)。从复数三角形式的乘法推出正整数 \\(n\\) 次幂的棣莫弗公式。",
+      "proof": "两复数的三角形式相乘，按正弦、余弦和角公式合并，可得 \\(z_1z_2=r_1r_2[\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)]\\)。因而 \\(n=1\\) 时公式成立；若 \\(z^n=r^n[\\cos(n\\theta)+i\\sin(n\\theta)]\\)，再乘 \\(z\\) 即将模乘以 \\(r\\)、辐角增加 \\(\\theta\\)，得到 \\(z^{n+1}=r^{n+1}[\\cos((n+1)\\theta)+i\\sin((n+1)\\theta)]\\)。归纳可得结论。",
+      "answer": "",
+      "note": "第348页右栏独立列出三角形式、两数乘法与棣莫弗公式，为左侧分解多项式的工具。归纳步骤按右栏乘法公式补全。",
+      "is_new": true,
+      "anchor_id": 439,
+      "review_key": "7c7616e3d7f1d65013be7e96",
+      "id": 438
+    },
+    {
+      "pages": [
+        349,
+        350
+      ],
+      "section": "有理函数积分",
+      "kind": "exercise",
+      "original_label": "例1",
+      "text": "求不定积分 \\(I=\\displaystyle\\int\\frac{x^3+1}{x^3-5x^2+6x}\\,dx\\)。",
+      "proof": "",
+      "answer": "分母分解为 \\(x(x-2)(x-3)\\)。分子比分母多出 \\(5x^2-6x+1\\)，先用多项式除法，再将真分式拆成部分分式，令 \\[\\frac{5x^2-6x+1}{x(x-2)(x-3)}=\\frac{A}{x}+\\frac{B}{x-2}+\\frac{D}{x-3}.\\] 通分后分别代入 \\(x=0,2,3\\)，得 \\(6A=1,-2B=9,3D=28\\)。逐项积分得 \\[I=x+\\frac16\\ln|x|-\\frac92\\ln|x-2|+\\frac{28}{3}\\ln|x-3|+C.\\]",
+      "note": "第 349 页给出题面与分式分解，第 350 页上方写出积分结果。原页用 A、B、C 表示三个待定系数，此处将第三个系数记作 D，并在原页末式补上积分常数。在不含 0、2、3 的各区间内成立。",
+      "is_new": true,
+      "anchor_id": 440,
+      "review_key": "6fbd301e14e1cef480f68556",
+      "id": 439
     }
   ]
 }
