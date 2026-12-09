@@ -21,6 +21,11 @@ jobs:
       - name: Unpack static website
         run: |
           mkdir -p _site
+          for first in updates/*/*.zip.part-000; do
+            [ -e "$first" ] || continue
+            archive="${first%.part-000}"
+            cat "$archive".part-* > "$archive"
+          done
           for archive in site-part-*.zip; do unzip -q -o "$archive" -d _site; done
           for archive in updates/*/*.zip; do unzip -q -o "$archive" -d _site; done
           test -s _site/index.html

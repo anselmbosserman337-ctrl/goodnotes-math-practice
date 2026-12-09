@@ -1,6 +1,6 @@
 # 工科数学分析 · 题库阅读版
 
-共 439 组，按原笔记顺序排列。点章节进入，题号旁的页码可打开 Goodnotes 手写原页。
+共 450 组，按原笔记顺序排列。点章节进入，题号旁的页码可打开 Goodnotes 手写原页。
 
 [打开可保存复习记录的网页版](https://anselmbosserman337-ctrl.github.io/goodnotes-math-practice/)
 
@@ -43,4 +43,5 @@
 - [高阶导数](chapter-35.md)（403–403）
 - [第二类换元法](chapter-36.md)（404–411）
 - [分部积分法](chapter-37.md)（412–430）
-- [有理函数积分](chapter-38.md)（431–439）
+- [有理函数积分](chapter-38.md)（431–444）
+- [定积分（Riemann 积分）](chapter-39.md)（445–450）

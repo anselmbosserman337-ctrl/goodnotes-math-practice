@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "snapshot_date": "2026-12-05",
+    "snapshot_date": "2026-12-09",
     "source_url": "https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z",
-    "source_page_count": 353,
-    "last_content_page": 350,
-    "exercise_count": 342,
-    "theorem_proof_count": 97
+    "source_page_count": 361,
+    "last_content_page": 360,
+    "exercise_count": 351,
+    "theorem_proof_count": 99
   },
   "questions": [
     {
@@ -6096,7 +6096,7 @@
       "proof": "令 \\(g(x)=f(x)-(kx+b)\\)。由斜渐近线的定义，\\(\\lim_{x\\to+\\infty}g(x)=0\\)；由下凸性，\\(g^{\\prime\\prime}=f^{\\prime\\prime}\\ge0\\)。若有 \\(x_0\\) 使 \\(g^\\prime(x_0)>0\\)，则对所有 \\(x>x_0\\)，由泰勒公式得 \\(g(x)\\ge g(x_0)+g^\\prime(x_0)(x-x_0)\\)，从而 \\(g(x)\\to+\\infty\\)，与上述极限矛盾。因此 \\(g^\\prime\\le0\\)。任取 \\(x\\)，有 \\(g(x)\\ge\\lim_{t\\to+\\infty}g(t)=0\\)。",
       "answer": "",
       "note": "第313页黑字题干写 \\(x\\to x_0\\)，同页蓝字证明多处写 \\(x\\to+\\infty\\)，此处按蓝字整理。原页红字反证写 \\(g^\\prime(x)\\to+\\infty\\)；由正斜率的线性下界实际推出 \\(g(x)\\to+\\infty\\)，整理证明已更正。第314页首为结论。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 402,
       "review_key": "669aacc49cd995c17cc6bfcc",
       "id": 373
@@ -6112,7 +6112,7 @@
       "proof": "弧长微分满足 \\(ds^2=dx^2+dy^2\\)。在 \\(x\\) 增大的方向，代入 \\(dy=f^\\prime(x)\\,dx\\) 即得 \\(ds=\\sqrt{1+[f^\\prime(x)]^2}\\,dx\\)。若只取无向长度元，则写为 \\(ds=\\sqrt{1+[f^\\prime(x)]^2}\\,|dx|\\)。",
       "answer": "",
       "note": "第315页“曲率／弧微分”标题下有弦、弧和直角三角形示意图。此为原页公式推导，未标例号。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 403,
       "review_key": "3488d16385103620b1cbef7a",
       "id": 374
@@ -6581,7 +6581,7 @@
       "note": "原例25下方另起一题，题首手绘三颗红星。",
       "proof": "",
       "kind": "exercise",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 404,
       "review_key": "9310d3207484e4462c0fb888",
       "id": 403
@@ -6597,7 +6597,7 @@
       "proof": "设 \\(F^\\prime=f\\)。链式法则给出 \\(\\frac{d}{dx}F(g(x))=f(g(x))g^\\prime(x)\\)，所以 \\(\\int f(g(x))g^\\prime(x)\\,dx=F(g(x))+C\\)。若右边的换元积分算得 \\(H(x)+C\\)，可用所选区间上的反函数得到 \\(\\int f(u)\\,du=H(g^{-1}(u))+C\\)。原页举 \\(a>0\\)：取 \\(u=a\\cos\\theta\\)、\\(0\\le\\theta\\le\\pi\\) 时，\\(\\sqrt{a^2-u^2}=a\\sin\\theta\\)；取 \\(u=a\\sin t\\)、\\(-\\pi/2\\le t\\le\\pi/2\\) 时，根式为 \\(a\\cos t\\)。",
       "answer": "",
       "note": "原页“理论基础：复合函数求导”之后以箭头区分换元、凑微分，并标注“换元一一对应”。三角、倒数、整体、万能公式、双曲换元是方法清单，未拆作五道题。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 405,
       "review_key": "3641b2b8a34b19d09f6002ba",
       "id": 404
@@ -6613,7 +6613,7 @@
       "note": "第327页下半页列换元公式，第328页上半页给出例题和解答。",
       "proof": "",
       "kind": "exercise",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 406,
       "review_key": "e94011f86e76daede0dffe91",
       "id": 405
@@ -6630,7 +6630,7 @@
       "note": "第329页“再求例2”是同一例题的第二种解法。",
       "proof": "",
       "kind": "exercise",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 407,
       "review_key": "fbf0e991075e42c311341fd1",
       "id": 406
@@ -6647,7 +6647,7 @@
       "proof": "",
       "answer": "在 \\(x>a\\) 与 \\(x<-a\\) 两个区间分别取 \\(x=a\\sec t\\)，根式化为 \\(a|\\tan t|\\)。当 \\(0<t<\\pi/2\\) 时积分化为 \\(\\int\\sec t\\,dt\\)；当 \\(\\pi/2<t<\\pi\\) 时化为 \\(-\\int\\sec t\\,dt\\)。利用 \\((x-\\sqrt{x^2-a^2})(x+\\sqrt{x^2-a^2})=a^2\\) 吸收常数后，两支均可写成 \\(\\ln|x+\\sqrt{x^2-a^2}|+C\\)，积分常数可分别取值。",
       "note": "第330页分两支代换，第331页第一行接写第二支的统一结果。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 408,
       "review_key": "d526277008f44d5a9386549e",
       "id": 407
@@ -6664,7 +6664,7 @@
       "proof": "",
       "answer": "用 \\(x=\\tan\\theta\\)，其中 \\(-\\pi/2<\\theta<\\pi/2\\)、\\(\\theta\\ne0\\)，积分化为 \\(\\int(\\cos\\theta/\\sin^2\\theta)\\,d\\theta=-1/\\sin\\theta+C=-\\sqrt{1+x^2}/x+C\\)。原页另一法令 \\(x=1/t\\)，所得 \\(-\\int |t|/\\sqrt{1+t^2}\\,dt\\) 按 \\(t\\) 的正负分类后得到同一表达式。",
       "note": "第331页两种解法，第332页页首接写倒数换元法的负半轴结论。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 409,
       "review_key": "18113439a59bcfd904cd97e4",
       "id": 408
@@ -6680,7 +6680,7 @@
       "proof": "",
       "answer": "令 \\(t=\\sqrt{e^x+1}>1\\)，则 \\(dx=2t\\,dt/(t^2-1)\\)，积分化为 \\(\\int[1/(t-1)-1/(t+1)]\\,dt=\\ln|(t-1)/(t+1)|+C\\)。代回得 \\(\\ln\\left|\\frac{\\sqrt{e^x+1}-1}{\\sqrt{e^x+1}+1}\\right|+C\\)。原页第二法提出 \\(e^{-x/2}\\) 并令 \\(u=e^{-x/2}\\)，得 \\(-2\\ln(e^{-x/2}+\\sqrt{e^{-x}+1})+C\\)。",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 410,
       "review_key": "f4d76b1fcd112e60ffc82efe",
       "id": 409
@@ -6697,7 +6697,7 @@
       "proof": "",
       "answer": "令 \\(t=e^{-x/2}\\)，用 \\(dt=-\\tfrac12e^{-x/2}\\,dx\\) 化为 \\(-2\\int \\frac{t}{1+t}\\,dt=-2[t-\\ln(1+t)]+C\\)。代回得 \\(-2[e^{-x/2}-\\ln(1+e^{-x/2})]+C\\)。",
       "note": "第332页底部起题，第333页顶部完成换元。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 411,
       "review_key": "60e710dd7721eca157f075a1",
       "id": 410
@@ -6713,7 +6713,7 @@
       "proof": "",
       "answer": "按原页用万能代换 \\(t=\\tan(x/2)\\)，则 \\(\\sin x=2t/(1+t^2)\\)，\\(dx=2\\,dt/(1+t^2)\\)。积分化为 \\(2\\int dt/(5t^2+8t+5)=\\tfrac25\\int dt/[(t+4/5)^2+9/25]\\)，得 \\(\\tfrac23\\arctan\\!\\left(\\frac{5\\tan(x/2)+4}{3}\\right)+C\\)。该表达式在半角代换可用的各区间成立。",
       "note": "第333页例7旁有两枚红星及“万能公式”标注。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 412,
       "review_key": "1377dbb7cf4b2380804600df",
       "id": 411
@@ -6729,7 +6729,7 @@
       "proof": "由 \\((fg)^\\prime=f^\\prime g+fg^\\prime\\) 得 \\(f^\\prime g=(fg)^\\prime-fg^\\prime\\)。两边积分，得到 \\(\\int f^\\prime(x)g(x)\\,dx=f(x)g(x)-\\int f(x)g^\\prime(x)\\,dx\\)。两边原函数按相差常数理解。",
       "answer": "",
       "note": "原页标题“分部积分”，未编定理号。开头黑字乘积求导式中的符号按下行推导校正。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 413,
       "review_key": "22db05a006c2bfd70ef57652",
       "id": 412
@@ -6747,7 +6747,7 @@
       "proof": "",
       "answer": "先算 \\(\\int x^2\\,d(e^x)=x^2e^x-2\\int xe^x\\,dx\\)，再用 \\(\\int xe^x\\,dx=xe^x-e^x+C\\)，得 \\((x^2-2x+2)e^x+C\\)。第342页的表格法把 \\(x^2\\) 连续求导为 \\(2x,2,0\\)，把 \\(e^x\\) 连续积分仍得 \\(e^x\\)，将斜向乘积以正、负、正相加，得到同一结果。",
       "note": "第335页页首续解。第342页下半写“再求例1”，为本题的表格法。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 414,
       "review_key": "fd642973ad426ea95b187a2b",
       "id": 413
@@ -6763,7 +6763,7 @@
       "proof": "",
       "answer": "在 \\(x>0\\) 上，把 \\(1\\) 积分、\\(\\ln x\\) 求导，得到 \\(x\\ln x-\\int x\\cdot\\frac1x\\,dx=x\\ln x-x+C\\)。",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 415,
       "review_key": "8d38cf3119ca9a74b8ed4570",
       "id": 414
@@ -6779,7 +6779,7 @@
       "proof": "",
       "answer": "分部积分得 \\(x\\arcsin x-\\int\\frac{x}{\\sqrt{1-x^2}}\\,dx\\)。令 \\(t=1-x^2\\)，后一积分为 \\(-\\sqrt{1-x^2}+C\\)。故原式为 \\(x\\arcsin x+\\sqrt{1-x^2}+C\\)。",
       "note": "本题正文末式正确。页右“小模型”处若写成正根号，求导可见应取负号。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 416,
       "review_key": "eaab8c89f62bc666069620c6",
       "id": 415
@@ -6795,7 +6795,7 @@
       "proof": "",
       "answer": "分部积分得 \\(x\\arctan x-\\int\\frac{x}{1+x^2}\\,dx=x\\arctan x-\\frac12\\ln(1+x^2)+C\\)。",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 417,
       "review_key": "8d9a149752f37889b77b2ed7",
       "id": 416
@@ -6812,7 +6812,7 @@
       "proof": "",
       "answer": "令 \\(dv=x\\,dx\\)，则 \\(v=x^2/2\\)。原式为 \\(\\frac{x^2}{2}\\arctan x-\\frac12\\int\\frac{x^2}{1+x^2}\\,dx\\)。因 \\(\\frac{x^2}{1+x^2}=1-\\frac1{1+x^2}\\)，结果为 \\(\\frac{x^2+1}{2}\\arctan x-\\frac{x}{2}+C\\)。",
       "note": "原页标“例5”，最后一行在第336页页首。该页紧接着另有一道同号例题。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 418,
       "review_key": "8b2c16911d720505e2113a16",
       "id": 417
@@ -6828,7 +6828,7 @@
       "proof": "",
       "answer": "记所求积分为 \\(I\\)。把 \\(\\sec^2x\\,dx\\) 写成 \\(d(\\tan x)\\)，分部积分得 \\(I=\\sec x\\tan x-\\int\\sec x\\tan^2x\\,dx\\)。利用 \\(\\tan^2x=\\sec^2x-1\\)，得 \\(2I=\\sec x\\tan x+\\int\\sec x\\,dx\\)，故 \\(I=\\tfrac12\\sec x\\tan x+\\tfrac12\\ln|\\sec x+\\tan x|+C\\)。",
       "note": "第336页带星号的原题号也是“例5”，与第335页末的反正切积分区分。 在各个余弦非零的区间上计算。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 419,
       "review_key": "8b6ed01651126ca08b36249a",
       "id": 418
@@ -6845,7 +6845,7 @@
       "proof": "",
       "answer": "取 \\(\\sin x\\,dx=-d(\\cos x)\\)，得到 \\(I=-e^x\\cos x+\\int e^x\\cos x\\,dx\\)。再分部积分，后一项为 \\(e^x\\sin x-I\\)，所以 \\(I=\\frac{e^x}{2}(\\sin x-\\cos x)+C\\)。另一做法先取 \\(e^x\\,dx=d(e^x)\\)，两次分部积分后得到同一等式。",
       "note": "第336页以星号标记，第二种解法续至第337页页首。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 420,
       "review_key": "fa35c5a4588ec6dfe82ea7f8",
       "id": 419
@@ -6861,7 +6861,7 @@
       "proof": "",
       "answer": "设 \\(J=\\int\\cos(\\ln x)\\,dx\\)。分部积分分别给出 \\(I=x\\sin(\\ln x)-J\\) 及 \\(J=x\\cos(\\ln x)+I\\)。整理得 \\(I=\\tfrac{x}{2}[\\sin(\\ln x)-\\cos(\\ln x)]+C\\)，其中 \\(x>0\\)。也可令 \\(t=\\ln x\\)，将题目化为 \\(\\int e^t\\sin t\\,dt\\) 后代回。",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 421,
       "review_key": "a493addc37ab7db35b1e5dac",
       "id": 420
@@ -6877,7 +6877,7 @@
       "proof": "",
       "answer": "因 \\(\\frac{dx}{(1+x)^2}=-d\\!\\left(\\frac1{1+x}\\right)\\)，分部积分得 \\(I=-\\frac{xe^x}{1+x}+\\int\\frac{(x+1)e^x}{1+x}\\,dx=\\frac{e^x}{1+x}+C\\)，其中 \\(x\\ne-1\\)。",
       "note": "原页倒数第二行写有积分常数，最后一行化简时省略；此处补齐。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 422,
       "review_key": "6e237c0d3899cc47d1d95db9",
       "id": 421
@@ -6893,7 +6893,7 @@
       "proof": "",
       "answer": "由 \\(\\frac{dx}{(2+x)^2}=-d\\!\\left(\\frac1{2+x}\\right)\\) 得 \\(I=-\\frac{x^2e^x}{2+x}+\\int\\frac{(x^2+2x)e^x}{2+x}\\,dx=-\\frac{x^2e^x}{2+x}+xe^x-e^x+C\\)，其中 \\(x\\ne-2\\)。",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 423,
       "review_key": "ebed8a4b7f2e57974619439f",
       "id": 422
@@ -6910,7 +6910,7 @@
       "proof": "",
       "answer": "设 \\(t=\\sqrt{1+e^x}>1\\)。先分部积分，得 \\(I=2xt-2\\int t\\,dx\\)。又 \\(e^x=t^2-1\\)，故 \\(\\int t\\,dx=\\int\\frac{2t^2}{t^2-1}\\,dt=2t+\\ln\\left|\\frac{t-1}{t+1}\\right|+C\\)。代回得 \\(2(x-2)\\sqrt{1+e^x}-2\\ln\\left|\\frac{\\sqrt{1+e^x}-1}{\\sqrt{1+e^x}+1}\\right|+C\\)。",
       "note": "第338页末起题，第339页上半续解。第339页红字中间一行写成 \\(2t-\\ln|(t-1)/(t+1)|+C\\)，其中对数前应为加号；下一行代回变量时已写成加号，原页最后的总答案正确。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 424,
       "review_key": "8f589d8d14b30746d5d50b54",
       "id": 423
@@ -6926,7 +6926,7 @@
       "answer": "对数的导数为 \\(1/\\sqrt{x^2+a^2}\\)。分部积分得 \\(\\displaystyle I=x\\ln\\!\\left(x+\\sqrt{x^2+a^2}\\right)-\\int\\frac{x}{\\sqrt{x^2+a^2}}\\,dx=x\\ln\\!\\left(x+\\sqrt{x^2+a^2}\\right)-\\sqrt{x^2+a^2}+C\\)。",
       "note": "",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 425,
       "review_key": "5404635a94d4bbc2e5ce52fe",
       "id": 424
@@ -6943,7 +6943,7 @@
       "answer": "法一：令 \\(x=a\\tan\\theta\\)，\\(-\\pi/2<\\theta<\\pi/2\\)，得到 \\(I=a^2\\int\\sec^3\\theta\\,d\\theta\\)，代回即可。法二：分部积分得 \\(I=x\\sqrt{x^2+a^2}-\\int x^2/\\sqrt{x^2+a^2}\\,dx\\)。以 \\(x^2=(x^2+a^2)-a^2\\) 拆分并移项，得 \\(\\displaystyle I=\\frac{x}{2}\\sqrt{x^2+a^2}+\\frac{a^2}{2}\\ln\\left(x+\\sqrt{x^2+a^2}\\right)+C\\)。",
       "note": "",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 426,
       "review_key": "4fef20aeca9d871b3f1008a9",
       "id": 425
@@ -6960,7 +6960,7 @@
       "answer": "对整数 \\(n\\ge2\\)，将 \\(I_n\\) 写成 \\(-\\int\\sin^{n-1}x\\,d(\\cos x)\\)。分部积分并用 \\(\\cos^2x=1-\\sin^2x\\)，得 \\(I_n=-\\sin^{n-1}x\\cos x+(n-1)(I_{n-2}-I_n)\\)。所以 \\(\\displaystyle I_n=-\\frac{\\sin^{n-1}x\\cos x}{n}+\\frac{n-1}{n}I_{n-2}\\)（相差积分常数）。初值为 \\(I_1=-\\cos x+C\\)，\\(\\displaystyle I_2=\\frac{x}{2}-\\frac{\\sin(2x)}4+C\\)。",
       "note": "",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 427,
       "review_key": "122cfe7a5cd36aaeba1e8b1f",
       "id": 426
@@ -6976,7 +6976,7 @@
       "answer": "对整数 \\(n\\ge2\\)，在 \\(\\cos x\\ne0\\) 的区间上有 \\(\\tan^2x=\\sec^2x-1\\)。于是 \\(\\displaystyle I_n=\\int\\tan^{n-2}x\\,d(\\tan x)-I_{n-2}=\\frac{\\tan^{n-1}x}{n-1}-I_{n-2}\\)（相差积分常数）。初值：\\(I_1=-\\ln|\\cos x|+C\\)，\\(I_2=\\tan x-x+C\\)。",
       "note": "",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 428,
       "review_key": "9af4738accf9efbaa720d7fb",
       "id": 427
@@ -6993,7 +6993,7 @@
       "answer": "分部积分，\\(\\displaystyle I_n=\\frac{x}{(x^2+a^2)^n}+2n\\int\\frac{x^2}{(x^2+a^2)^{n+1}}\\,dx\\)。把 \\(x^2\\) 写成 \\((x^2+a^2)-a^2\\)，最后一项变为 \\(2n(I_n-a^2I_{n+1})\\)。故 \\(\\displaystyle I_{n+1}=\\frac{(2n-1)I_n+x/(x^2+a^2)^n}{2na^2}\\)（\\(n\\ge1\\)，相差积分常数）。初值为 \\(\\displaystyle I_1=\\frac1a\\arctan\\frac xa+C\\)。",
       "note": "原页分部积分后的乘积项 \\(x/(x^2+a^2)^n\\) 后多写了 \\(dx\\)，整理时删去该微分符号。",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 429,
       "review_key": "6f289565372a1b622cd94eb1",
       "id": 428
@@ -7009,7 +7009,7 @@
       "answer": "对 \\(x^4\\) 逐次求导，对 \\(e^{2x}\\) 逐次积分，按交错符号合并，得 \\(\\displaystyle I=e^{2x}\\left(\\frac{x^4}{2}-x^3+\\frac{3x^2}{2}-\\frac{3x}{2}+\\frac34\\right)+C\\)。",
       "note": "",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 430,
       "review_key": "3190fed6cecaeba2eff2a570",
       "id": 429
@@ -7025,7 +7025,7 @@
       "answer": "原页两次分部积分，得到 \\(\\displaystyle I=\\tfrac12e^{2x}\\sin(3x)-\\tfrac34e^{2x}\\cos(3x)-\\tfrac94 I\\)（略去积分常数）。整理得 \\(\\displaystyle I=\\frac{e^{2x}}{13}\\bigl(2\\sin(3x)-3\\cos(3x)\\bigr)+C\\)。",
       "note": "原页止于含 I 的等式，最后一步为移项整理。",
       "proof": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 431,
       "review_key": "ad3fce9b2d462b52f61fb20d",
       "id": 430
@@ -7042,7 +7042,7 @@
       "proof": "",
       "answer": "前两类令 \\(u=ax+b\\)，分别得 \\(\\frac Aa\\ln|ax+b|+K\\) 和 \\(\\frac{A}{a(1-k)}(ax+b)^{1-k}+K\\)。后二类令 \\(D=4pr-q^2>0\\)，分子拆作 \\(Bx+C_0=\\lambda Q^\\prime+\\mu\\)，其中 \\(\\lambda=B/(2p)\\)、\\(\\mu=C_0-\\lambda q\\)。第三类得 \\(\\lambda\\ln|Q|+\\mu J_1+K\\)，其中 \\(J_1=\\frac2{\\sqrt D}\\arctan\\frac{2px+q}{\\sqrt D}\\)。第四类得 \\(\\frac{\\lambda}{1-n}Q^{1-n}+\\mu J_n+K\\)，其中 \\(J_n=\\int Q^{-n}\\,dx\\)。把 \\(Q=\\frac{(2px+q)^2+D}{4p}\\) 配方后，\\(J_n\\) 化为常数倍的 \\(\\int(t^2+D)^{-n}\\,dt\\)，可用分部积分递推。各式在相应被积函数的连续区间内成立。",
       "note": "第344页以 i–iv 列出四类，第345页上方给出第四类的具体例子并指向例15的递推。第四类旁原稿写判别式大于零，与第三类的不可约二次因子条件相冲突；这里按不可约分类取小于零。若照原稿取大于零，分母可在实数内分解，再拆成前两类。通式计算是根据原页步骤补全。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 432,
       "review_key": "4f01d53966d6ebc66e342e09",
       "id": 431
@@ -7058,7 +7058,7 @@
       "proof": "",
       "answer": "分母配方为 \\((x-\\tfrac12)^2+\\tfrac34\\)，分子拆为 \\((x-\\tfrac12)+\\tfrac32\\)。分别积分得 \\[\\frac12\\ln(x^2-x+1)+\\sqrt3\\arctan\\frac{2x-1}{\\sqrt3}+C.\\]",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 433,
       "review_key": "b7855927c578e304a54b99d1",
       "id": 432
@@ -7074,7 +7074,7 @@
       "proof": "",
       "answer": "令 \\(Q=x^2+x+1\\)。由 \\(x+1=\\tfrac12(2x+1)+\\tfrac12\\)，当 \\(n>1\\) 时，\\[I_n=\\frac{Q^{1-n}}{2(1-n)}+\\frac12 J_n,\\qquad J_n=\\int\\frac{dx}{[(x+\\tfrac12)^2+\\tfrac34]^n}.\\]令 \\(t=x+\\tfrac12\\)，则 \\(J_1=\\tfrac2{\\sqrt3}\\arctan\\tfrac{2t}{\\sqrt3}\\)，\\(J_n=\\tfrac{2t}{3(n-1)Q^{n-1}}+\\tfrac{2(2n-3)}{3(n-1)}J_{n-1}\\)（略去积分常数）。当 \\(n=1\\) 时，\\(I_1=\\tfrac12\\ln Q+\\tfrac12 J_1+C\\)。",
       "note": "原页将剩余积分标为“同例15”。递推式及 n＝1 的情形为誊写时补全。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 434,
       "review_key": "79e876b13a5322978a80380a",
       "id": 433
@@ -7091,7 +7091,7 @@
       "proof": "",
       "answer": "多项式相除得商 \\(x-1\\)、余数 \\(4\\)。用 \\(x^2+2x+3=(x+1)^2+2\\)，积分得 \\[\\frac{x^2}{2}-x+2\\sqrt2\\arctan\\frac{x+1}{\\sqrt2}+C.\\]",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 435,
       "review_key": "ba97c8a764cfd11fc0733911",
       "id": 434
@@ -7108,7 +7108,7 @@
       "proof": "由代数学基本定理，若 \\(Q\\) 的次数为 \\(n\\)，则在复数域中可写成 \\(Q(x)=a_n\\prod_{j=1}^{n}(x-z_j)\\)，重根按重数计。实根给出实一次因式。实系数多项式的非实根成共轭对且重数相同。对每一对非实根 \\(z=u+iv\\) 和 \\(\\bar z=u-iv\\)，有 \\[(x-z)(x-\\bar z)=x^2-2u x+u^2+v^2.\\]其判别式为 \\(-4v^2<0\\)。逐对合并非实根对应的因式，即得所证分解。",
       "answer": "",
       "note": "原页的“引理1（代数学基本定理）”作为已知结论引用：\\(n\\) 次多项式在复数域中有 \\(n\\) 个根，重根按重数计算。第347页共轭因式乘积的一次项误写为正号，此处按乘法展开订正。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 436,
       "review_key": "fd7f18ebdf55460b1e611929",
       "id": 435
@@ -7125,7 +7125,7 @@
       "proof": "设 \\(Q(x)=a_n x^n+\\cdots+a_1 x+a_0\\)，各系数均为实数。对 \\(Q(z)=0\\) 两边取共轭，得到 \\[0=\\overline{Q(z)}=a_n\\bar z^{\\,n}+\\cdots+a_1\\bar z+a_0=Q(\\bar z).\\]因 \\(z\\) 非实，\\(z\\ne\\bar z\\)，故二者构成一对不同的根。",
       "answer": "",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 437,
       "review_key": "e687aefccbee63ab5c84af70",
       "id": 436
@@ -7141,7 +7141,7 @@
       "proof": "",
       "answer": "令 \\(x^4=-1\\)。四个根的模均为 1，辐角为 \\(\\theta_k=\\tfrac\\pi4+k\\tfrac\\pi2\\)（\\(k=0,1,2,3\\)）。将共轭根对应的因式两两合并，得到 \\[x^4+1=(x^2-\\sqrt2 x+1)(x^2+\\sqrt2 x+1).\\]",
       "note": "",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 438,
       "review_key": "8781efe214e136072dfcb7bc",
       "id": 437
@@ -7157,7 +7157,7 @@
       "proof": "两复数的三角形式相乘，按正弦、余弦和角公式合并，可得 \\(z_1z_2=r_1r_2[\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)]\\)。因而 \\(n=1\\) 时公式成立；若 \\(z^n=r^n[\\cos(n\\theta)+i\\sin(n\\theta)]\\)，再乘 \\(z\\) 即将模乘以 \\(r\\)、辐角增加 \\(\\theta\\)，得到 \\(z^{n+1}=r^{n+1}[\\cos((n+1)\\theta)+i\\sin((n+1)\\theta)]\\)。归纳可得结论。",
       "answer": "",
       "note": "第348页右栏独立列出三角形式、两数乘法与棣莫弗公式，为左侧分解多项式的工具。归纳步骤按右栏乘法公式补全。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 439,
       "review_key": "7c7616e3d7f1d65013be7e96",
       "id": 438
@@ -7174,10 +7174,164 @@
       "proof": "",
       "answer": "分母分解为 \\(x(x-2)(x-3)\\)。分子比分母多出 \\(5x^2-6x+1\\)，先用多项式除法，再将真分式拆成部分分式，令 \\[\\frac{5x^2-6x+1}{x(x-2)(x-3)}=\\frac{A}{x}+\\frac{B}{x-2}+\\frac{D}{x-3}.\\] 通分后分别代入 \\(x=0,2,3\\)，得 \\(6A=1,-2B=9,3D=28\\)。逐项积分得 \\[I=x+\\frac16\\ln|x|-\\frac92\\ln|x-2|+\\frac{28}{3}\\ln|x-3|+C.\\]",
       "note": "第 349 页给出题面与分式分解，第 350 页上方写出积分结果。原页用 A、B、C 表示三个待定系数，此处将第三个系数记作 D，并在原页末式补上积分常数。在不含 0、2、3 的各区间内成立。",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 440,
       "review_key": "6fbd301e14e1cef480f68556",
-      "id": 439
+    "id": 439
+  },
+  {
+    "pages": [350, 351],
+    "section": "有理函数积分",
+    "kind": "exercise",
+    "original_label": "例2",
+    "text": "求不定积分 \\(I=\\displaystyle\\int\\frac{5x^2-6x+1}{x(x-2)(x-3)^2}\\,dx\\)。",
+    "proof": "",
+    "answer": "作部分分式分解 \\[\\frac{5x^2-6x+1}{x(x-2)(x-3)^2}=\\frac{A}{x}+\\frac{B}{x-2}+\\frac{C}{x-3}+\\frac{D}{(x-3)^2}.\\] 代入 \\(x=0,2,3\\) 得 \\(A=-\\tfrac1{18},B=\\tfrac92,D=\\tfrac{28}{3}\\)，再比较系数得 \\(C=-\\tfrac{40}{9}\\)。逐项积分：\\[I=-\\frac1{18}\\ln|x|+\\frac92\\ln|x-2|-\\frac{40}{9}\\ln|x-3|-\\frac{28}{3(x-3)}+C.\\]",
+    "note": "第350页写出题面、分解与前三个待定系数，第351页比较系数并完成积分。在不含 0、2、3 的各区间内成立。",
+    "is_new": true,
+    "anchor_id": 441,
+    "review_key": "fbb2c3a661aa735933e7950f",
+    "id": 440
+  },
+  {
+    "pages": [351, 352],
+    "section": "有理函数积分",
+    "kind": "exercise",
+    "original_label": "例3",
+    "text": "求不定积分 \\(I=\\displaystyle\\int\\frac{1}{x^2(x-3)^2}\\,dx\\)。",
+    "proof": "",
+    "answer": "分解为 \\[\\frac1{x^2(x-3)^2}=-\\frac{2}{27x}+\\frac1{9x^2}+\\frac{2}{27(x-3)}+\\frac1{9(x-3)^2}.\\] 因而 \\[I=-\\frac{2}{27}\\ln|x|-\\frac1{9x}+\\frac{2}{27}\\ln|x-3|-\\frac1{9(x-3)}+C.\\]",
+    "note": "原页标签形似“例3”；结合前页例2和后页例4，按同页书写顺序记为例3。",
+    "is_new": true,
+    "anchor_id": 442,
+    "review_key": "32565b7d8d0a22261bc846db",
+    "id": 441
+  },
+  {
+    "pages": [352],
+    "section": "有理函数积分",
+    "kind": "exercise",
+    "original_label": "例4",
+    "text": "求不定积分 \\(I=\\displaystyle\\int\\frac{x+1}{(x^2-x+1)(x-2)^2}\\,dx\\)。",
+    "proof": "",
+    "answer": "作分解 \\[\\frac{x+1}{(x^2-x+1)(x-2)^2}=\\frac{A}{x-2}+\\frac{B}{(x-2)^2}+\\frac{Cx+D}{x^2-x+1}.\\] 原页求得 \\(A=-\\tfrac23,B=1,C=\\tfrac23,D=-\\tfrac13\\)，故 \\[I=-\\frac23\\ln|x-2|-\\frac1{x-2}+\\frac13\\ln(x^2-x+1)+C.\\]",
+    "note": "分母二次因式的判别式为 -3，恒为正，故其对数不需绝对值。",
+    "is_new": true,
+    "anchor_id": 443,
+    "review_key": "103256661b86ebc52613088e",
+    "id": 442
+  },
+  {
+    "pages": [353],
+    "section": "有理函数积分",
+    "kind": "exercise",
+    "original_label": "例5",
+    "text": "设 \\(n\\in\\mathbb N^*\\)，求 \\(I=\\displaystyle\\int\\frac1{x(x^n+1)}\\,dx\\)。",
+    "proof": "",
+    "answer": "方法一在分子、分母同乘 \\(x^{n-1}\\)，令 \\(u=x^n\\)：\\[I=\\frac1n\\int\\frac1{u(u+1)}\\,du=\\frac1n\\ln\\left|\\frac{x^n}{x^n+1}\\right|+C.\\] 方法二令 \\(t=1/x\\)，也得到同一结果。",
+    "note": "原页给出两种换元方法。",
+    "is_new": true,
+    "anchor_id": 444,
+    "review_key": "b0dfec80256ecf84e574d981",
+    "id": 443
+  },
+  {
+    "pages": [353, 354],
+    "section": "有理函数积分",
+    "kind": "exercise",
+    "original_label": "例6",
+    "text": "求不定积分 \\(I=\\displaystyle\\int\\frac{x^2}{(x+1)^8}\\,dx\\)。",
+    "proof": "",
+    "answer": "令 \\(t=x+1\\)，则 \\(x=t-1\\)，\\[I=\\int\\left(t^{-6}-2t^{-7}+t^{-8}\\right)dt=-\\frac1{5(x+1)^5}+\\frac1{3(x+1)^6}-\\frac1{7(x+1)^7}+C.\\]",
+    "note": "第354页同时指出：多数初等函数的不定积分不能用初等函数表示，例如 \\(\\int e^{-x^2}dx\\) 与 \\(\\int(\\sin x)/x\\,dx\\)；但 \\(\\int_{-\\infty}^{+\\infty}e^{-x^2}dx=\\sqrt\\pi\\)。",
+    "is_new": true,
+    "anchor_id": 445,
+    "review_key": "fdbf3551daf5bf57219f91f9",
+    "id": 444
+  },
+  {
+    "pages": [355, 356, 357, 358],
+    "section": "定积分（Riemann 积分）",
+    "kind": "theorem",
+    "original_label": "定义：Riemann 积分",
+    "text": "对区间作分割 \\(T:a=x_0<x_1<\\cdots<x_n=b\\)，记 \\(\\Delta x_i=x_i-x_{i-1}\\)、\\(\\lambda(T)=\\max_i\\Delta x_i\\)，并任取 \\(\\xi_i\\in[x_{i-1},x_i]\\)。若极限 \\[\\lim_{\\lambda(T)\\to0}\\sum_{i=1}^n f(\\xi_i)\\Delta x_i\\] 存在，且与分割 \\(T\\) 及取点 \\(\\xi_i\\) 的选择无关，则称 \\(f\\) 在 \\([a,b]\\) 上 Riemann 可积，并记该极限为 \\(\\int_a^b f(x)\\,dx\\)。",
+    "proof": "笔记从曲边梯形面积出发，以“分割、取点、求和、取极限”得到定义。若函数有正有负，则 \\(\\int_a^b f(x)dx\\) 表示带符号面积，而几何面积为 \\(\\int_a^b|f(x)|dx\\)。Riemann 积分按定义域分割；Lebesgue 积分按值域分割。质量密度为 \\(\\rho(x)\\) 的细杆总质量同样由 \\(\\sum_i\\rho(\\xi_i)\\Delta x_i\\) 的极限给出：\\[m=\\int_a^b\\rho(x)\\,dx.\\]",
+    "answer": "",
+    "note": "第355–356页写定义与面积解释，第357–358页写负函数、Riemann/Lebesgue 对比及细杆质量模型。",
+    "is_new": true,
+    "anchor_id": 446,
+    "review_key": "1a852a0a45c586d51d56d4da",
+    "id": 445
+  },
+  {
+    "pages": [358],
+    "section": "定积分（Riemann 积分）",
+    "kind": "exercise",
+    "original_label": "例1",
+    "text": "设 \\(a>0\\)，求定积分 \\(\\displaystyle\\int_0^a\\sqrt{a^2-x^2}\\,dx\\)。",
+    "proof": "",
+    "answer": "曲线 \\(y=\\sqrt{a^2-x^2}\\) 是圆 \\(x^2+y^2=a^2\\) 的上半圆。积分表示第一象限四分之一圆的面积，因此 \\[\\int_0^a\\sqrt{a^2-x^2}\\,dx=\\frac{\\pi a^2}{4}.\\]",
+    "note": "原页用定积分的几何意义直接求值。",
+    "is_new": true,
+    "anchor_id": 447,
+    "review_key": "9dd02b14a0b85795efa52c69",
+    "id": 446
+  },
+  {
+    "pages": [358, 359],
+    "section": "定积分（Riemann 积分）",
+    "kind": "theorem",
+    "original_label": "例2：Dirichlet 函数不可积",
+    "text": "证明 Dirichlet 函数 \\[D(x)=\\begin{cases}1,&x\\in\\mathbb Q,\\\\0,&x\\in\\mathbb R\\setminus\\mathbb Q\\end{cases}\\] 在任意非退化区间 \\([a,b]\\) 上不 Riemann 可积。",
+    "proof": "任给分割 \\(T:a=x_0<\\cdots<x_n=b\\)。每个小区间都同时含有有理数与无理数。若各 \\(\\xi_i\\) 均取有理数，则 Riemann 和为 \\(\\sum_i\\Delta x_i=b-a\\)；若均取无理数，则和为 0。即使 \\(\\lambda(T)\\to0\\)，两种取点所得极限仍不同，因此极限依赖取点，\\(D\\notin R[a,b]\\)。",
+    "answer": "",
+    "note": "第358页给出题面与分割，第359页完成两组 Riemann 和的比较。",
+    "is_new": true,
+    "anchor_id": 448,
+    "review_key": "dc651db32776790f8bfd722d",
+    "id": 447
+  },
+  {
+    "pages": [359],
+    "section": "定积分（Riemann 积分）",
+    "kind": "exercise",
+    "original_label": "例3",
+    "text": "已知 \\(e^x\\in R[0,1]\\)，用 Riemann 和计算 \\(\\displaystyle\\int_0^1 e^x\\,dx\\)。",
+    "proof": "",
+    "answer": "把 \\([0,1]\\) 等分为 \\(n\\) 份并取右端点 \\(\\xi_i=i/n\\)：\\[\\int_0^1e^x dx=\\lim_{n\\to\\infty}\\frac1n\\sum_{i=1}^n e^{i/n}=\\lim_{n\\to\\infty}\\frac1n\\frac{e^{1/n}(e-1)}{e^{1/n}-1}=e-1.\\]",
+    "note": "原页明确标注右端点作高，并用等比数列求和。",
+    "is_new": true,
+    "anchor_id": 449,
+    "review_key": "cef50d2b6ad087e40b9cf806",
+    "id": 448
+  },
+  {
+    "pages": [359, 360],
+    "section": "定积分（Riemann 积分）",
+    "kind": "exercise",
+    "original_label": "例4",
+    "text": "求极限 \\[\\lim_{n\\to\\infty}\\frac1{n^2}\\left(\\sqrt{n^2-1^2}+\\sqrt{n^2-2^2}+\\cdots+\\sqrt{n^2-n^2}\\right).\\]",
+    "proof": "",
+    "answer": "改写为 Riemann 和：\\[\\lim_{n\\to\\infty}\\frac1n\\sum_{i=1}^n\\sqrt{1-\\left(\\frac{i}{n}\\right)^2}=\\int_0^1\\sqrt{1-x^2}\\,dx=\\frac\\pi4.\\]",
+    "note": "原页将 n 项根式识别为函数 \\(\\sqrt{1-x^2}\\) 在 \\([0,1]\\) 上的右端点 Riemann 和。",
+    "is_new": true,
+    "anchor_id": 450,
+    "review_key": "cd27619e5f51cb894f43bfd2",
+    "id": 449
+  },
+  {
+    "pages": [360],
+    "section": "定积分（Riemann 积分）",
+    "kind": "exercise",
+    "original_label": "可积函数性质（已写部分）",
+    "text": "笔记开始讨论 Riemann 可积的必要条件、充分条件与充要条件，并写出积分值的 \\(\\varepsilon\\)-\\(\\delta\\) 表述：\\[\\int_a^b f(x)dx=A\\iff \\forall\\varepsilon>0,\\exists\\delta>0,\\lambda(T)<\\delta\\Rightarrow\\left|\\sum_{i=1}^n f(\\xi_i)\\Delta x_i-A\\right|<\\varepsilon.\\] 同页写出必要条件：若 \\(f\\) 在 \\([a,b]\\) 上 Riemann 可积，则 \\(f\\) 在 \\([a,b]\\) 上有界。",
+    "proof": "",
+    "answer": "",
+    "note": "需核对后续：第360页只写到“可积 ⇒ 有界”，证明及其后的充分条件、充要条件尚未写入；本次不补写未出现的内容。",
+    "is_new": true,
+    "anchor_id": 451,
+    "review_key": "04a03a3845418c70e5086d5e",
+    "id": 450
     }
   ]
 }

@@ -223,8 +223,9 @@
     if (!link) return;
     clearTimeout(captureTimer);
     dirty = false;
-    locked = true;
+    alignmentTimers.forEach(clearTimeout);
     alignmentTimers = [];
+    locked = true;
   }, true);
   window.addEventListener('hashchange', () => {
     cancelAlignment();

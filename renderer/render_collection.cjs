@@ -95,6 +95,7 @@ document.getElementById('new-jump').addEventListener('click',event=>{
 
 ${fs.readFileSync(path.join(root,'review.js'),'utf8')}
 </script></body></html>`;
-fs.writeFileSync(path.join(root,'工科数学分析_练习版.html'),html,'utf8');
+const htmlWithPdf=html.replace(' · <a href="#top">回到顶部</a>',' · <a href="工科数学分析_离线版.pdf" download>下载离线 PDF</a> · <a href="#top">回到顶部</a>');
+fs.writeFileSync(path.join(root,'工科数学分析_练习版.html'),htmlWithPdf,'utf8');
 fs.writeFileSync(path.join(root,'formula-check.json'),JSON.stringify({groups:questions.length,formulas:formulaCount,errors,offline_fonts:20},null,2));
 console.log(`Rendered ${questions.length} groups and ${formulaCount} formulas; zero parse errors.`);
