@@ -71,7 +71,7 @@
   };
   function paint() {
     const card = byKey(saved);
-    resume.textContent = card ? '上次看到 · ' + number(card) + '题' : '上次看到';
+    resume.textContent = card ? '上次看到 · 第' + number(card) + '题' : '上次看到';
     resume.disabled = !saved;
     resume.title = card ? '返回上次阅读的第 ' + number(card) + ' 题' :
       saved ? '上次题目可能已调整' : '开始阅读后自动保存位置';
