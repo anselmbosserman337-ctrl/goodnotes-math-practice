@@ -220,7 +220,12 @@
   });
   window.addEventListener('hashchange', () => {
     cancelAlignment();
+    clearTimeout(captureTimer);
     dirty = false;
+    // Anchor navigation such as #top is a temporary view change, not a reading checkpoint.
+    // Suppress the browser's programmatic scroll so it cannot replace a valid saved question.
+    locked = true;
+    alignmentTimers = [setTimeout(() => { locked = false; alignmentTimers = []; }, 700)];
     const target = document.getElementById(location.hash.slice(1));
     if (target?.matches('.question')) save(target);
   });
