@@ -218,16 +218,28 @@
   document.addEventListener('pointerdown', e => {
     if (!panel.hidden && !nav.contains(e.target)) togglePanel(false);
   });
+  document.addEventListener('click', e => {
+    const link = e.target.closest?.('a[href="#top"]');
+    if (!link) return;
+    clearTimeout(captureTimer);
+    dirty = false;
+    locked = true;
+    alignmentTimers = [];
+  }, true);
   window.addEventListener('hashchange', () => {
     cancelAlignment();
     clearTimeout(captureTimer);
     dirty = false;
-    // Anchor navigation such as #top is a temporary view change, not a reading checkpoint.
-    // Suppress the browser's programmatic scroll so it cannot replace a valid saved question.
-    locked = true;
-    alignmentTimers = [setTimeout(() => { locked = false; alignmentTimers = []; }, 700)];
     const target = document.getElementById(location.hash.slice(1));
-    if (target?.matches('.question')) save(target);
+    if (target?.matches('.question')) {
+      locked = false;
+      save(target);
+    } else {
+      // Non-question anchors such as #top are temporary view changes. Keep capture
+      // paused until the reader deliberately scrolls, taps, or presses a navigation key.
+      locked = true;
+      alignmentTimers = [];
+    }
   });
   updateHint();
   paint();
