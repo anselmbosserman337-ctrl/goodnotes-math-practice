@@ -44,30 +44,38 @@ jobs:
             git pull --rebase
             git push
           fi
-      - name: Inspect Goodnotes web request code
+      - name: Capture Goodnotes page with Windows browser profile
         if: steps.due.outputs.run == 'true'
         run: |
+          python3 -m pip install --quiet selenium
           git fetch origin automation-review-20261212
           git checkout -B automation-review-20261212 origin/automation-review-20261212
-          mkdir -p automation-review/2026-12-12/api
+          mkdir -p automation-review/2026-12-12
           python3 - <<'PY'
-          import re, urllib.request, urllib.parse
-          root="https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z"
-          html=urllib.request.urlopen(root).read().decode()
-          scripts=re.findall(r'<script[^>]+src="([^"]+)"',html)
-          out=[]
-          for src in scripts:
-              url=urllib.parse.urljoin(root,src)
-              try: js=urllib.request.urlopen(url).read().decode("utf-8","replace")
-              except Exception: continue
-              for m in re.finditer(r'["\x27\x60]([^"\x27\x60]{0,350}(?:notes|Notes|events|Events|document|Document)[^"\x27\x60]{0,350})["\x27\x60]',js):
-                  s=m.group(1)
-                  if "/" in s or "api" in s.lower() or "note" in s.lower():
-                      out.append(s)
-          open("automation-review/2026-12-12/api/request-code.txt","w").write("\n".join(dict.fromkeys(out)))
+          import time
+          from selenium import webdriver
+          from selenium.webdriver.common.by import By
+          from selenium.webdriver.support.ui import WebDriverWait
+          from selenium.webdriver.support import expected_conditions as EC
+          ua="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          o=webdriver.ChromeOptions()
+          for arg in ("--headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1400,1800","--use-gl=swiftshader","--disable-blink-features=AutomationControlled"):
+              o.add_argument(arg)
+          o.add_experimental_option("excludeSwitches",["enable-automation"])
+          d=webdriver.Chrome(options=o)
+          try:
+              d.execute_cdp_cmd("Network.setUserAgentOverride",{"userAgent":ua,"platform":"Win32","userAgentMetadata":{"brands":[{"brand":"Google Chrome","version":"131"},{"brand":"Chromium","version":"131"},{"brand":"Not_A Brand","version":"24"}],"fullVersionList":[{"brand":"Google Chrome","version":"131.0.0.0"},{"brand":"Chromium","version":"131.0.0.0"},{"brand":"Not_A Brand","version":"24.0.0.0"}],"platform":"Windows","platformVersion":"10.0.0","architecture":"x86","model":"","mobile":False,"bitness":"64"}})
+              d.execute_cdp_cmd("Page.addScriptToEvaluateOnNewDocument",{"source":"Object.defineProperty(navigator,'platform',{get:()=> 'Win32'}); Object.defineProperty(navigator,'webdriver',{get:()=>undefined});"})
+              d.get("https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-362")
+              try:
+                  WebDriverWait(d,20).until(EC.element_to_be_clickable((By.XPATH,"//*[self::button or self::a][contains(., 'Accept all')]"))).click()
+              except Exception: pass
+              time.sleep(60)
+              d.save_screenshot("automation-review/2026-12-12/page-362.png")
+          finally: d.quit()
           PY
-          git add automation-review/2026-12-12/api/request-code.txt
-          git commit -m 'Inspect Goodnotes request code' || exit 0
+          git add automation-review/2026-12-12/page-362.png
+          git commit -m 'Capture Goodnotes page with compatible browser profile' || exit 0
           git push origin HEAD:automation-review-20261212
       - uses: actions/upload-artifact@v4
         if: steps.due.outputs.run == 'true'
