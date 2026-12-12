@@ -98,3 +98,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# Review capture trigger 2026-12-12
