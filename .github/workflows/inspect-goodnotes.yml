@@ -1,40 +1,27 @@
-name: Inspect Goodnotes schema
+name: Capture Goodnotes review pages
 on:
   push:
     paths:
       - .github/workflows/inspect-goodnotes.yml
 permissions:
-  contents: read
+  contents: write
 jobs:
-  inspect:
+  capture:
     runs-on: ubuntu-latest
     steps:
-      - name: Inspect public document schema
+      - uses: actions/checkout@v4
+        with:
+          ref: automation-review-20261212
+      - name: Capture review pages
         run: |
-          python3 - <<'PY'
-          import json, urllib.request
-          share = "MJbDtYQRseZYpHrdMvT74z"
-          req = urllib.request.Request(
-              f"https://api.goodnotes.com/v3/documents/{share}",
-              headers={"User-Agent":"Goodnotes-schema-inspection/1.0","Accept":"application/json"},
-          )
-          with urllib.request.urlopen(req, timeout=60) as response:
-              payload = json.load(response)
-          doc = payload.get("document", {})
-          ids = doc.get("pageIds", [])
-          pages = doc.get("pages", {})
-          print("PAYLOAD_KEYS", sorted(payload))
-          print("DOCUMENT_KEYS", sorted(doc))
-          for number in (358, 360, 361, 362, 392):
-              if not (1 <= number <= len(ids)): continue
-              page = pages.get(ids[number-1], {})
-              print("PAGE", number, "KEYS", sorted(page))
-              def redacted(k, v):
-                  low = k.lower()
-                  if "token" in low or "secret" in low or "auth" in low:
-                      return "[redacted]"
-                  if isinstance(v, str) and len(v) > 500:
-                      return v[:500] + "...[truncated]"
-                  return v
-              print("PAGE_DATA", number, json.dumps({k:redacted(k,v) for k,v in page.items()}, ensure_ascii=False, default=str))
-          PY
+          mkdir -p automation-review/2026-12-12
+          for page in 362 392; do
+            google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars               --window-size=1400,1800 --virtual-time-budget=25000               --screenshot="automation-review/2026-12-12/page-${page}.png"               "https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-${page}"
+          done
+      - name: Commit captures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add automation-review/2026-12-12
+          git commit -m "Capture Goodnotes pages for review" || exit 0
+          git push origin HEAD:automation-review-20261212
