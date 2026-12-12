@@ -44,38 +44,29 @@ jobs:
             git pull --rebase
             git push
           fi
-      - name: Fetch Goodnotes review data
+      - name: Inspect Goodnotes web request code
         if: steps.due.outputs.run == 'true'
         run: |
           git fetch origin automation-review-20261212
           git checkout -B automation-review-20261212 origin/automation-review-20261212
           mkdir -p automation-review/2026-12-12/api
           python3 - <<'PY'
-          import json, urllib.request, urllib.parse
-          share="MJbDtYQRseZYpHrdMvT74z"
-          with urllib.request.urlopen(f"https://api.goodnotes.com/v3/documents/{share}") as r:
-              payload=json.load(r)
-          d=payload["document"]; p=d["pages"][d["pageIds"][361]]
-          base=f'https://api.goodnotes.com/users/{d["userId"]}/documents/{d["documentId"]}/{d["version"]}'
-          token=urllib.parse.quote(d["documentToken"], safe="")
-          urls={
-            "events": f"{base}/getEvents?schemaVersion=9999&documentToken={token}",
-            "notes": f"{base}/getNotes/{p['id']}?schemaVersion=9999&documentToken={token}",
-          }
-          for name,url in urls.items():
-              for body in (b"",b"{}",b"null"):
-                  req=urllib.request.Request(url,data=body,method="POST",headers={"Content-Type":"application/json","Origin":"https://web.goodnotes.com","User-Agent":"Mozilla/5.0"})
-                  try:
-                      with urllib.request.urlopen(req,timeout=60) as r:
-                          data=r.read()
-                          out={"status":r.status,"content_type":r.headers.get("content-type"),"body":data.decode("utf-8","replace")}
-                  except Exception as e:
-                      out={"error":type(e).__name__,"message":str(e)}
-                  suffix={b"":"empty",b"{}":"object",b"null":"null"}[body]
-                  open(f"automation-review/2026-12-12/api/{name}-{suffix}.json","w").write(json.dumps(out,ensure_ascii=False,indent=2))
+          import re, urllib.request, urllib.parse
+          root="https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z"
+          html=urllib.request.urlopen(root).read().decode()
+          scripts=re.findall(r'<script[^>]+src="([^"]+)"',html)
+          out=[]
+          for src in scripts:
+              url=urllib.parse.urljoin(root,src)
+              try: js=urllib.request.urlopen(url).read().decode("utf-8","replace")
+              except Exception: continue
+              for term in ("getEvents","getNotes","schemaVersion"):
+                  for m in re.finditer(term,js):
+                      out.append(f"URL {url}\nTERM {term}\n"+js[max(0,m.start()-2000):m.end()+2000]+"\n---\n")
+          open("automation-review/2026-12-12/api/request-code.txt","w").write("\n".join(out))
           PY
-          git add automation-review/2026-12-12/api
-          git commit -m 'Inspect Goodnotes review data endpoints' || exit 0
+          git add automation-review/2026-12-12/api/request-code.txt
+          git commit -m 'Inspect Goodnotes request code' || exit 0
           git push origin HEAD:automation-review-20261212
       - uses: actions/upload-artifact@v4
         if: steps.due.outputs.run == 'true'
