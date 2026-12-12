@@ -1,0 +1,40 @@
+name: Inspect Goodnotes schema
+on:
+  push:
+    paths:
+      - .github/workflows/inspect-goodnotes.yml
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect public document schema
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          share = "MJbDtYQRseZYpHrdMvT74z"
+          req = urllib.request.Request(
+              f"https://api.goodnotes.com/v3/documents/{share}",
+              headers={"User-Agent":"Goodnotes-schema-inspection/1.0","Accept":"application/json"},
+          )
+          with urllib.request.urlopen(req, timeout=60) as response:
+              payload = json.load(response)
+          doc = payload.get("document", {})
+          ids = doc.get("pageIds", [])
+          pages = doc.get("pages", {})
+          print("PAYLOAD_KEYS", sorted(payload))
+          print("DOCUMENT_KEYS", sorted(doc))
+          for number in (358, 360, 361, 362, 392):
+              if not (1 <= number <= len(ids)): continue
+              page = pages.get(ids[number-1], {})
+              print("PAGE", number, "KEYS", sorted(page))
+              def redacted(k, v):
+                  low = k.lower()
+                  if "token" in low or "secret" in low or "auth" in low:
+                      return "[redacted]"
+                  if isinstance(v, str) and len(v) > 500:
+                      return v[:500] + "...[truncated]"
+                  return v
+              print("PAGE_DATA", number, json.dumps({k:redacted(k,v) for k,v in page.items()}, ensure_ascii=False, default=str))
+          PY
