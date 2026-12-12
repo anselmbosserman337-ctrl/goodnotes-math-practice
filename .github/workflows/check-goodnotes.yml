@@ -14,7 +14,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Three-day calendar gate (Asia/Taipei)
         id: due
@@ -44,6 +44,18 @@ jobs:
             git pull --rebase
             git push
           fi
+      - name: Capture review pages
+        if: steps.due.outputs.run == 'true'
+        run: |
+          git fetch origin automation-review-20261212
+          git checkout -B automation-review-20261212 origin/automation-review-20261212
+          mkdir -p automation-review/2026-12-12
+          for page in 362 392; do
+            google-chrome --headless=new --no-sandbox --disable-gpu --hide-scrollbars               --window-size=1400,1800 --virtual-time-budget=25000               --screenshot="automation-review/2026-12-12/page-${page}.png"               "https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-${page}"
+          done
+          git add automation-review/2026-12-12
+          git commit -m 'Capture Goodnotes pages for review' || exit 0
+          git push origin HEAD:automation-review-20261212
       - uses: actions/upload-artifact@v4
         if: steps.due.outputs.run == 'true'
         with:
