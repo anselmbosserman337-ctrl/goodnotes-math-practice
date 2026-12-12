@@ -48,6 +48,14 @@
   } catch { storageAvailable = false; }
   const style = document.createElement('style');
   style.textContent = '#reading-navigation{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:8;max-width:calc(100vw - 24px);font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--ink)}#reading-navigation .reading-actions{display:flex;justify-content:flex-end;gap:6px}#reading-navigation button{min-height:44px;padding:8px 12px;border:1px solid #aebebd;border-radius:8px;background:#fffefa;color:#243c50;box-shadow:0 3px 12px #172b441c;font-weight:600}#reading-navigation #reading-resume{background:var(--night,#172b44);color:white;border-color:var(--night,#172b44)}#reading-navigation #reading-resume:disabled{background:#edf0ec;color:#60717a;border-color:#c4ceca;box-shadow:none;cursor:default}#reading-jump-panel{width:min(300px,calc(100vw - 24px));margin-bottom:8px;margin-left:auto;padding:13px;border:1px solid #c4ceca;border-radius:10px;background:#fffefa;box-shadow:0 5px 22px #172b4420}#reading-jump-panel label{display:block;font-weight:650;margin-bottom:8px}#reading-jump-panel .jump-fields{display:flex;gap:6px;align-items:center}#reading-jump-panel select,#reading-jump-panel input{min-width:0;width:auto;min-height:44px;padding:7px 8px}#reading-jump-panel input{flex:1;width:64px;font-size:16px}#reading-jump-panel button{box-shadow:none}#reading-jump-panel p{margin:8px 0 0;color:#53657a;font-size:12px}#reading-navigation .reading-status{max-width:280px;margin:0 0 6px auto;padding:7px 10px;border-radius:7px;background:#fffefa;border:1px solid #c4ceca;color:#53657a}#reading-navigation [hidden]{display:none!important}footer.wrap{padding-bottom:62px}@media print{#reading-navigation{display:none!important}footer.wrap{padding-bottom:0}}';
+  style.textContent += `@media screen and (max-width:959px){
+    html{overflow:hidden;height:100%}
+    body{height:calc(100vh - 64px - env(safe-area-inset-bottom,0px));height:calc(100dvh - 64px - env(safe-area-inset-bottom,0px));overflow-y:auto;scroll-padding-block:16px}
+    #reading-navigation{bottom:calc(10px + env(safe-area-inset-bottom,0px));font-size:14px}
+    #reading-navigation button{padding-inline:10px}
+    #reading-jump-panel{max-height:calc(100dvh - 90px);overflow:auto}
+    footer.wrap{padding-bottom:20px}
+  }`;
   document.head.append(style);
   const nav = document.createElement('nav');
   nav.id = 'reading-navigation';
@@ -122,12 +130,14 @@
     dirty = false;
     save(visibleCard());
   }
-  window.addEventListener('scroll', () => {
+  function trackScroll() {
     if (!ready || locked || !panel.hidden) return;
     dirty = true;
     clearTimeout(captureTimer);
     captureTimer = setTimeout(flush, 160);
-  }, {passive:true});
+  }
+  window.addEventListener('scroll', trackScroll, {passive:true});
+  document.body.addEventListener('scroll', trackScroll, {passive:true});
   window.addEventListener('pagehide', flush);
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
   function cancelAlignment() {
@@ -250,7 +260,7 @@
     ready = true;
     const reload = performance.getEntriesByType?.('navigation')?.[0]?.type === 'reload';
     const card = byKey(saved);
-    if ((!location.hash || reload) && card) reveal(card);
+    if ((!location.hash || location.hash === '#top' || reload) && card) reveal(card);
     else if (location.hash) {
       const linked = document.getElementById(location.hash.slice(1));
       if (linked?.matches('.question')) save(linked);
