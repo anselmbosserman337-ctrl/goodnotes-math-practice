@@ -44,40 +44,38 @@ jobs:
             git pull --rebase
             git push
           fi
-      - name: Capture rendered review pages
+      - name: Fetch Goodnotes review data
         if: steps.due.outputs.run == 'true'
         run: |
-          python3 -m pip install --quiet selenium
           git fetch origin automation-review-20261212
           git checkout -B automation-review-20261212 origin/automation-review-20261212
-          mkdir -p automation-review/2026-12-12
+          mkdir -p automation-review/2026-12-12/api
           python3 - <<'PY'
-          import time
-          from selenium import webdriver
-          from selenium.webdriver.common.by import By
-          from selenium.webdriver.support.ui import WebDriverWait
-          from selenium.webdriver.support import expected_conditions as EC
-          options = webdriver.ChromeOptions()
-          for arg in ("--headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1400,1800","--use-gl=swiftshader","--disable-blink-features=AutomationControlled","--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"):
-              options.add_argument(arg)
-          options.add_experimental_option("excludeSwitches", ["enable-automation"])
-          options.add_experimental_option("useAutomationExtension", False)
-          driver = webdriver.Chrome(options=options)
-          try:
-              for i, page in enumerate((362,)):
-                  driver.get(f"https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-{page}")
-                  if i == 0:
-                      try:
-                          WebDriverWait(driver, 20).until(EC.element_to_be_clickable((By.XPATH, "//*[self::button or self::a][contains(., 'Accept all')]"))).click()
-                      except Exception:
-                          pass
-                  time.sleep(40)
-                  driver.save_screenshot(f"automation-review/2026-12-12/page-{page}.png")
-          finally:
-              driver.quit()
+          import json, urllib.request, urllib.parse
+          share="MJbDtYQRseZYpHrdMvT74z"
+          with urllib.request.urlopen(f"https://api.goodnotes.com/v3/documents/{share}") as r:
+              payload=json.load(r)
+          d=payload["document"]; p=d["pages"][d["pageIds"][361]]
+          base=f'https://api.goodnotes.com/users/{d["userId"]}/documents/{d["documentId"]}/{d["version"]}'
+          token=urllib.parse.quote(d["documentToken"], safe="")
+          urls={
+            "events": f"{base}/getEvents?schemaVersion=9999&documentToken={token}",
+            "notes": f"{base}/getNotes/{p['id']}?schemaVersion=9999&documentToken={token}",
+          }
+          for name,url in urls.items():
+              for body in (b"",b"{}",b"null"):
+                  req=urllib.request.Request(url,data=body,method="POST",headers={"Content-Type":"application/json","Origin":"https://web.goodnotes.com","User-Agent":"Mozilla/5.0"})
+                  try:
+                      with urllib.request.urlopen(req,timeout=60) as r:
+                          data=r.read()
+                          out={"status":r.status,"content_type":r.headers.get("content-type"),"body":data.decode("utf-8","replace")}
+                  except Exception as e:
+                      out={"error":type(e).__name__,"message":str(e)}
+                  suffix={b"":"empty",b"{}":"object",b"null":"null"}[body]
+                  open(f"automation-review/2026-12-12/api/{name}-{suffix}.json","w").write(json.dumps(out,ensure_ascii=False,indent=2))
           PY
-          git add automation-review/2026-12-12
-          git commit -m 'Capture rendered Goodnotes pages for review' || exit 0
+          git add automation-review/2026-12-12/api
+          git commit -m 'Inspect Goodnotes review data endpoints' || exit 0
           git push origin HEAD:automation-review-20261212
       - uses: actions/upload-artifact@v4
         if: steps.due.outputs.run == 'true'
