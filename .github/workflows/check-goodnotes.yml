@@ -60,10 +60,11 @@ jobs:
               url=urllib.parse.urljoin(root,src)
               try: js=urllib.request.urlopen(url).read().decode("utf-8","replace")
               except Exception: continue
-              for term in ("getEvents","getNotes","schemaVersion"):
-                  for m in re.finditer(term,js):
-                      out.append(f"URL {url}\nTERM {term}\n"+js[max(0,m.start()-2000):m.end()+2000]+"\n---\n")
-          open("automation-review/2026-12-12/api/request-code.txt","w").write("\n".join(out))
+              for m in re.finditer(r'["\x27\x60]([^"\x27\x60]{0,350}(?:notes|Notes|events|Events|document|Document)[^"\x27\x60]{0,350})["\x27\x60]',js):
+                  s=m.group(1)
+                  if "/" in s or "api" in s.lower() or "note" in s.lower():
+                      out.append(s)
+          open("automation-review/2026-12-12/api/request-code.txt","w").write("\n".join(dict.fromkeys(out)))
           PY
           git add automation-review/2026-12-12/api/request-code.txt
           git commit -m 'Inspect Goodnotes request code' || exit 0
