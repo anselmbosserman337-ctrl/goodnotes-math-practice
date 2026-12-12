@@ -58,18 +58,20 @@ jobs:
           from selenium.webdriver.support.ui import WebDriverWait
           from selenium.webdriver.support import expected_conditions as EC
           options = webdriver.ChromeOptions()
-          for arg in ("--headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1400,1800","--use-gl=swiftshader"):
+          for arg in ("--headless=new","--no-sandbox","--disable-dev-shm-usage","--window-size=1400,1800","--use-gl=swiftshader","--disable-blink-features=AutomationControlled","--user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"):
               options.add_argument(arg)
+          options.add_experimental_option("excludeSwitches", ["enable-automation"])
+          options.add_experimental_option("useAutomationExtension", False)
           driver = webdriver.Chrome(options=options)
           try:
-              for i, page in enumerate((362,392)):
+              for i, page in enumerate((362,)):
                   driver.get(f"https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-{page}")
                   if i == 0:
                       try:
                           WebDriverWait(driver, 20).until(EC.element_to_be_clickable((By.XPATH, "//*[self::button or self::a][contains(., 'Accept all')]"))).click()
                       except Exception:
                           pass
-                  time.sleep(60)
+                  time.sleep(40)
                   driver.save_screenshot(f"automation-review/2026-12-12/page-{page}.png")
           finally:
               driver.quit()
