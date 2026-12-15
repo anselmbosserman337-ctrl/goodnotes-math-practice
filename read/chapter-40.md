@@ -182,4 +182,114 @@ $$
 \lim_{x\to+\infty}\frac{2\int_0^x e^{t^2}\,dt}{e^{x^2}}=\lim_{x\to+\infty}\frac{2e^{x^2}}{2xe^{x^2}}=0.
 $$
 
-[返回题库目录](README.md)
+## 497　例6　含两个变限的积分求导
+
+[第 387 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-387)
+
+设 $F(x)=\int_{\sin x}^{\ln x}\arctan t\,dt$，求 $F'(x)$。
+
+**手写答案与核对**
+
+由上、下限分别求导，
+
+$$
+F'(x)=\frac{\arctan(\ln x)}x-\arctan(\sin x)\cos x.
+$$
+
+## 498　例10　含绝对值导数的单调区间与极值
+
+[第 387 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-387)、[第 388 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-388)
+
+设 $f(x)=\int_0^{x^2}\sqrt t\,(t-1)\,dt$，求 $f(x)$ 的单调区间与极值。
+
+**手写答案与核对**
+
+$$
+f'(x)=\sqrt{x^2}(x^2-1)\cdot2x=2x|x|(x^2-1).
+$$
+
+故递增区间为 $(-1,0)$、$(1,+\infty)$，递减区间为 $( -\infty,-1)$、$(0,1)$。$x=\pm1$ 处为极小值，
+
+$$
+f(\pm1)=\int_0^1\sqrt t(t-1)\,dt=-\frac4{15},
+$$
+
+ $x=0$ 处为极大值 $f(0)=0$。
+
+## 499　Newton–Leibniz 公式
+
+[第 388 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-388)、[第 389 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-389)
+
+设 $f\in C[a,b]$，$F$ 是 $f$ 的一个原函数。证明 $\int_a^b f(x)\,dx=F(b)-F(a)$。
+
+**证明与说明**
+
+由变上限积分求导公式，$\int_a^x f(t)\,dt$ 与 $F(x)$ 都是 $f$ 的原函数，故两者相差常数。令 $x=a$ 得常数为 $-F(a)$，于是 $\int_a^x f(t)\,dt=F(x)-F(a)$，取 $x=b$ 即得结论。原页还给出按定义的证明：对分割 $a=x_0<\cdots<x_n=b$，由 Lagrange 中值定理 
+
+$$
+F(b)-F(a)=\sum_{k=1}^n[F(x_k)-F(x_{k-1})]=\sum_{k=1}^n f(\xi_k)\Delta x_k.
+$$
+
+令分割细度趋于零，右端趋于 $\int_a^b f(x)\,dx$。
+
+## 500　例1　绝对值指数函数的定积分
+
+[第 389 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-389)
+
+计算 $\int_{-1}^{1}e^{|x|}\,dx$。
+
+**手写答案与核对**
+
+被积函数为偶函数，故 
+
+$$
+\int_{-1}^{1}e^{|x|}\,dx=2\int_0^1e^x\,dx=2(e-1).
+$$
+
+## 501　例2　调和和极限
+
+[第 389 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-389)、[第 390 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-390)
+
+求 $\displaystyle\lim_{n\to\infty}\sum_{k=1}^{n}\frac1{n+k}$。
+
+**手写答案与核对**
+
+写成 Riemann 和：
+
+$$
+\lim_{n\to\infty}\frac1n\sum_{k=1}^n\frac1{1+k/n}=\int_0^1\frac{dx}{1+x}=\ln2.
+$$
+
+原页还以调和数列 $a_n=1+\frac12+\cdots+\frac1n-\ln n$ 的收敛性核对同一极限。
+
+## 502　例3　连乘积的极限
+
+[第 390 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-390)、[第 391 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-391)
+
+求 $\displaystyle\lim_{n\to\infty}\frac1n\sqrt[n]{n(n+1)\cdots(2n-1)}$。
+
+**手写答案与核对**
+
+令 $a_n$ 为题中表达式，则 
+
+$$
+\ln a_n=\frac1n\sum_{k=0}^{n-1}\ln\!\left(1+\frac{k}{n}\right)\to\int_1^2\ln x\,dx=2\ln2-1.
+$$
+
+所以 $\displaystyle\lim_{n\to\infty}a_n=e^{2\ln2-1}=\frac4e$。
+
+## 503　例4　对数不等式
+
+[第 391 页](https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z#page-391)
+
+证明：对 $n\in\mathbb N^*$，$\displaystyle\frac1{n+1}<\ln\!\left(1+\frac1n\right)<\frac1n$。
+
+**证明与说明**
+
+原页列出单调性、Lagrange 中值定理、基本不等式及积分几何四种思路。由 $1/x$ 在 $[n,n+1]$ 上严格递减，
+
+$$
+\frac1{n+1}<\int_n^{n+1}\frac{dx}{x}<\frac1n.
+$$
+
+而中间的积分等于 $\ln\frac{n+1}{n}=\ln(1+1/n)$，故结论成立。

@@ -1,6 +1,6 @@
 # 工科数学分析 · 题库阅读版
 
-共 496 组，按原笔记顺序排列。点章节进入，题号旁的页码可打开 Goodnotes 手写原页。
+共 516 组，按原笔记顺序排列。点章节进入，题号旁的页码可打开 Goodnotes 手写原页。
 
 [打开可保存复习记录的网页版](https://anselmbosserman337-ctrl.github.io/goodnotes-math-practice/)
 
@@ -45,4 +45,5 @@
 - [分部积分法](chapter-37.md)（412–430）
 - [有理函数积分](chapter-38.md)（431–444）
 - [定积分（Riemann 积分）](chapter-39.md)（445–483）
-- [变限积分与 Newton–Leibniz 公式](chapter-40.md)（484–496）
+- [变限积分与 Newton–Leibniz 公式](chapter-40.md)（484–503）
+- [定积分的换元法与分部积分法](chapter-41.md)（504–516）
