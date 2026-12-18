@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "snapshot_date": "2026-12-15",
+    "snapshot_date": "2026-12-18",
     "source_url": "https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z",
-    "source_page_count": 401,
-    "last_content_page": 400,
-    "exercise_count": 391,
-    "theorem_proof_count": 125
+    "source_page_count": 441,
+    "last_content_page": 440,
+    "exercise_count": 421,
+    "theorem_proof_count": 145
   },
   "questions": [
     {
@@ -8119,7 +8119,7 @@
     {
       "id": 497,
       "anchor_id": 498,
-      "is_new": true,
+      "is_new": false,
       "review_key": "cebe7dd9d375bf612737007f",
       "pages": [
         387
@@ -8135,7 +8135,7 @@
     {
       "id": 498,
       "anchor_id": 499,
-      "is_new": true,
+      "is_new": false,
       "review_key": "42e4448af602abd89c9d7a75",
       "pages": [
         387,
@@ -8152,7 +8152,7 @@
     {
       "id": 499,
       "anchor_id": 500,
-      "is_new": true,
+      "is_new": false,
       "review_key": "6a1f6b645fdd60b16fb18f21",
       "pages": [
         388,
@@ -8169,7 +8169,7 @@
     {
       "id": 500,
       "anchor_id": 501,
-      "is_new": true,
+      "is_new": false,
       "review_key": "f92b1b5bc4d8c54f870d10dd",
       "pages": [
         389
@@ -8185,7 +8185,7 @@
     {
       "id": 501,
       "anchor_id": 502,
-      "is_new": true,
+      "is_new": false,
       "review_key": "30dc523656f58c21a3ee079b",
       "pages": [
         389,
@@ -8202,7 +8202,7 @@
     {
       "id": 502,
       "anchor_id": 503,
-      "is_new": true,
+      "is_new": false,
       "review_key": "0810f97361c6eab682005a1b",
       "pages": [
         390,
@@ -8219,7 +8219,7 @@
     {
       "id": 503,
       "anchor_id": 504,
-      "is_new": true,
+      "is_new": false,
       "review_key": "cb72a0eaa192b887866f792c",
       "pages": [
         391
@@ -8235,7 +8235,7 @@
     {
       "id": 504,
       "anchor_id": 505,
-      "is_new": true,
+      "is_new": false,
       "review_key": "62b130540147fc1de7244128",
       "pages": [
         392,
@@ -8252,7 +8252,7 @@
     {
       "id": 505,
       "anchor_id": 506,
-      "is_new": true,
+      "is_new": false,
       "review_key": "f84eac6b0bdb4798d5c87331",
       "pages": [
         393
@@ -8268,7 +8268,7 @@
     {
       "id": 506,
       "anchor_id": 507,
-      "is_new": true,
+      "is_new": false,
       "review_key": "a852b378fa16a5b8ff37956f",
       "pages": [
         393,
@@ -8285,7 +8285,7 @@
     {
       "id": 507,
       "anchor_id": 508,
-      "is_new": true,
+      "is_new": false,
       "review_key": "46770355fa88f96e23a8533c",
       "pages": [
         394,
@@ -8302,7 +8302,7 @@
     {
       "id": 508,
       "anchor_id": 509,
-      "is_new": true,
+      "is_new": false,
       "review_key": "4a9287f142447ea3a0593650",
       "pages": [
         395
@@ -8318,7 +8318,7 @@
     {
       "id": 509,
       "anchor_id": 510,
-      "is_new": true,
+      "is_new": false,
       "review_key": "38dbcc29eac0f8f854fcfd47",
       "pages": [
         395
@@ -8334,7 +8334,7 @@
     {
       "id": 510,
       "anchor_id": 511,
-      "is_new": true,
+      "is_new": false,
       "review_key": "c864b86a8cf0b84b45746a49",
       "pages": [
         395,
@@ -8351,7 +8351,7 @@
     {
       "id": 511,
       "anchor_id": 512,
-      "is_new": true,
+      "is_new": false,
       "review_key": "4f87eb3b9093a6c9e83af3b7",
       "pages": [
         397
@@ -8367,7 +8367,7 @@
     {
       "id": 512,
       "anchor_id": 513,
-      "is_new": true,
+      "is_new": false,
       "review_key": "4bdcf2991f5289b28288e257",
       "pages": [
         397,
@@ -8384,7 +8384,7 @@
     {
       "id": 513,
       "anchor_id": 514,
-      "is_new": true,
+      "is_new": false,
       "review_key": "c3c5245533944613fbe747e8",
       "pages": [
         398
@@ -8400,7 +8400,7 @@
     {
       "id": 514,
       "anchor_id": 515,
-      "is_new": true,
+      "is_new": false,
       "review_key": "ab0f470bf7b10c9c9afaaa74",
       "pages": [
         398
@@ -8416,7 +8416,7 @@
     {
       "id": 515,
       "anchor_id": 516,
-      "is_new": true,
+      "is_new": false,
       "review_key": "cd69e5f63009a5ad96793705",
       "pages": [
         398,
@@ -8433,7 +8433,7 @@
     {
       "id": 516,
       "anchor_id": 517,
-      "is_new": true,
+      "is_new": false,
       "review_key": "7c530e0cf2bf015066375c02",
       "pages": [
         399,
@@ -8444,6 +8444,824 @@
       "original_label": "例3　Wallis 公式",
       "text": "设 \\(I_n=\\int_0^{\\pi/2}\\sin^nx\\,dx\\)（\\(n\\in\\mathbb N^*\\)）。推导递推式与奇偶闭式，并计算 \\(\\int_0^{\\pi/2}\\sin^{10}x\\,dx\\)。",
       "answer": "分部积分得 \\[I_n=(n-1)(I_{n-2}-I_n),\\qquad I_n=\\frac{n-1}{n}I_{n-2}.\\]由 \\(I_0=\\pi/2\\)、\\(I_1=1\\)，\\[I_{2m}=\\frac{(2m-1)!!}{(2m)!!}\\frac\\pi2,\\qquad I_{2m+1}=\\frac{(2m)!!}{(2m+1)!!}.\\]因此 \\[\\int_0^{\\pi/2}\\sin^{10}x\\,dx=\\frac9{10}\\frac78\\frac56\\frac34\\frac12\\frac\\pi2=\\frac{63\\pi}{512}.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 517,
+      "anchor_id": 518,
+      "is_new": true,
+      "review_key": "879b87b07331e9f184d68712",
+      "pages": [
+        402
+      ],
+      "section": "定积分的换元法与分部积分法",
+      "kind": "exercise",
+      "original_label": "例3　单调函数的积分不等式",
+      "text": "设 \\(f\\in C[a,b]\\) 且单调递增。证明 \\[\\int_a^bxf(x)\\,dx\\ge \\frac{a+b}{2}\\int_a^bf(x)\\,dx.\\]",
+      "answer": "令 \\(F(x)=\\int_a^xtf(t)\\,dt-\\frac{a+x}{2}\\int_a^xf(t)\\,dt\\)。则 \\(F(a)=0\\)，且 \\[F'(x)=\\frac12\\int_a^x[f(x)-f(t)]\\,dt\\ge0.\\]故 \\(F(b)\\ge0\\)。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 518,
+      "anchor_id": 519,
+      "is_new": true,
+      "review_key": "95f7f443e9191364de779bdb",
+      "pages": [
+        403
+      ],
+      "section": "定积分的换元法与分部积分法",
+      "kind": "exercise",
+      "original_label": "例4　积分函数的无穷小阶",
+      "text": "设 \\(f(x)=\\int_0^{x^2}(e^{t^2}-1)\\,dt\\)。当 \\(x\\to0\\) 时，判断 \\(f(x)\\) 是几阶无穷小。",
+      "answer": "由 \\(e^{t^2}-1=t^2+O(t^4)\\)，\\[f(x)=\\int_0^{x^2}(t^2+O(t^4))\\,dt=\\frac13x^6+O(x^{10}),\\]故为 \\(x^6\\) 的同阶无穷小。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 519,
+      "anchor_id": 520,
+      "is_new": true,
+      "review_key": "6360de78998fc7f449f54f5a",
+      "pages": [
+        404
+      ],
+      "section": "定积分的应用",
+      "kind": "theorem",
+      "original_label": "平面图形面积的微元法",
+      "text": "整理直角坐标下平面区域面积公式：若 \\(f\\ge g\\)，则 \\(S=\\int_a^b[f(x)-g(x)]\\,dx\\)；交叉时取绝对值。按 \\(y\\) 积分同理。",
+      "answer": "\\[S=\\int_a^b|f(x)-g(x)|\\,dx,\\qquad S=\\int_c^d|F(y)-G(y)|\\,dy.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 520,
+      "anchor_id": 521,
+      "is_new": true,
+      "review_key": "f5a253215b69bb6a564b92e1",
+      "pages": [
+        405
+      ],
+      "section": "定积分的应用",
+      "kind": "theorem",
+      "original_label": "极坐标下的面积公式",
+      "text": "推导极坐标曲线 \\(r=r(\\theta)\\) 的扇形面积微元与面积公式。",
+      "answer": "\\[dS=\\frac12r^2(\\theta)\\,d\\theta,\\qquad S=\\frac12\\int_\\alpha^\\beta r^2(\\theta)\\,d\\theta.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 521,
+      "anchor_id": 522,
+      "is_new": true,
+      "review_key": "ec851fb0f86ff50fca51afce",
+      "pages": [
+        405,
+        406,
+        407
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例1　两曲线所围区域面积",
+      "text": "求曲线 \\(x=2y-y^2\\) 与直线 \\(x+y=0\\) 所围区域 \\(D\\) 的面积。",
+      "answer": "交点对应 \\(y=-1,0,3\\)。按 \\(y\\) 分段积分或用极坐标计算，得 \\[S=\\int_{-3}^{0}[1+\\sqrt{1-x}+x]\\,dx+\\int_0^1[\\sqrt{1-x}-(1-\\sqrt{1-x})]\\,dx=\\frac92.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 522,
+      "anchor_id": 523,
+      "is_new": true,
+      "review_key": "ed49d9a900d497c27d7bcac8",
+      "pages": [
+        407,
+        408
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例2　旋轮线与横轴所围面积",
+      "text": "求旋轮线 \\(x=a(t-\\sin t),\\ y=a(1-\\cos t)\\)（\\(0\\le t\\le2\\pi\\)）与 \\(x\\) 轴所围面积。",
+      "answer": "\\[S=\\int_0^{2\\pi}y(t)x'(t)\\,dt=a^2\\int_0^{2\\pi}(1-\\cos t)^2\\,dt=3\\pi a^2.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 523,
+      "anchor_id": 524,
+      "is_new": true,
+      "review_key": "e9576474f626ac86227cb142",
+      "pages": [
+        408
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例3　心脏线面积",
+      "text": "求心脏线 \\(r=a(1+\\cos\\theta)\\) 所围面积。",
+      "answer": "\\[S=\\frac12\\int_0^{2\\pi}a^2(1+\\cos\\theta)^2\\,d\\theta=\\frac{3\\pi a^2}{2}.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 524,
+      "anchor_id": 525,
+      "is_new": true,
+      "review_key": "2001a24a10d3d808b9603c48",
+      "pages": [
+        409,
+        410
+      ],
+      "section": "定积分的应用",
+      "kind": "theorem",
+      "original_label": "曲线弧长公式",
+      "text": "由弧长微元推导直角坐标、参数方程和极坐标下的弧长公式。",
+      "answer": "\\[ds=\\sqrt{(x'(t))^2+(y'(t))^2}\\,dt.\\]特别地，\\[ds=\\sqrt{1+[f'(x)]^2}\\,dx,\\qquad ds=\\sqrt{r^2(\\theta)+[r'(\\theta)]^2}\\,d\\theta.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 525,
+      "anchor_id": 560,
+      "is_new": true,
+      "review_key": "1ad5cc17488315244f7a0691",
+      "pages": [
+        410
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例1　圆的周长",
+      "text": "求半径为 \\(R\\) 的圆的周长。",
+      "answer": "由 \\(y=\\sqrt{R^2-x^2}\\)，\\[L=2\\int_{-R}^{R}\\sqrt{1+(y')^2}\\,dx=2\\pi R.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 526,
+      "anchor_id": 561,
+      "is_new": true,
+      "review_key": "10c1fb28a9bbac0ef5da9d77",
+      "pages": [
+        411
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例2　星形线的周长",
+      "text": "求星形线 \\(x^{2/3}+y^{2/3}=a^{2/3}\\) 的周长。",
+      "answer": "利用参数方程 \\(x=a\\cos^3t,\\ y=a\\sin^3t\\) 与对称性，\\[L=4\\int_0^{\\pi/2}3a\\sin t\\cos t\\,dt=6a.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 527,
+      "anchor_id": 562,
+      "is_new": true,
+      "review_key": "9ff4ed800133ebfe98500ace",
+      "pages": [
+        412
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例3　心脏线的周长",
+      "text": "求心脏线 \\(r=a(1+\\cos\\theta)\\) 的周长。",
+      "answer": "\\[L=\\int_0^{2\\pi}\\sqrt{r^2+(r')^2}\\,d\\theta=a\\int_0^{2\\pi}\\sqrt{2+2\\cos\\theta}\\,d\\theta=8a.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 528,
+      "anchor_id": 563,
+      "is_new": true,
+      "review_key": "47d3be379f96e605ea665205",
+      "pages": [
+        412,
+        413
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例4　幂函数曲线弧长",
+      "text": "求曲线 \\(y=x^3\\)（\\(0\\le x\\le1\\)）的弧长。",
+      "answer": "\\[L=\\int_0^1\\sqrt{1+9x^4}\\,dx.\\]笔记令 \\(2x^2=\\tan t\\) 化简，并给出 \\(\\int\\sqrt{1+4x^2}\\,dx\\) 的分部积分结果用于核对。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 529,
+      "anchor_id": 564,
+      "is_new": true,
+      "review_key": "97c18d4043627147cb673c0e",
+      "pages": [
+        413,
+        414
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例5　旋轮线的弧长",
+      "text": "求旋轮线 \\(x=a(t-\\sin t),\\ y=a(1-\\cos t)\\)（\\(0\\le t\\le2\\pi\\)）的一拱弧长。",
+      "answer": "\\[L=\\int_0^{2\\pi}a\\sqrt{(1-\\cos t)^2+\\sin^2t}\\,dt=2a\\int_0^{2\\pi}|\\sin(t/2)|\\,dt=8a.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 530,
+      "anchor_id": 565,
+      "is_new": true,
+      "review_key": "822c89a6bff6499b0cdcb1db",
+      "pages": [
+        414
+      ],
+      "section": "定积分的应用",
+      "kind": "exercise",
+      "original_label": "例6　正切函数曲线弧长",
+      "text": "求 \\(y=\\tan x\\)（\\(0\\le x\\le\\pi/4\\)）的弧长。",
+      "answer": "\\[L=\\int_0^{\\pi/4}\\sqrt{1+\\sec^4x}\\,dx.\\]笔记同时提示不要把曲线弧长误当作纵坐标函数的简单积分。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 531,
+      "anchor_id": 566,
+      "is_new": true,
+      "review_key": "43d743cfb32d7d478552e181",
+      "pages": [
+        415
+      ],
+      "section": "定积分的应用",
+      "kind": "theorem",
+      "original_label": "平面曲线的曲率",
+      "text": "记录平面曲线曲率的几何定义。",
+      "answer": "相邻点切线方向角变化量为 \\(\\Delta\\theta\\)，弧长为 \\(\\Delta s\\)，则点 \\(M\\) 处曲率 \\[k_M=\\lim_{M'\\to M}\\left|\\frac{\\Delta\\theta}{\\Delta s}\\right|.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 532,
+      "anchor_id": 526,
+      "is_new": true,
+      "review_key": "d209de3ea95f1b16c8fb3cdb",
+      "pages": [
+        420
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无穷区间广义积分的定义",
+      "text": "给出 \\(\\int_a^{+\\infty}f(x)\\,dx\\) 的收敛定义以及 \\(\\int_{-\\infty}^{+\\infty}f(x)\\,dx\\) 的拆分原则。",
+      "answer": "\\[\\int_a^{+\\infty}f(x)\\,dx=\\lim_{A\\to+\\infty}\\int_a^Af(x)\\,dx.\\]双侧积分须左右两部分分别收敛，不能用对称主值代替。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 533,
+      "anchor_id": 527,
+      "is_new": true,
+      "review_key": "d6534f67150e5beaeae92da0",
+      "pages": [
+        420
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例1　万有引力作功",
+      "text": "质量为 \\(m\\) 的物体从距地心 \\(R\\) 处移到 \\(kR\\) 处，求万有引力所作的功；并写出移至无穷远的结果。",
+      "answer": "\\[W=GMm\\int_R^{kR}\\frac{dx}{x^2}=GMm\\left(\\frac1R-\\frac1{kR}\\right),\\qquad W_{\\infty}=\\frac{GMm}{R}.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 534,
+      "anchor_id": 528,
+      "is_new": true,
+      "review_key": "ff053597ae3441a2e351ce7b",
+      "pages": [
+        421
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例2　阻力作用下的滑行距离",
+      "text": "运动物体质量为 \\(m\\)，阻力与速度成正比 \\(F=kv\\)。初速度为 \\(v_0\\)，求速度趋于零时的总路程。",
+      "answer": "由 \\(m\\,dv/dt=-kv\\)，得 \\(v(t)=v_0e^{-kt/m}\\)，故 \\[S=\\int_0^{+\\infty}v(t)\\,dt=\\frac{mv_0}{k}.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 535,
+      "anchor_id": 529,
+      "is_new": true,
+      "review_key": "cd4238650443b5ced8cd9aab",
+      "pages": [
+        421
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例3　无界区域的面积",
+      "text": "求区域 \\(D=\\{(x,y):0\\le y\\le1/x,\\ x\\ge1\\}\\) 的面积并判断是否有限。",
+      "answer": "\\[S=\\int_1^{+\\infty}\\frac{dx}{x}=+\\infty,\\]故面积发散。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 536,
+      "anchor_id": 530,
+      "is_new": true,
+      "review_key": "9fac19403fe0290a38a8ee1b",
+      "pages": [
+        422
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无穷区间积分的拆分与主值",
+      "text": "说明 \\(\\int_{-\\infty}^{+\\infty}f(x)\\,dx\\) 的通常收敛与 Cauchy 主值的区别。",
+      "answer": "通常收敛要求 \\(\\int_{-\\infty}^af\\) 与 \\(\\int_a^{+\\infty}f\\) 都收敛；对称极限存在只能说明主值存在。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 537,
+      "anchor_id": 531,
+      "is_new": true,
+      "review_key": "acd6b39afa51b3826f202610",
+      "pages": [
+        422,
+        423
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例1　主值存在但广义积分发散",
+      "text": "判断 \\(\\int_{-\\infty}^{+\\infty}\\frac{x}{1+x^2}\\,dx\\) 的收敛性。",
+      "answer": "左右两部分分别对数发散，故广义积分发散；但被积函数为奇函数，对称 Cauchy 主值等于 \\(0\\)。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 538,
+      "anchor_id": 532,
+      "is_new": true,
+      "review_key": "0918d8bf7f2d5b4d1addbbf4",
+      "pages": [
+        423,
+        424
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无穷区间的 p 积分判别",
+      "text": "判断 \\(\\int_1^{+\\infty}x^{-p}\\,dx\\) 的敛散性。",
+      "answer": "\\[\\int_1^{+\\infty}\\frac{dx}{x^p}\\begin{cases}\\text{收敛},&p>1,\\\\\\text{发散},&p\\le1.\\end{cases}\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 539,
+      "anchor_id": 533,
+      "is_new": true,
+      "review_key": "f087998ea2f20e51de65ff36",
+      "pages": [
+        424
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无穷区间积分的 Cauchy 判别准则",
+      "text": "写出 \\(\\int_a^{+\\infty}f(x)\\,dx\\) 收敛的 Cauchy 判别准则。",
+      "answer": "对任意 \\(\\varepsilon>0\\)，存在 \\(X>a\\)，使任意 \\(A_2>A_1>X\\) 均有 \\(\\left|\\int_{A_1}^{A_2}f(x)\\,dx\\right|<\\varepsilon\\)。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 540,
+      "anchor_id": 534,
+      "is_new": true,
+      "review_key": "f3418e131828ebe953c37d73",
+      "pages": [
+        424,
+        425
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无穷区间积分比较判别法",
+      "text": "设 \\(0\\le f(x)\\le g(x)\\)（\\(x\\) 充分大）。比较两广义积分的敛散性。",
+      "answer": "若 \\(\\int_a^{+\\infty}g\\) 收敛，则 \\(\\int_a^{+\\infty}f\\) 收敛；若 \\(\\int_a^{+\\infty}f\\) 发散，则 \\(\\int_a^{+\\infty}g\\) 发散。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 541,
+      "anchor_id": 535,
+      "is_new": true,
+      "review_key": "e9c3f3ac2a0aaee6c5c9cee5",
+      "pages": [
+        425,
+        426
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无穷区间积分极限比较法",
+      "text": "设 \\(f,g>0\\)，且 \\(\\lim_{x\\to\\infty}f(x)/g(x)=c\\)。给出极限比较结论。",
+      "answer": "当 \\(0<c<\\infty\\) 时同敛散；\\(c=0\\) 时 \\(\\int g\\) 收敛推出 \\(\\int f\\) 收敛；\\(c=+\\infty\\) 时 \\(\\int g\\) 发散推出 \\(\\int f\\) 发散。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 542,
+      "anchor_id": 536,
+      "is_new": true,
+      "review_key": "dfe4f677d7ca73757a787386",
+      "pages": [
+        427
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例1　有理函数广义积分",
+      "text": "判断 \\(\\int_1^{+\\infty}\\frac{x^3-1}{x^4+x^2+1}\\,dx\\) 的敛散性。",
+      "answer": "被积函数与 \\(1/x\\) 同阶，故发散。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 543,
+      "anchor_id": 537,
+      "is_new": true,
+      "review_key": "19cb66a00cdf855603572abc",
+      "pages": [
+        427
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例2　含余弦的广义积分",
+      "text": "判断 \\(\\int_1^{+\\infty}(1-\\cos(1/x))\\,dx\\) 的敛散性。",
+      "answer": "\\(1-\\cos(1/x)\\sim1/(2x^2)\\)，故收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 544,
+      "anchor_id": 538,
+      "is_new": true,
+      "review_key": "813324360b400ef4c25d96ca",
+      "pages": [
+        427
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例3　反正切函数的广义积分",
+      "text": "判断 \\(\\int_1^{+\\infty}\\frac{\\arctan x}{(1+x^2)^{3/2}}\\,dx\\) 的敛散性。",
+      "answer": "被积函数与 \\(1/x^2\\) 同阶，故收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 545,
+      "anchor_id": 539,
+      "is_new": true,
+      "review_key": "45d51a9a3babc9901572127a",
+      "pages": [
+        427,
+        428
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例4　高斯尾积分",
+      "text": "证明 \\(\\int_1^{+\\infty}e^{-x^2}\\,dx\\) 收敛。",
+      "answer": "当 \\(x\\) 足够大时 \\(e^{-x^2}<1/x^2\\)，由比较判别法收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 546,
+      "anchor_id": 540,
+      "is_new": true,
+      "review_key": "636cd86dfe49347d37285fc0",
+      "pages": [
+        428
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例5　振荡组合的广义积分",
+      "text": "判断 \\(\\int_1^{+\\infty}[1-\\cos(1/\\sqrt{x})-\\sin(1/(2x))]\\,dx\\) 的敛散性。",
+      "answer": "Taylor 展开后首项为 \\(1/(24x^2)+o(x^{-2})\\)，故与 \\(1/x^2\\) 同敛而收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 547,
+      "anchor_id": 541,
+      "is_new": true,
+      "review_key": "5c688cdfa57b0154870117dc",
+      "pages": [
+        428,
+        429
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例6　对数幂广义积分",
+      "text": "判断 \\(\\int_1^{+\\infty}\\frac{\\ln x}{x^p}\\,dx\\) 的敛散性。",
+      "answer": "\\(p>1\\) 时取 \\(1<c<p\\)，有 \\(\\ln x/x^p<1/x^c\\)；\\(p\\le1\\) 时发散。因此仅当 \\(p>1\\) 收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 548,
+      "anchor_id": 542,
+      "is_new": true,
+      "review_key": "8458763b1063669574e56b98",
+      "pages": [
+        429,
+        430
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例7　幂与迭代对数积分",
+      "text": "讨论 \\(\\int_3^{+\\infty}\\frac{dx}{x^p(\\ln x)^q(\\ln\\ln x)^r}\\) 的敛散性。",
+      "answer": "逐级换元比较得：\\(p>1\\) 收敛，\\(p<1\\) 发散；\\(p=1,q>1\\) 收敛，\\(p=1,q<1\\) 发散；\\(p=q=1\\) 时当且仅当 \\(r>1\\) 收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 549,
+      "anchor_id": 543,
+      "is_new": true,
+      "review_key": "c31da5349a98184523c3b30d",
+      "pages": [
+        431
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无界函数广义积分的定义",
+      "text": "若 \\(f\\) 在端点 \\(a\\) 无界，定义 \\(\\int_a^bf(x)\\,dx\\) 的收敛性。",
+      "answer": "\\[\\int_a^bf(x)\\,dx=\\lim_{\\varepsilon\\downarrow0}\\int_{a+\\varepsilon}^bf(x)\\,dx.\\]若区间内有奇点，必须在每个奇点处分段。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 550,
+      "anchor_id": 544,
+      "is_new": true,
+      "review_key": "d8ee3538765f3492460ed552",
+      "pages": [
+        431
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例1　端点奇异积分",
+      "text": "计算 \\(\\int_0^1x^{-1/2}\\,dx\\)。",
+      "answer": "\\[\\int_0^1\\frac{dx}{\\sqrt{x}}=\\lim_{\\varepsilon\\downarrow0}2(1-\\sqrt\\varepsilon)=2.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 551,
+      "anchor_id": 545,
+      "is_new": true,
+      "review_key": "e2795e221a1f7ad388b01cd5",
+      "pages": [
+        431
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "绝对收敛推出收敛",
+      "text": "设 \\(f\\in C(a,b]\\)。若 \\(\\int_a^b|f(x)|\\,dx\\) 收敛，证明 \\(\\int_a^bf(x)\\,dx\\) 收敛。",
+      "answer": "由 \\(f^+=(|f|+f)/2\\)、\\(f^-=(|f|-f)/2\\) 或 Cauchy 判别准则可得。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 552,
+      "anchor_id": 546,
+      "is_new": true,
+      "review_key": "042ba692499ff06197747947",
+      "pages": [
+        432
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "广义积分的区间可加性",
+      "text": "说明广义积分在分点处的可加性。",
+      "answer": "当各段都收敛时，\\[\\int_a^cf+\\int_c^bf=\\int_a^bf.\\]若分点是奇点，必须分别取极限。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 553,
+      "anchor_id": 547,
+      "is_new": true,
+      "review_key": "021f4826e65959f2c1cfa5d7",
+      "pages": [
+        432
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "广义积分的线性性质",
+      "text": "设 \\(\\int_a^bf\\)、\\(\\int_a^bg\\) 都收敛，写出线性性质。",
+      "answer": "\\[\\int_a^b(kf+lg)=k\\int_a^bf+l\\int_a^bg.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 554,
+      "anchor_id": 548,
+      "is_new": true,
+      "review_key": "ff4d8b7d955f18556b9515b0",
+      "pages": [
+        432
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "有限端点的 p 积分判别",
+      "text": "判断 \\(\\int_0^1x^{-p}\\,dx\\) 的敛散性。",
+      "answer": "\\[\\int_0^1\\frac{dx}{x^p}\\begin{cases}\\text{收敛},&p<1,\\\\\\text{发散},&p\\ge1.\\end{cases}\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 555,
+      "anchor_id": 549,
+      "is_new": true,
+      "review_key": "6d347f7d3df78e14fcdb6472",
+      "pages": [
+        433
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例2　对数奇异积分",
+      "text": "计算 \\(\\int_0^1\\ln x\\,dx\\)。",
+      "answer": "\\[\\int_0^1\\ln x\\,dx=[x\\ln x-x]_0^1=-1.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 556,
+      "anchor_id": 550,
+      "is_new": true,
+      "review_key": "f73bf04ba26955b8a511b3b0",
+      "pages": [
+        433
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例3　反三角函数型奇异积分",
+      "text": "计算 \\(\\int_0^1(1-x^2)^{-1/2}\\,dx\\)。",
+      "answer": "\\[\\int_0^1\\frac{dx}{\\sqrt{1-x^2}}=[\\arcsin x]_0^1=\\frac\\pi2.\\]",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 557,
+      "anchor_id": 551,
+      "is_new": true,
+      "review_key": "28d3b2e040a0dabf43b777a0",
+      "pages": [
+        434
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无界函数积分的 Cauchy 判别准则",
+      "text": "给出端点 \\(a\\) 为奇点时的 Cauchy 判别准则。",
+      "answer": "对任意 \\(\\varepsilon>0\\)，存在 \\(\\delta>0\\)，使 \\(a<x_1<x_2<a+\\delta\\) 时 \\(\\left|\\int_{x_1}^{x_2}f(x)\\,dx\\right|<\\varepsilon\\)。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 558,
+      "anchor_id": 552,
+      "is_new": true,
+      "review_key": "98ce90c5aedc4732073c568e",
+      "pages": [
+        434,
+        435
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无界函数积分比较判别法",
+      "text": "设奇点附近 \\(0\\le f(x)\\le g(x)\\)。比较两积分的敛散性。",
+      "answer": "\\(\\int g\\) 收敛则 \\(\\int f\\) 收敛；\\(\\int f\\) 发散则 \\(\\int g\\) 发散。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 559,
+      "anchor_id": 553,
+      "is_new": true,
+      "review_key": "a949bf4028e2a6a78e7fac0f",
+      "pages": [
+        435
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "无界函数积分极限比较法",
+      "text": "设奇点附近 \\(f,g>0\\)，且 \\(\\lim f/g=c\\)。写出极限比较结论。",
+      "answer": "\\(0<c<\\infty\\) 时同敛散；\\(c=0\\) 时由 \\(g\\) 的收敛推出 \\(f\\) 收敛；\\(c=+\\infty\\) 时由 \\(g\\) 的发散推出 \\(f\\) 发散。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 560,
+      "anchor_id": 554,
+      "is_new": true,
+      "review_key": "b738c7178f35071f748a7995",
+      "pages": [
+        435,
+        436
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例1　端点处的幂与对数",
+      "text": "讨论 \\(\\int_0^{1/e}\\frac{dx}{x^p|\\ln x|^q}\\) 的敛散性。",
+      "answer": "换元 \\(u=-\\ln x\\)。结论：\\(p<1\\) 收敛，\\(p>1\\) 发散；\\(p=1\\) 时当且仅当 \\(q>1\\) 收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 561,
+      "anchor_id": 555,
+      "is_new": true,
+      "review_key": "31dbd1cac3abb4115921d7ca",
+      "pages": [
+        436
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例2　同时含零点与无穷远奇性的积分",
+      "text": "讨论 \\(\\int_0^{+\\infty}\\frac{dx}{x^p(x+1)}\\) 的敛散性。",
+      "answer": "在 \\(0\\) 附近要求 \\(p<1\\)，在无穷远要求 \\(p+1>1\\)，故当且仅当 \\(0<p<1\\) 收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 562,
+      "anchor_id": 556,
+      "is_new": true,
+      "review_key": "6f1f9e80be514ff68ac40a1f",
+      "pages": [
+        437
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例3　对数与端点幂",
+      "text": "讨论 \\(\\int_0^1\\frac{\\ln x}{x^p}\\,dx\\) 的敛散性。",
+      "answer": "当且仅当 \\(p<1\\) 收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 563,
+      "anchor_id": 557,
+      "is_new": true,
+      "review_key": "9e3ec206f0eb6c3368a125fa",
+      "pages": [
+        437
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例4　多个奇点的积分",
+      "text": "讨论 \\(\\int_{-\\infty}^{+\\infty}\\prod_{i=1}^n|x-a_i|^{-p_i}\\,dx\\) 的局部收敛条件。",
+      "answer": "每个有限奇点 \\(a_i\\) 附近必须有 \\(p_i<1\\)；无穷远还需单独比较总幂次。笔记本页给出的有限奇点条件为 \\(p_i<1\\)。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 564,
+      "anchor_id": 558,
+      "is_new": true,
+      "review_key": "b7ce7afe3ee2ce8d78f039dd",
+      "pages": [
+        437
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "Dirichlet 积分与 Cauchy 主值提示",
+      "text": "记录 \\(\\int_{-\\infty}^{+\\infty}\\sin x/x\\,dx\\) 的处理要点，并区分通常广义积分与 Cauchy 主值。",
+      "answer": "被积函数在 \\(0\\) 处为可去奇点；无穷远的振荡积分需用 Dirichlet 判别。主值存在不等于左右两端分别收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 565,
+      "anchor_id": 559,
+      "is_new": true,
+      "review_key": "b40a6090a78808fbafd458b8",
+      "pages": [
+        437,
+        438
+      ],
+      "section": "广义积分",
+      "kind": "theorem",
+      "original_label": "绝对收敛与条件收敛",
+      "text": "定义广义积分的绝对收敛和条件收敛，并说明二者关系。",
+      "answer": "若 \\(\\int|f(x)|\\,dx\\) 收敛，则 \\(\\int f(x)\\,dx\\) 绝对收敛；\\(\\int f\\) 收敛而 \\(\\int|f|\\) 发散称条件收敛。",
+      "proof": "",
+      "note": ""
+    },
+    {
+      "id": 566,
+      "anchor_id": 567,
+      "is_new": true,
+      "review_key": "a3bc4072d2878070fd54e257",
+      "pages": [
+        438,
+        439,
+        440
+      ],
+      "section": "广义积分",
+      "kind": "exercise",
+      "original_label": "例　正弦振荡积分的收敛性",
+      "text": "讨论 \\(\\int_1^{+\\infty}\\frac{\\sin x}{x^p}\\,dx\\) 的绝对收敛与条件收敛。",
+      "answer": "当 \\(p>1\\) 时由 \\( |\\sin x|/x^p\\le1/x^p\\) 知绝对收敛。对 \\(0<p\\le1\\)，分部积分说明原积分收敛，而 \\(\\int|\\sin x|/x^p\\,dx\\) 发散，故条件收敛；\\(p\\le0\\) 时原积分发散。",
       "proof": "",
       "note": ""
     }
