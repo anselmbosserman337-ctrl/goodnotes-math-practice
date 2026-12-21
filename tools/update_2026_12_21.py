@@ -131,6 +131,23 @@ def main():
             "截点 \(A\to+\infty\) 与 \(B\to-\infty\) 应独立取极限，二者不必互为相反数；"
             "只取 \(B=-A\) 的对称极限只能说明 Cauchy 主值存在。"
         )
+        p_integral = next(q for q in questions if q["anchor_id"] == 532)
+        p_integral["text"] = (
+            r"判断 \(\int_1^{+\infty}x^{-p}\,dx\) 以及（\(a>1\)）"
+            r"\(\int_a^{+\infty}\frac{dx}{x(\ln x)^p}\) 的敛散性。"
+        )
+        p_integral["answer"] = (
+            r"\[\int_1^{+\infty}\frac{dx}{x^p}"
+            r"\begin{cases}\text{收敛},&p>1,\\\text{发散},&p\le1.\end{cases}\]"
+            r"对后一积分令 \(u=\ln x\)，则"
+            r"\[\int_a^{+\infty}\frac{dx}{x(\ln x)^p}"
+            r"=\int_{\ln a}^{+\infty}\frac{du}{u^p},\]"
+            r"故同样当且仅当 \(p>1\) 时收敛。"
+        )
+        p_integral["note"] = (
+            r"第434页补写：该换元后的判别等同于研究 p 级数"
+            r" \(\sum_{n=1}^{\infty}1/n^p\)；其收敛当且仅当 \(p>1\)。"
+        )
         questions.sort(key=lambda q: min(q["pages"]))
         for number, q in enumerate(questions, 1):
             q["id"] = number
