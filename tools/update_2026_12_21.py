@@ -120,11 +120,22 @@ def main():
             "\\[\\int_a^{+\\infty}f(x)\\,dx=\\lim_{A\\to+\\infty}\\int_a^Af(x)\\,dx.\\]"
             "双侧积分须左右两部分分别收敛，不能用对称主值代替。"
         )
+        motion = next(q for q in questions if q["anchor_id"] == 528)
+        motion["note"] = (
+            "第431页补写：更好的处理方式是“做微分方程”；"
+            "本站解答已按 \(m\,dv/dt=-kv\) 展开。"
+        )
+        split = next(q for q in questions if q["anchor_id"] == 530)
+        split["answer"] = (
+            "通常收敛要求 \(\int_{-\infty}^af\) 与 \(\int_a^{+\infty}f\) 都收敛。"
+            "截点 \(A\to+\infty\) 与 \(B\to-\infty\) 应独立取极限，二者不必互为相反数；"
+            "只取 \(B=-A\) 的对称极限只能说明 Cauchy 主值存在。"
+        )
         questions.sort(key=lambda q: min(q["pages"]))
         for number, q in enumerate(questions, 1):
             q["id"] = number
         DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
-        print("merged late page-429 improper-integral classification")
+        print("merged late page-429 classification and page-431/432 notes")
         return
     if len(questions) == 594:
         # A second live insertion followed page 428. Preserve stable references
