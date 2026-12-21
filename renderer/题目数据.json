@@ -9191,7 +9191,7 @@
       "text": "写出 \\(\\int_a^{+\\infty}f(x)\\,dx\\) 收敛的 Cauchy 判别准则。",
       "answer": "对任意 \\(\\varepsilon>0\\)，存在 \\(X>a\\)，使任意 \\(A_2>A_1>X\\) 均有 \\(\\left|\\int_{A_1}^{A_2}f(x)\\,dx\\right|<\\varepsilon\\)。",
       "proof": "",
-      "note": ""
+      "note": "第434页补写：Cauchy 判别准则可判断收敛，但并不直接给出积分值，实际计算仍可能有难度。"
     },
     {
       "id": 561,

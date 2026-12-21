@@ -148,6 +148,11 @@ def main():
             r"第434页补写：该换元后的判别等同于研究 p 级数"
             r" \(\sum_{n=1}^{\infty}1/n^p\)；其收敛当且仅当 \(p>1\)。"
         )
+        cauchy = next(q for q in questions if q["anchor_id"] == 533)
+        cauchy["note"] = (
+            "第434页补写：Cauchy 判别准则可判断收敛，但并不直接给出积分值，"
+            "实际计算仍可能有难度。"
+        )
         questions.sort(key=lambda q: min(q["pages"]))
         for number, q in enumerate(questions, 1):
             q["id"] = number
