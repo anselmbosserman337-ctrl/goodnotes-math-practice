@@ -153,6 +153,14 @@ def main():
             "第434页补写：Cauchy 判别准则可判断收敛，但并不直接给出积分值，"
             "实际计算仍可能有难度。"
         )
+        sine_volume = next(q for q in questions if q["anchor_id"] == 576)
+        sine_volume["answer"] = (
+            r"由 Wallis 公式 \(\int_0^{\pi/2}\sin^2x\,dx=\pi/4\)，"
+            r"\[V=\pi\int_0^\pi\sin^2x\,dx"
+            r"=2\pi\int_0^{\pi/2}\sin^2x\,dx"
+            r"=2\pi\cdot\frac{\pi}{4}=\frac{\pi^2}{2}.\]"
+        )
+        sine_volume["note"] = "第422页红字补写：本题积分用到 Wallis 公式。"
         questions.sort(key=lambda q: min(q["pages"]))
         for number, q in enumerate(questions, 1):
             q["id"] = number

@@ -8862,9 +8862,9 @@
       "kind": "exercise",
       "original_label": "例1　正弦曲线旋转体的体积",
       "text": "求曲线 \\(y=\\sin x\\)（\\(0\\le x\\le\\pi\\)）与 \\(x\\) 轴所围区域绕 \\(x\\) 轴旋转所得立体体积。",
-      "answer": "\\[V=\\pi\\int_0^\\pi\\sin^2x\\,dx=\\frac{\\pi^2}{2}.\\]",
+      "answer": "由 Wallis 公式 \\(\\int_0^{\\pi/2}\\sin^2x\\,dx=\\pi/4\\)，\\[V=\\pi\\int_0^\\pi\\sin^2x\\,dx=2\\pi\\int_0^{\\pi/2}\\sin^2x\\,dx=2\\pi\\cdot\\frac{\\pi}{4}=\\frac{\\pi^2}{2}.\\]",
       "proof": "",
-      "note": ""
+      "note": "第422页红字补写：本题积分用到 Wallis 公式。"
     },
     {
       "id": 541,
