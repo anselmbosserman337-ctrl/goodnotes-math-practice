@@ -245,6 +245,10 @@
     if (target?.matches('.question')) {
       locked = false;
       save(target);
+    } else if (location.hash === '#top') {
+      const card = byKey(saved);
+      if (card) reveal(card, true);
+      else locked = true;
     } else {
       // Non-question anchors such as #top are temporary view changes. Keep capture
       // paused until the reader deliberately scrolls, taps, or presses a navigation key.
@@ -260,7 +264,8 @@
     ready = true;
     const reload = performance.getEntriesByType?.('navigation')?.[0]?.type === 'reload';
     const card = byKey(saved);
-    if ((!location.hash || location.hash === '#top' || reload) && card) reveal(card);
+    if (location.hash === '#top' && card) reveal(card, true);
+    else if ((!location.hash || reload) && card) reveal(card);
     else if (location.hash) {
       const linked = document.getElementById(location.hash.slice(1));
       if (linked?.matches('.question')) save(linked);
