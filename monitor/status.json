@@ -1,16 +1,48 @@
 {
-  "checked_at": "2026-12-24T02:44:47+00:00",
+  "checked_at": "2026-12-24T08:57:16+00:00",
   "initial_baseline": false,
-  "page_count": 458,
-  "changed": false,
-  "added_pages": [],
-  "modified_pages": [],
+  "page_count": 469,
+  "changed": true,
+  "added_pages": [
+    459,
+    460,
+    461,
+    462,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469
+  ],
+  "modified_pages": [
+    402,
+    457,
+    458
+  ],
   "moved_pages": [],
   "removed_previous_pages": [],
   "pending_since_transcription": {
-    "changed": false,
-    "added_pages": [],
-    "modified_pages": [],
+    "changed": true,
+    "added_pages": [
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465,
+      466,
+      467,
+      468,
+      469
+    ],
+    "modified_pages": [
+      402,
+      457,
+      458
+    ],
     "moved_pages": [],
     "removed_previous_pages": []
   }
