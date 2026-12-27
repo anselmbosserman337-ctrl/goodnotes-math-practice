@@ -143,6 +143,8 @@ q([480,481],"积分方程","exercise","Volterra 积分方程与参数确定",
 d = json.loads(DATA.read_text())
 questions = d["questions"]
 questions[:] = [x for x in questions if x.get("anchor_id", 0) < 598]
+for item in questions:
+    item["is_new"] = False
 for i, item in enumerate(new, start=598):
     item["anchor_id"] = i
     questions.append(item)

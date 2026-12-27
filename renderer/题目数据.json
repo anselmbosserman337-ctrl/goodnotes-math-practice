@@ -8723,7 +8723,7 @@
     {
       "id": 532,
       "anchor_id": 569,
-      "is_new": true,
+      "is_new": false,
       "review_key": "d96b411dc8751724f3f87848",
       "pages": [
         417
@@ -8739,7 +8739,7 @@
     {
       "id": 533,
       "anchor_id": 570,
-      "is_new": true,
+      "is_new": false,
       "review_key": "ce75651eb39ca2c16e0ddda6",
       "pages": [
         417
@@ -8755,7 +8755,7 @@
     {
       "id": 534,
       "anchor_id": 571,
-      "is_new": true,
+      "is_new": false,
       "review_key": "ced55e22aeb5f40f55fd08a5",
       "pages": [
         417
@@ -8771,7 +8771,7 @@
     {
       "id": 535,
       "anchor_id": 568,
-      "is_new": true,
+      "is_new": false,
       "review_key": "e416b2c2ea256a669535ddbc",
       "pages": [
         418
@@ -8787,7 +8787,7 @@
     {
       "id": 536,
       "anchor_id": 572,
-      "is_new": true,
+      "is_new": false,
       "review_key": "b351838dd12d380bd11769c2",
       "pages": [
         419,
@@ -8804,7 +8804,7 @@
     {
       "id": 537,
       "anchor_id": 573,
-      "is_new": true,
+      "is_new": false,
       "review_key": "a34797b98b2ea4d05b17234a",
       "pages": [
         419
@@ -8820,7 +8820,7 @@
     {
       "id": 538,
       "anchor_id": 574,
-      "is_new": true,
+      "is_new": false,
       "review_key": "12dad4ad3afc747a27cef624",
       "pages": [
         420
@@ -8836,7 +8836,7 @@
     {
       "id": 539,
       "anchor_id": 575,
-      "is_new": true,
+      "is_new": false,
       "review_key": "e7867e5f3fcf7a46d836cc4d",
       "pages": [
         421,
@@ -8853,7 +8853,7 @@
     {
       "id": 540,
       "anchor_id": 576,
-      "is_new": true,
+      "is_new": false,
       "review_key": "54f69a0b358b6b03b52d3cac",
       "pages": [
         422
@@ -8869,7 +8869,7 @@
     {
       "id": 541,
       "anchor_id": 577,
-      "is_new": true,
+      "is_new": false,
       "review_key": "bd0d64305302ef3f28b2f758",
       "pages": [
         422,
@@ -8886,7 +8886,7 @@
     {
       "id": 542,
       "anchor_id": 579,
-      "is_new": true,
+      "is_new": false,
       "review_key": "2f8a65c06f8fabd16aef32da",
       "pages": [
         423
@@ -8902,7 +8902,7 @@
     {
       "id": 543,
       "anchor_id": 580,
-      "is_new": true,
+      "is_new": false,
       "review_key": "7df7f4464f217f9bc9421fb2",
       "pages": [
         423,
@@ -8919,7 +8919,7 @@
     {
       "id": 544,
       "anchor_id": 578,
-      "is_new": true,
+      "is_new": false,
       "review_key": "b525527b583480f7f39aff48",
       "pages": [
         424
@@ -8935,7 +8935,7 @@
     {
       "id": 545,
       "anchor_id": 581,
-      "is_new": true,
+      "is_new": false,
       "review_key": "eac6ffe24bae0487332e65bf",
       "pages": [
         425
@@ -8951,7 +8951,7 @@
     {
       "id": 546,
       "anchor_id": 582,
-      "is_new": true,
+      "is_new": false,
       "review_key": "0a0cb56d3c75bd3457ed9ca4",
       "pages": [
         425
@@ -8978,7 +8978,7 @@
       "note": "",
       "anchor_id": 592,
       "review_key": "9f7090e3b5958ab52854de22",
-      "is_new": true,
+      "is_new": false,
       "id": 547
     },
     {
@@ -8994,7 +8994,7 @@
       "note": "原页先写 \\(\\pi/4\\) 后已划去，并补写更正为 \\(\\pi/2\\)。",
       "anchor_id": 593,
       "review_key": "ee03d369be48151551b206c1",
-      "is_new": true,
+      "is_new": false,
       "id": 548
     },
     {
@@ -9010,7 +9010,7 @@
       "note": "",
       "anchor_id": 594,
       "review_key": "bf9d21df6e0a5399380eab26",
-      "is_new": true,
+      "is_new": false,
       "id": 549
     },
     {
@@ -9026,7 +9026,7 @@
       "note": "第428页补写：作以 2 为中心的平移后，奇函数部分在关于 2 对称的区间上积分为零；原页指出这种处理更简便。",
       "anchor_id": 595,
       "review_key": "3a1619afc965c4731946a261",
-      "is_new": true,
+      "is_new": false,
       "id": 550
     },
     {
@@ -9043,7 +9043,7 @@
       "note": "",
       "anchor_id": 596,
       "review_key": "cd12d1aff6eea4ff79b847f1",
-      "is_new": true,
+      "is_new": false,
       "id": 551
     },
     {
@@ -9059,7 +9059,7 @@
       "note": "第429页补写：质心公式可看作按密度加权的平均值。",
       "anchor_id": 597,
       "review_key": "1147df2a4a8d70d85ccebf95",
-      "is_new": true,
+      "is_new": false,
       "id": 552
     },
     {
@@ -9620,7 +9620,7 @@
     {
       "id": 587,
       "anchor_id": 583,
-      "is_new": true,
+      "is_new": false,
       "review_key": "cc4a85c7935918c5ae63a664",
       "pages": [
         448
@@ -9654,7 +9654,7 @@
     {
       "id": 589,
       "anchor_id": 584,
-      "is_new": true,
+      "is_new": false,
       "review_key": "746905592d7b3d61c5cecd1b",
       "pages": [
         453,
@@ -9671,7 +9671,7 @@
     {
       "id": 590,
       "anchor_id": 585,
-      "is_new": true,
+      "is_new": false,
       "review_key": "2f857710a188fdb0d62437e6",
       "pages": [
         454
@@ -9687,7 +9687,7 @@
     {
       "id": 591,
       "anchor_id": 586,
-      "is_new": true,
+      "is_new": false,
       "review_key": "5a4826c5324ab517d9ba13ed",
       "pages": [
         454
@@ -9703,7 +9703,7 @@
     {
       "id": 592,
       "anchor_id": 588,
-      "is_new": true,
+      "is_new": false,
       "review_key": "251065cd3845255007f7ffa4",
       "pages": [
         455
@@ -9719,7 +9719,7 @@
     {
       "id": 593,
       "anchor_id": 589,
-      "is_new": true,
+      "is_new": false,
       "review_key": "f24b4f7cdc514888a8817e5a",
       "pages": [
         455
@@ -9735,7 +9735,7 @@
     {
       "id": 594,
       "anchor_id": 590,
-      "is_new": true,
+      "is_new": false,
       "review_key": "aa16609db55612ca109adddd",
       "pages": [
         455
@@ -9751,7 +9751,7 @@
     {
       "id": 595,
       "anchor_id": 591,
-      "is_new": true,
+      "is_new": false,
       "review_key": "45e45ddc98fb740accc6fab8",
       "pages": [
         455
@@ -9767,7 +9767,7 @@
     {
       "id": 596,
       "anchor_id": 587,
-      "is_new": true,
+      "is_new": false,
       "review_key": "7421bdb8beb70631eb1be2d8",
       "pages": [
         456
