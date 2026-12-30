@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-30T02:19:22+00:00",
+  "initial_baseline": false,
+  "page_count": 486,
+  "changed": true,
+  "added_pages": [
+    482,
+    483,
+    484,
+    485,
+    486
+  ],
+  "modified_pages": [
+    481
+  ],
+  "moved_pages": [],
+  "removed_previous_pages": [],
+  "pending_since_transcription": {
+    "changed": true,
+    "added_pages": [
+      482,
+      483,
+      484,
+      485,
+      486
+    ],
+    "modified_pages": [
+      481
+    ],
+    "moved_pages": [],
+    "removed_previous_pages": []
+  }
+}

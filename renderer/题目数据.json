@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "snapshot_date": "2026-12-27",
+    "snapshot_date": "2026-12-30",
     "source_url": "https://web.goodnotes.com/s/MJbDtYQRseZYpHrdMvT74z",
-    "source_page_count": 481,
-    "last_content_page": 481,
-    "exercise_count": 474,
-    "theorem_proof_count": 160
+    "source_page_count": 486,
+    "last_content_page": 486,
+    "exercise_count": 476,
+    "theorem_proof_count": 161
   },
   "questions": [
     {
@@ -9792,7 +9792,7 @@
       "proof": "令 \\(F(x)=(f'(x)-1)e^x\\)，则 \\(F'(x)=(f''(x)+f'(x)-1)e^x=0\\)。结合端点条件先用 Rolle 定理得到 \\(F\\) 的零点，再还原为所需的 \\(f'\\) 零点。",
       "note": "原页第18题的端点符号较淡；构造函数与 Rolle 定理步骤已核对。",
       "review_key": "e0e798e0bb3ccbae1dcfefd1",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 598,
       "id": 597
     },
@@ -9808,7 +9808,7 @@
       "proof": "由题设可得 \\(x_{n+1}>x_n\\)，故 \\(\\{x_n\\}\\) 单调递增且有上界 \\(e\\)，于是存在极限 \\(A\\)。令 \\(n\\to\\infty\\)，由极限关系得 \\(\\ln A+1/A\\le1\\)；再结合 \\(\\ln A+1/A\\ge1\\)，故 \\(A=1\\)。",
       "note": "",
       "review_key": "6dcc583c4c59c5bbf72737a7",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 599,
       "id": 598
     },
@@ -9825,7 +9825,7 @@
       "proof": "",
       "note": "",
       "review_key": "53c6f753783da00cdd6729f1",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 600,
       "id": 599
     },
@@ -9841,7 +9841,7 @@
       "proof": "",
       "note": "",
       "review_key": "ae5e228df267a8b7c9c9f747",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 601,
       "id": 600
     },
@@ -9857,7 +9857,7 @@
       "proof": "",
       "note": "原页末行写成 \\(1/2\\)，与展开式不符；此处保留具体核对说明。",
       "review_key": "d773b23b26517a47bac4864e",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 602,
       "id": 601
     },
@@ -9873,7 +9873,7 @@
       "proof": "",
       "note": "",
       "review_key": "922a0d779a91f9aa8557dd76",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 603,
       "id": 602
     },
@@ -9889,7 +9889,7 @@
       "proof": "",
       "note": "",
       "review_key": "71df3709bccdf2de3e44a1b3",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 604,
       "id": 603
     },
@@ -9905,7 +9905,7 @@
       "proof": "",
       "note": "",
       "review_key": "b4d449fd285cb241a194534a",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 605,
       "id": 604
     },
@@ -9921,7 +9921,7 @@
       "proof": "",
       "note": "",
       "review_key": "eea1dafd671cf0581f591466",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 606,
       "id": 605
     },
@@ -9937,7 +9937,7 @@
       "proof": "",
       "note": "题干最外层分子字迹较淡；极限类型和结果已核对。",
       "review_key": "35dd8281cbe75842542d6913",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 607,
       "id": 606
     },
@@ -9954,7 +9954,7 @@
       "proof": "求导得 \\[F'(u)=g(u)\\left[f'\\!\\left(a+\\int_a^u g(t)dt\\right)-f'(u)\\right].\\] 由 \\(a+\\int_a^u g(t)dt\\le u\\) 及题设的导数单调性，括号内非正，故 \\(F'(u)\\le0\\)，\\(F\\) 单调不增。",
       "note": "",
       "review_key": "b31df64be7fe1d6992e874c7",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 608,
       "id": 607
     },
@@ -9970,7 +9970,7 @@
       "proof": "",
       "note": "",
       "review_key": "ddef8b58c7fe1de5ccaabdf9",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 609,
       "id": 608
     },
@@ -9986,7 +9986,7 @@
       "proof": "",
       "note": "",
       "review_key": "92c8c5d261da294772dcb156",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 610,
       "id": 609
     },
@@ -10002,7 +10002,7 @@
       "proof": "",
       "note": "",
       "review_key": "ef4959a406d45e9ea7ba732d",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 611,
       "id": 610
     },
@@ -10018,7 +10018,7 @@
       "proof": "",
       "note": "",
       "review_key": "5c8def74405ca4d086109c3e",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 612,
       "id": 611
     },
@@ -10034,7 +10034,7 @@
       "proof": "",
       "note": "",
       "review_key": "55d5e56d927b7b020c2823b7",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 613,
       "id": 612
     },
@@ -10050,7 +10050,7 @@
       "proof": "",
       "note": "",
       "review_key": "7677fbd944110dba54a61d44",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 614,
       "id": 613
     },
@@ -10067,7 +10067,7 @@
       "proof": "",
       "note": "",
       "review_key": "50138817a2d4453d789de266",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 615,
       "id": 614
     },
@@ -10083,7 +10083,7 @@
       "proof": "",
       "note": "",
       "review_key": "d1ec4acd1a3184acb889cc8d",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 616,
       "id": 615
     },
@@ -10099,7 +10099,7 @@
       "proof": "",
       "note": "",
       "review_key": "a3142b2a8f84ae2bf391d199",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 617,
       "id": 616
     },
@@ -10115,7 +10115,7 @@
       "proof": "切线为 \\(y-f(b)=f'(b)(x-b)\\)，横截距 \\(x_0=b-f(b)/f'(b)\\)。凸函数图像在切线上方，所以 \\(f(a)=0\\) 推出 \\(a<x_0<b\\)，即 \\[b-a>\\frac{f(b)}{f'(b)}.\\]",
       "note": "",
       "review_key": "7a1ab3e6c430e5d792a94ff6",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 618,
       "id": 617
     },
@@ -10131,7 +10131,7 @@
       "proof": "",
       "note": "原页积分上下限被后写内容遮挡；已保留可确认的 \\(0^+\\) 端结论。",
       "review_key": "bc40ff45b2ac66fcb9ee2fb5",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 619,
       "id": 618
     },
@@ -10147,7 +10147,7 @@
       "proof": "",
       "note": "",
       "review_key": "0c26610d7b7008be40b470f9",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 620,
       "id": 619
     },
@@ -10163,7 +10163,7 @@
       "proof": "",
       "note": "",
       "review_key": "405639181e8e7f60ca25f82a",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 621,
       "id": 620
     },
@@ -10179,7 +10179,7 @@
       "proof": "",
       "note": "需核对：第472页页底的参数范围和最终弧长写在下一行之外。",
       "review_key": "d84bd1cece6f5c638e7d533c",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 622,
       "id": 621
     },
@@ -10195,7 +10195,7 @@
       "proof": "",
       "note": "",
       "review_key": "bf510afbb647b3a0c9f7b4f4",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 623,
       "id": 622
     },
@@ -10211,7 +10211,7 @@
       "proof": "",
       "note": "第473页第一分段首项系数较淡；保留原页截图供核对。",
       "review_key": "2f7ea2094dd85f705875b2d2",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 624,
       "id": 623
     },
@@ -10227,7 +10227,7 @@
       "proof": "",
       "note": "",
       "review_key": "5c6255f393f5e5bf704d797e",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 625,
       "id": 624
     },
@@ -10243,7 +10243,7 @@
       "proof": "在 \\(0\\) 附近作 Taylor 展开：\\[f(x)=f(0)+f'(0)x+\\frac{f''(\\xi)}{2}x^2>f(0)+f'(0)x.\\] 平移坐标即可得到任意切点的结论。",
       "note": "",
       "review_key": "78e84f14e5fee8409a718632",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 626,
       "id": 625
     },
@@ -10260,7 +10260,7 @@
       "proof": "",
       "note": "",
       "review_key": "95cec9177518ab37991504e0",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 627,
       "id": 626
     },
@@ -10276,7 +10276,7 @@
       "proof": "",
       "note": "",
       "review_key": "0dbdd68de1097f6755c2a66e",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 628,
       "id": 627
     },
@@ -10292,7 +10292,7 @@
       "proof": "",
       "note": "",
       "review_key": "67362deb6dd622eb4ca6dea8",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 629,
       "id": 628
     },
@@ -10308,7 +10308,7 @@
       "proof": "令 \\(F(x)=xf(x)\\)，连续延拓取 \\(F(0)=0\\)。由极限可得 \\(f(0)=0\\) 且右侧邻域内 \\(f(x)<0\\)；结合 \\(f(1)>0\\)，存在 \\(\\eta\\in(0,1)\\) 使 \\(f(\\eta)=0\\)。在 \\([0,\\eta]\\) 上用 Rolle 定理，得 \\(f'(\\xi)=0\\)。",
       "note": "",
       "review_key": "03ed837227e529ce7719be4f",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 630,
       "id": 629
     },
@@ -10324,7 +10324,7 @@
       "proof": "",
       "note": "原题常数项在第478页被粉色遮盖；只记录可确认的展开与结论。",
       "review_key": "c881574cfef0455581ca0565",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 631,
       "id": 630
     },
@@ -10340,7 +10340,7 @@
       "proof": "在 \\(x=1/2\\) 展开：\\[f(x)=f(1/2)+f'(1/2)(x-1/2)+\\frac{f''(\\xi)}2(x-1/2)^2.\\] 由原题的二阶导数符号得到严格下界，积分后推出原页结论 \\(f(1/2)<0\\)。",
       "note": "",
       "review_key": "62ed07f62706371da40953ea",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 632,
       "id": 631
     },
@@ -10356,7 +10356,7 @@
       "proof": "",
       "note": "",
       "review_key": "3c4d97d0422930f4e4eb2f35",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 633,
       "id": 632
     },
@@ -10372,7 +10372,7 @@
       "proof": "",
       "note": "",
       "review_key": "b05ba0be0a4bc56437f9e470",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 634,
       "id": 633
     },
@@ -10389,9 +10389,58 @@
       "proof": "",
       "note": "",
       "review_key": "fff786b0c6516b229b89e07c",
-      "is_new": true,
+      "is_new": false,
       "anchor_id": 635,
       "id": 634
+    },
+    {
+      "pages": [
+        481
+      ],
+      "section": "极限",
+      "kind": "exercise",
+      "original_label": "经典指数极限：\\(x^{1+x}/(1+x)^x\\)",
+      "text": "计算 \\(\\displaystyle\\lim_{x\\to+\\infty}\\frac{x^{1+x}}{(1+x)^x}\\cdot\\frac1x\\)。",
+      "answer": "\\[\\frac{x^{1+x}}{(1+x)^x}\\cdot\\frac1x=\\left(\\frac{x}{1+x}\\right)^x=\\left(1+\\frac1x\\right)^{-x}\\to e^{-1}.\\]",
+      "proof": "",
+      "note": "",
+      "review_key": "fe0b474f534704d8385d622c",
+      "is_new": true,
+      "anchor_id": 636,
+      "id": 635
+    },
+    {
+      "pages": [
+        482,
+        483
+      ],
+      "section": "极值与最值",
+      "kind": "theorem",
+      "original_label": "闭区间极值与二阶导数判别（第14题）",
+      "text": "笔记第482页列出 \\(x>0\\) 时 \\(f(x)=x^2/(1+x)\\)、\\(x<0\\) 时的对应讨论，并以 \\(f(x)=e^{x^2}\\) 展开说明极值判别；第483页继续用 Taylor 展开和均值定理处理端点差值。",
+      "answer": "",
+      "proof": "可确认的证明片段包括：在极值点附近用二阶 Taylor 展开，\\(f(1)-f(x_0)=f'(x_0)(1-x_0)+\\frac{f''(\\xi)}{2}(1-x_0)^2\\)，以及用均值定理写成 \\(f(1)-f(x_0)=f'(\\xi_1)(1-x_0)\\)、\\(f'(1)-f'(x_0)=f''(\\xi_2)(1-x_0)\\)，再由 \\(|f'(0)|=|f'(\\xi_1)|x_0\\le x_0\\)、\\(|f'(1)|=|f''(\\xi_2)|(1-x_0)\\le1-x_0\\) 得 \\(|f'(0)|+|f'(1)|\\le1\\)。",
+      "note": "第482页红笔题干及部分变量字迹无法完全确认，未补写被遮挡的原题；仅收录可辨识的函数、Taylor／均值定理片段和页码。",
+      "review_key": "d47136fdc8f010ddd079d50f",
+      "is_new": true,
+      "anchor_id": 637,
+      "id": 636
+    },
+    {
+      "pages": [
+        484
+      ],
+      "section": "极限",
+      "kind": "exercise",
+      "original_label": "含积分与指数的二阶极限",
+      "text": "计算原页极限：\\[\\lim_{x\\to0}\\frac{\\sin x\\left(1+\\int_0^x e^{t^2}\\,dt\\right)-(e^x-1)}{(e^x-1)\\sin x}.\\]",
+      "answer": "因 \\((e^x-1)\\sin x\\sim x^2\\)，可将分母换为 \\(x^2\\)。原页连续两次求导，分子一阶导为 \\(\\cos x(1+\\int_0^x e^{t^2}dt)+\\sin x e^{x^2}-e^x\\)，二阶导为 \\(-\\sin x(1+\\int_0^x e^{t^2}dt)+2\\cos x e^{x^2}+2x\\sin x e^{x^2}-e^x\\)。",
+      "proof": "",
+      "note": "第484页未写出最终数值结论；保留原页截图和可确认的两次求导过程，不猜补结果。",
+      "review_key": "fc1a171224428e31ff6f87dc",
+      "is_new": true,
+      "anchor_id": 638,
+      "id": 637
     }
   ]
 }
